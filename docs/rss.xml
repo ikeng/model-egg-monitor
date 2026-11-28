@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 28 Nov 2026 17:40:59 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:53:59 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -66,7 +66,7 @@
     <item>
       <title>Compare AI Models: Pricing, Context &amp; Benchmarks</title>
       <link>https://openrouter.ai/models</link>
-      <description>…0 Embeddings 0 Rerank 0 Transcription 0 Audio 0 More Ant Digital: LingDT Decision Fast 1.0 (free) LingDT Decision Fast 1.0 (free) Free variant 59.6M tokens LingDT Decision Fast 1.0 is a Ling-based…</description>
+      <description>…0 Embeddings 0 Rerank 0 Transcription 0 Audio 0 More Ant Digital: LingDT Decision Fast 1.0 (free) LingDT Decision Fast 1.0 (free) Free variant 67.4M tokens LingDT Decision Fast 1.0 is a Ling-based…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dc10bd1ef35e32f</guid>
       <pubDate>Sat, 14 Nov 2026 01:27:10 +0800</pubDate>
       <category>OpenRouter</category>
@@ -214,6 +214,14 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:74b59133ae9afdfe</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>硅基流动 SiliconFlow</category>
+    </item>
+    <item>
+      <title>Kimi 向科学家提供最高 2 万美元 API 免费额度</title>
+      <link>https://www.solidot.org/story?sid=86015</link>
+      <description>Kimi 大模型开发商月之暗面宣布了 Kimi for Science 项目，欢迎自然科学、工程学及相关交叉学科领域的研究人员加入。月之暗面表示，“科学始终源于人类的好奇心、严谨的探索精神，以及对未知世界的不懈追求。一个有价值的科学假设，往往需要经过大量的文献调研、数据分析和反复验证。而一次意料之外的发现，也可能成为下一项重大突破的起点。然而受限于时间、算力与人力资源，许多值得深入探索的想法，始终…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:77b2ae8f7f924710</guid>
+      <pubDate>Sat, 28 Nov 2026 17:40:28 +0800</pubDate>
+      <category>资讯·Solidot</category>
     </item>
     <item>
       <title>Mistral Pricing</title>
@@ -368,20 +376,20 @@
       <category>Replicate</category>
     </item>
     <item>
+      <title>2990 → 749 元：添可芙万 Stretch Plus 无线洗地机再降价，躺平 0 缠毛 25000Pa</title>
+      <link>https://www.ithome.com/1/034/009.htm</link>
+      <description>添可芙万 Stretch Plus 高能版支持 25000Pa 劲吸，平躺 0 缠毛。 上市定价 2980 元，今日仅需 749 元近期新低。 今日叠加 88VIP 消费券 + 淘金币后，国补 20% 实付 1239 元。 实付大于 1200 元返 490 元（详询客服），折合仅需 749 元： 点击下方卡片领券后 → 点击 宝贝右上角“ … ” → 点击弹出页面 右下角“ 淘金币 ” 点击宝贝。…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:fb7897e4fbc42b3c</guid>
+      <pubDate>Sun, 29 Nov 2026 01:53:41 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
       <title>1696 元：马歇尔 STANMORE III 蓝牙音箱京东亚马逊再降价</title>
       <link>https://www.ithome.com/1/033/887.htm</link>
       <description>亚马逊美国海外官方旗舰店今日继续黑五狂促，马歇尔 STANMORE III 蓝牙音箱目前直降至 1696 元。 京东 马歇尔 STANMORE III 无线蓝牙音响 券后 1695.86 元 领 100 元券 据介绍，这款蓝牙音箱号称拥有比上一代更宽广的声场，能够“传递出萦绕全场的 Marshall 标志性音效”。 配备具有向外倾斜的高音单元与新版导波管，同时搭载双向驱动单元系统，音箱内置的动态响…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:2b7b151d7558841a</guid>
       <pubDate>Sat, 28 Nov 2026 17:40:28 +0800</pubDate>
       <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>Kimi 向科学家提供最高 2 万美元 API 免费额度</title>
-      <link>https://www.solidot.org/story?sid=86015</link>
-      <description>Kimi 大模型开发商月之暗面宣布了 Kimi for Science 项目，欢迎自然科学、工程学及相关交叉学科领域的研究人员加入。月之暗面表示，“科学始终源于人类的好奇心、严谨的探索精神，以及对未知世界的不懈追求。一个有价值的科学假设，往往需要经过大量的文献调研、数据分析和反复验证。而一次意料之外的发现，也可能成为下一项重大突破的起点。然而受限于时间、算力与人力资源，许多值得深入探索的想法，始终…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:77b2ae8f7f924710</guid>
-      <pubDate>Sat, 28 Nov 2026 17:40:28 +0800</pubDate>
-      <category>资讯·Solidot</category>
     </item>
     <item>
       <title>美团：预计到今年年底，妙手酒店版·既白将覆盖近40万商家</title>
@@ -798,14 +806,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:514a3775195f06f0</guid>
       <pubDate>Thu, 12 Nov 2026 01:37:37 +0800</pubDate>
       <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>灵光接入什么值得买，AI助理开始帮用户“盯好价”</title>
-      <link>https://www.leiphone.com/category/industrynews/Z3dOHYCNYfPNwijf.html</link>
-      <description>…难题并不是下单，而是如何在海量商品、复杂促销和不断变化的价格中作出判断。以购买一台扫地机器人为例： 过去，用户通常需要在多个平台之间比较型号、配置、价格和促销活动。如果暂时不买，还需要反复查看商品是否降价、优惠如何叠加，费时费力。 现在，用户在灵光App输入“双11准备买一个扫地机器人，帮我看看哪款扫地机器人更值得买？”借助与什么值得买的服务连接，灵光会自主完成扫地机器人的优劣对比和好价监控，若用户暂…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5608c3065837ba74</guid>
-      <pubDate>Wed, 11 Nov 2026 01:24:30 +0800</pubDate>
-      <category>资讯·雷锋网</category>
     </item>
   </channel>
 </rss>
