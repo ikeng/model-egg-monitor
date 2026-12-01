@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:53:48 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:26:36 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -14,14 +14,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:00165271027eb922</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>硅基流动 SiliconFlow</category>
-    </item>
-    <item>
-      <title>千问AI双11，好价好AI</title>
-      <link>https://tongyi.aliyun.com/</link>
-      <description>…触手可及 AI 应用限时优惠更划算，千问办公限时抢购，从 coding 到 working 全链提效，助力 AI 创新加速。 查看规则 千问办公 专业人士都用千问办公，更专业的工作新方式 前沿模型限时免费 询价中… 立即购买 Qoder 不止编程，从想法到实现轻松搞定 Coding 首选 询价中… 立即购买 万小智 不止建站，更懂经营：一个应用，搞定建站、GEO、内容分发 下单即送1年域名 询价中……</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:0689d31fc9e58be0</guid>
-      <pubDate>Tue, 03 Nov 2026 03:55:35 +0800</pubDate>
-      <category>通义千问</category>
     </item>
     <item>
       <title>Blog</title>
@@ -66,7 +58,7 @@
     <item>
       <title>Compare AI Models: Pricing, Context &amp; Benchmarks</title>
       <link>https://openrouter.ai/models</link>
-      <description>…0 Embeddings 0 Rerank 0 Transcription 0 Audio 0 More Ant Digital: LingDT Decision Fast 1.0 (free) LingDT Decision Fast 1.0 (free) Free variant 110M tokens LingDT Decision Fast 1.0 is a Ling-based…</description>
+      <description>…it. by amazon Dec 1, 2026 1.05M context $1 /M input tokens $3 /M output tokens ScaleDown: Toolcall (free) Toolcall (free) Free variant 10.4B tokens Toolcall is a Constrained Decoding Model (CDM) from Scal…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dc10bd1ef35e32f</guid>
       <pubDate>Sat, 14 Nov 2026 01:27:10 +0800</pubDate>
       <category>OpenRouter</category>
@@ -120,14 +112,6 @@
       <category>Fireworks AI</category>
     </item>
     <item>
-      <title>Broadening access to AI for scientists</title>
-      <link>https://openai.com/index/expanding-chatgpt-for-academic-researchers</link>
-      <description>We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:433dd6367611f15a</guid>
-      <pubDate>Tue, 17 Nov 2026 03:57:18 +0800</pubDate>
-      <category>OpenAI</category>
-    </item>
-    <item>
       <title>豆包个人 AI 助理「小豆」开启公测；存储承压，小米三季度经调整净利润下滑近六成；红果短剧上线时间管理功能 | 极客早知道</title>
       <link>http://www.geekpark.net/news/374438</link>
       <description>豆包旗下 AI 个人助理「小豆」开启公测，能够帮你处理日常事务 11 月 24 日消息，豆包官方今天宣布「小豆」正式开启公测，采用邀请制开放。用户凭邀请码即可开启体验，并获赠一定量免费额度。 小豆是豆包旗下的 AI 个人助理产品，采用对话式交互方式，在用户明确指令与授权范围内，协助你高效处理日常事务。官方宣称它是「一个懂你，还能主动帮你办事的豆包」。未来，小豆上的能力与体验也将逐步在豆…</description>
@@ -160,6 +144,14 @@
       <category>Modal</category>
     </item>
     <item>
+      <title>模型价格</title>
+      <link>https://www.volcengine.com/docs/82379/1099320</link>
+      <description>…​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ doubao-seedream-5-0-pro ​ 按生图场景区分定价 ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
+      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
+      <category>火山方舟·豆包</category>
+    </item>
+    <item>
       <title>Plans &amp; pricing</title>
       <link>https://www.anthropic.com/pricing</link>
       <description>Pricing Individual Team &amp; Enterprise API Free Try Claude $0 Free for everyone Try Claude Limited usage every 5 hours and every week * Chat on web…</description>
@@ -186,7 +178,7 @@
     <item>
       <title>Plans and Pricing | Devin</title>
       <link>https://windsurf.com/pricing</link>
-      <description>…Teams Access to Devin Bots Share and collaborate with multiplayer sessions 2 concurrent sessions in Free mode per user SAML/OIDC SSO Cost controls with 3 usage tiers Centralized billing Slack channel supp…</description>
+      <description>…the perfect plan for your journey SWE-2.1, our latest model, is now available → INDIVIDUAL PLANS Free $0 Download Light quota to code with agents Limited model availability Unlimited inline edits Unlim…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:747206776c9a56c4</guid>
       <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
       <category>Windsurf</category>
@@ -198,14 +190,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:74b59133ae9afdfe</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>硅基流动 SiliconFlow</category>
-    </item>
-    <item>
-      <title>Kimi 向科学家提供最高 2 万美元 API 免费额度</title>
-      <link>https://www.solidot.org/story?sid=86015</link>
-      <description>Kimi 大模型开发商月之暗面宣布了 Kimi for Science 项目，欢迎自然科学、工程学及相关交叉学科领域的研究人员加入。月之暗面表示，“科学始终源于人类的好奇心、严谨的探索精神，以及对未知世界的不懈追求。一个有价值的科学假设，往往需要经过大量的文献调研、数据分析和反复验证。而一次意料之外的发现，也可能成为下一项重大突破的起点。然而受限于时间、算力与人力资源，许多值得深入探索的想法，始终…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:77b2ae8f7f924710</guid>
-      <pubDate>Sat, 28 Nov 2026 17:40:28 +0800</pubDate>
-      <category>资讯·Solidot</category>
     </item>
     <item>
       <title>Mistral Pricing</title>
@@ -226,7 +210,7 @@
     <item>
       <title>API Pricing</title>
       <link>https://docs.x.ai/docs/pricing</link>
-      <description>…and is billed through your plan there. It is not available on the public xAI API, and Grok Build&#39;s free tier does not include it. Prompt tokens Input Cached input Output &lt; 200k $4.00 / 1M $1.00 / 1M $12.…</description>
+      <description>…and is billed through your plan there. It is not available on the public Grok API, and Grok Build&#39;s free tier does not include it. Prompt tokens Input Cached input Output &lt; 200k $4.00 / 1M $1.00 / 1M $12.…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:8fd93e908672e965</guid>
       <pubDate>Sun, 11 Oct 2026 16:06:47 +0800</pubDate>
       <category>xAI Grok</category>
@@ -288,14 +272,6 @@
       <category>Together AI</category>
     </item>
     <item>
-      <title>Cursor · Pricing</title>
-      <link>https://cursor.com/pricing</link>
-      <description>Pricing Individual Teams Free $0 /month Get started Get started with: Limited AI usage AI Features Limited agent requests Limited…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c90cd6038f5c59f9</guid>
-      <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
-      <category>Cursor</category>
-    </item>
-    <item>
       <title>阿里云百炼模型价格</title>
       <link>https://help.aliyun.com/zh/model-studio/billing-for-model-studio</link>
       <description>…Batch 调用 ，其输入和输出 Token 单价均按实时推理价格的 50%计费；若模型支持 上下文缓存 ，仅输入 Token 享有折扣。两者不能同时生效。 说明 以下模型仅在华北 2（北京）地域下有免费额度，其他地域均无免费额度。 华北 2（北京） 模型 ID（Model ID） 模式 单次请求的输入 Token 数 输入单价（每百万 Token） 输出单价（每百万 Token） 思维链+回答 免费…</description>
@@ -352,12 +328,92 @@
       <category>Replicate</category>
     </item>
     <item>
-      <title>第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办</title>
-      <link>https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html</link>
-      <description>…进制造学院副教授夏崇坤分享了团队利用 VLA 模型探索腹腔镜自主控镜的研究。 这项研究源于一次手术观摩。团队发现，腹腔镜手术中的扶镜工作高度依赖医生之间的默契配合。如果助手经验不足，控镜头效果就会大打折扣，影响主刀医生视野和手术效率。 夏崇坤 能否让机器人来承担控镜任务？ 难点在于真实手术环境远比实验室复杂。烟雾、出血和组织遮挡时有发生，镜头运动还受到人体内部空间和固定支点的限制。 团队尝试利用约 2…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c7ec47db39ebb415</guid>
-      <pubDate>Mon, 30 Nov 2026 18:53:30 +0800</pubDate>
+      <title>智享 AI · 特惠活动</title>
+      <link>https://tongyi.aliyun.com/</link>
+      <description>全新 Qoder 发布 你的智能体工作台 含 2,000 Credits ¥ 59 /首月 立即购买</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:3ec1d0c087540604</guid>
+      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
+      <category>通义千问</category>
+    </item>
+    <item>
+      <title>01.AI - Make AI work</title>
+      <link>https://www.01.ai/</link>
+      <description>…to Advancing the AI Transformation of Industries Read more → 01.AI and Neijiang Launch an Industrial AI Hub in Sichuan to Advance Regional AI Transformation Read more → Kazakhstan Decree Draws on Kai-…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:3c571e58ddac8e15</guid>
+      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
+      <category>零一万物 01.AI</category>
+    </item>
+    <item>
+      <title>Pricing | Grok</title>
+      <link>https://cursor.com/pricing</link>
+      <description>Free $ 0 /month Get started Limited AI usage AI features Limited Chat requests Limited Grok Build agent…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5126aacf495e0205</guid>
+      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
+      <category>Cursor</category>
+    </item>
+    <item>
+      <title>乐道沈斐：买车不该只因为换电，明年要让更多人喜欢乐道</title>
+      <link>https://www.leiphone.com/category/industrynews/AkeSp3hpvgeZgqc6.html</link>
+      <description>…一台车推送了两个大版本，对智能座舱和智能驾驶做了60多项升级，达到行业比较领先的水平。 还有一点非常重要，整个乐道团队保持了比较好的定力。我去年4月到乐道，印象当中L60的售价从那时到现在没有做过任何降价，甚至增加了一些配置，价格有一点点回升。硬件不担心、软件持续迭代、价格稳定，再加上运营上的动作，保值率是一个结果，可以保持下去。 俞斌：乐道从第一天开始，做车就不是为了比输赢而做产品定义。第一，围绕家…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:84a8da8e08db0d08</guid>
+      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
       <category>资讯·雷锋网</category>
+    </item>
+    <item>
+      <title>TRAE个人开发助理2.0发布：上线移动端和云端电脑，自动化任务主动接管</title>
+      <link>https://www.leiphone.com/category/industrynews/IIqY1nQBwRTDSkWU.html</link>
+      <description>…以在手机上交办任务、查看产物并继续沟通，交给云端电脑执行的任务，在本地电脑关机后仍可继续运行。 目前，TRAE宝 2.0 版本正在灰度中，11 月 30 日 0 点至 12 月 2 日 0 点，会员可限时免费体验开发小助理 TRAE 宝。 TRAE 宝是 TRAE 内置的个人开发助理，用户以自然语言交办任务，它负责拆解工作项、安排执行，并汇报进展和产物。1.0 阶段，TRAE 宝的执行环境仅支持本地电脑，…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:8a3826a39a828a92</guid>
+      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
+      <title>热到融化的城市、十年后的自己、一条街的一千年：MAGI-2 上手实测</title>
+      <link>https://www.leiphone.com/category/yanxishe/znbtdWKqJWRPSoWT.html</link>
+      <description>…1165 分，紧跟它后面的是 Dreamina Seedance 2.5，1161。一个创业团队站在了字节的模型上方。（雷峰网） 最重要的是这支视频的成本仅仅只要 15 元。 本次我们有幸拿到该模型的内测资格，并对它进行了一系列测评。 01 MAGI-2 是什么 MAGI-2 是 Sand.ai 新发布的视频生成模型。卖点能力基本可以概括为： 一次最长生成 30 秒、1080P/25 帧，画面和声音一起制…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:f34070590bfb98da</guid>
+      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
+      <title>杨植麟的 Taste，梁文锋的克制：Kimi 与 DeepSeek 开始换打法</title>
+      <link>https://www.leiphone.com/category/yanxishe/qBGJoe6Fbp3l0JpP.html</link>
+      <description>…DeepSeek早期的选择则更多围绕基础模型架构和训练效率展开。2024年5月，DeepSeek-V2凭借架构创新降低了推理成本，并以低价API引发国内模型市场的降价潮。梁文锋后来解释，抢用户并非主要目的，降价既因为成本降低，也因为他认为AI应该是普惠的、人人都用得起的东西。与其通过应用争夺用户，DeepSeek更愿意先提高模型本身的能力，再通过开放技术让开发者和…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:57d84907e7eea978</guid>
+      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
+      <title>体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新</title>
+      <link>http://www.geekpark.net/news/374701</link>
+      <description>头图来源：AI 生成 11 月 24 日上午，豆包旗下个人智能体「小豆」正式开启公测，公测阶段采用邀请制，用户凭邀请码开通，并获得相应的免费额度。 最近热度有所回落的 Personal AI 领域，终于迎来了一个备受关注的大厂玩家。 两个月前，Meta Muse 在北美上线，据 Sensor Tower 数据，其上线 40 天美国下载量即突破…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:4b555a1cb25c93eb</guid>
+      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
+      <category>资讯·极客公园</category>
+    </item>
+    <item>
+      <title>千问AI双11，好价好AI</title>
+      <link>https://tongyi.aliyun.com/</link>
+      <description>…触手可及 AI 应用限时优惠更划算，千问办公限时抢购，从 coding 到 working 全链提效，助力 AI 创新加速。 查看规则 千问办公 专业人士都用千问办公，更专业的工作新方式 前沿模型限时免费 询价中… 立即购买 Qoder 不止编程，从想法到实现轻松搞定 Coding 首选 询价中… 立即购买 万小智 不止建站，更懂经营：一个应用，搞定建站、GEO、内容分发 下单即送1年域名 询价中……</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:0689d31fc9e58be0</guid>
+      <pubDate>Tue, 03 Nov 2026 03:55:35 +0800</pubDate>
+      <category>通义千问</category>
+    </item>
+    <item>
+      <title>Broadening access to AI for scientists</title>
+      <link>https://openai.com/index/expanding-chatgpt-for-academic-researchers</link>
+      <description>We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:433dd6367611f15a</guid>
+      <pubDate>Tue, 17 Nov 2026 03:57:18 +0800</pubDate>
+      <category>OpenAI</category>
+    </item>
+    <item>
+      <title>Kimi 向科学家提供最高 2 万美元 API 免费额度</title>
+      <link>https://www.solidot.org/story?sid=86015</link>
+      <description>Kimi 大模型开发商月之暗面宣布了 Kimi for Science 项目，欢迎自然科学、工程学及相关交叉学科领域的研究人员加入。月之暗面表示，“科学始终源于人类的好奇心、严谨的探索精神，以及对未知世界的不懈追求。一个有价值的科学假设，往往需要经过大量的文献调研、数据分析和反复验证。而一次意料之外的发现，也可能成为下一项重大突破的起点。然而受限于时间、算力与人力资源，许多值得深入探索的想法，始终…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:77b2ae8f7f924710</guid>
+      <pubDate>Sat, 28 Nov 2026 17:40:28 +0800</pubDate>
+      <category>资讯·Solidot</category>
     </item>
     <item>
       <title>字节跳动旗下 AI 个人开发助理“TRAE 宝”2.0 版本发布：手机交办、云端电脑执行</title>
@@ -366,6 +422,22 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:9c9864f07d93d5e0</guid>
       <pubDate>Mon, 30 Nov 2026 18:53:30 +0800</pubDate>
       <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办</title>
+      <link>https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html</link>
+      <description>…进制造学院副教授夏崇坤分享了团队利用 VLA 模型探索腹腔镜自主控镜的研究。 这项研究源于一次手术观摩。团队发现，腹腔镜手术中的扶镜工作高度依赖医生之间的默契配合。如果助手经验不足，控镜头效果就会大打折扣，影响主刀医生视野和手术效率。 夏崇坤 能否让机器人来承担控镜任务？ 难点在于真实手术环境远比实验室复杂。烟雾、出血和组织遮挡时有发生，镜头运动还受到人体内部空间和固定支点的限制。 团队尝试利用约 2…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c7ec47db39ebb415</guid>
+      <pubDate>Mon, 30 Nov 2026 18:53:30 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
+      <title>Cursor · Pricing</title>
+      <link>https://cursor.com/pricing</link>
+      <description>Pricing Individual Teams Free $0 /month Get started Get started with: Limited AI usage AI Features Limited agent requests Limited…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c90cd6038f5c59f9</guid>
+      <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
+      <category>Cursor</category>
     </item>
     <item>
       <title>乐乐茶总算醒了</title>
@@ -390,14 +462,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:45098a4ace7242c9</guid>
       <pubDate>Mon, 30 Nov 2026 02:25:45 +0800</pubDate>
       <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>模型价格</title>
-      <link>https://www.volcengine.com/docs/82379/1099320</link>
-      <description>…​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ doubao-seedream-5-0-pro ​ 按生图场景区分定价 ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
-      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
-      <category>火山方舟·豆包</category>
     </item>
     <item>
       <title>「北美大豆包」谷歌，终于杀回 AI 牌桌中央</title>
@@ -741,70 +805,6 @@
       <description>…从 明年上半年开始供货 。协议将规定 DRAM 最低供货量，具体价格则根据未来市场行情确定。 苹果向来以采购条件苛刻著称，凭借强势买方地位尽可能压低供应商的利润。苹果通常只签短期合同，每次续约还会要求降价。一名半导体行业人士称：“以苹果过去的采购作风来看，这次与三星签订长期供货协议，是 以往很难想象的破例之举 。” 业界认为， 存储芯片供应日趋紧张 ，是苹果改变采购策略的重要原因。为了保证 iPhon…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:f3e49962c182a5ca</guid>
       <pubDate>Tue, 17 Nov 2026 17:58:35 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>新任 007 演员官宣：“蝙蝠侠”罗伯特</title>
-      <link>https://www.ithome.com/1/028/010.htm</link>
-      <description>…”的经典台词贯穿全系列。 007 演员人选此前曝出参加的有杰克 · 劳登、卡勒姆 · 特纳、乔什 · 奥康纳、罗伯特 · 帕丁森、尼古拉斯 · 霍尔特。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:51dd029b9d4e5ada</guid>
-      <pubDate>Tue, 17 Nov 2026 03:57:18 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>《GTA 6》发售在即，《GTA 5》仍在热卖</title>
-      <link>https://www.ithome.com/1/027/809.htm</link>
-      <description>…Analytics 还表示，11 月前两周，《GTA 5》通过 PlayStation Plus 新增了约 8.5 万名玩家。目前，PS Plus Extra 和 Premium 两档会员均可免费领取《GTA 5》和《荒野大镖客：救赎 2》。 不过，PlayStation 玩家领取这两款 Rockstar 游戏的时间已经不多。按照计划，《GTA 5》和《荒野大镖客：救赎 2》将于 11 月 17…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:47819354a908a586</guid>
-      <pubDate>Mon, 16 Nov 2026 16:52:45 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>雷军：崂山白花蛇草水挺好喝的，11 月 22 日前来青岛小米汽车门店可免费领取</title>
-      <link>https://www.ithome.com/1/027/805.htm</link>
-      <description>…董事长兼 CEO 雷军在微博发文，称自己上次到青岛出差喝了一瓶崂山白花蛇草水，“我觉得挺好喝的，好像没有网上说的那么夸张”。 同时他还表示：“欢迎青岛朋友 11 月 22 日前到青岛小米汽车门店，可以免费领取崂山白花蛇草水，先到先得！” 崂山白花蛇草水是青岛本土特色草本饮品，也是IT之家办公室的常见饮品， 青岛本地商超日常均价 6 元 / 罐 ，该饮品长期因口味独特在网络上被讨论，部分消费者将其归入口味反…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:55f21d8c6d79831b</guid>
-      <pubDate>Mon, 16 Nov 2026 16:52:45 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>轻信短视频“英伟达 RTX 5080 显卡降价近万元”虚假消息，杭州一居民被骗 1.58 万元</title>
-      <link>https://www.ithome.com/1/027/778.htm</link>
-      <description>…西湖”公众号消息，杭州西湖区居民小杨（化名）近日因轻信短视频中的低价显卡信息，遭遇电信网络诈骗，损失 1.58 万元。 IT之家参考通报获悉，11 月 5 日，小杨在家中刷手机时看到一条视频，称有显卡降价出售。小杨私聊对方商定款式和价格后，对方发来一个网店地址。 小杨发现网店标价与双方商定价格差距较大，提出质疑。 对方称可以改价，随后又以“平台有价格保护”为由，引导小杨到另一二手平台下单。小杨在该二手…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:bfec04bb6b799b55</guid>
-      <pubDate>Mon, 16 Nov 2026 16:52:45 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>2026 年度电影总票房破 320 亿，《飞驰人生 3》《欢迎来龙餐馆》《功夫女足》暂列前三</title>
-      <link>https://www.ithome.com/1/027/431.htm</link>
-      <description>…飞驰人生 3 欢迎来龙餐馆 功夫女足 八仙！ 给阿嬷的情书 蜘蛛侠：崭新之日 镖人：风起大漠 惊蛰无声 熊出没 · 年年有熊 奥德赛 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:7b9223f96a77990a</guid>
-      <pubDate>Mon, 16 Nov 2026 00:44:01 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>百万级 CAR-T 抗癌药首次纳入我国基本医保，患者自付降至 10 万元以内</title>
-      <link>https://www.ithome.com/1/027/136.htm</link>
-      <description>…化。 其中， 百万级 CAR-T 抗癌疗法迎来历史性突破，药明巨诺瑞基奥仑赛注射液（商品名：倍诺达 ® ）首次被纳入基本医保，患者经医保报销后，自付费用将降至 10 万元以内 。此次“天价药”得以大幅降价进入基本医保，核心在于关键原材料实现国产化，能够大幅压缩生产成本。 此外，上月国家医保局已将医保钱包迭代升级到 2.0 版，支持国家医保服务平台 App 及支付宝小程序、线下经办窗口等多种渠道办理跨省…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:0b5f8a2b90e99e4c</guid>
-      <pubDate>Sat, 14 Nov 2026 16:25:23 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>国产全飞秒设备进入临床试验阶段，未来近视手术有望降价</title>
-      <link>https://www.ithome.com/1/026/800.htm</link>
-      <description>IT之家 11 月 13 日消息，据央视财经今日报道，长期以来，国内近视手术大多依赖进口设备，做手术的患者都要缴纳一笔“开机费”，综合治疗费用很高。 如今， 国产全飞秒设备已进入临床试验阶段 。未来，飞秒手术的价格将更亲民。 另据“仙居发布”消息，国内首款飞秒激光角膜屈光治疗机已进入临床试验阶段， 预计明年 6 月完成临床并正式上市 。 国产设备单眼激光扫描仅需 9 秒左右， 切削精度可达到国际先…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:208784b0d49ca223</guid>
-      <pubDate>Fri, 13 Nov 2026 16:58:05 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>物理驱动合作生存恐怖游戏《危险等级》今日结束抢先体验：国区售价 40 元，支持简体中文</title>
-      <link>https://www.ithome.com/1/026/427.htm</link>
-      <description>…Legends 系列中的 Kitsune、Dragon、Unicorn、Minotaur、Kelpie 五款 DLC 单独售价均为 18 元，捆绑包打包价 87.3 元（Kitsune DLC 当前折扣后 15.30 元）。另有三款发行商合集包可选：Hazard Levels 豪华版捆绑包 114.57 元（含 6 个项目，立省 10%）、Wales Interactive Developer Co…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5dbb42dffb691c95</guid>
-      <pubDate>Fri, 13 Nov 2026 01:49:33 +0800</pubDate>
       <category>资讯·IT之家</category>
     </item>
   </channel>
