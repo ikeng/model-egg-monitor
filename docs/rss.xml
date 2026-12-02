@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 02:26:36 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:41:17 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -34,7 +34,7 @@
     <item>
       <title>Latest news</title>
       <link>https://mistral.ai/news</link>
-      <description>…6, 2026 By Mistral Company Hallo, Deutschland! Mistral Opens German Hub in Munich to Advance Industrial AI in Europe’s Largest Economy September 28, 2026 By Mistral Company Mistral and Mozilla are bringi…</description>
+      <description>…December 2, 2026 By Mistral Research Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding December 2, 2026 By Mistral En…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:17fe1240de605060</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Mistral</category>
@@ -58,7 +58,7 @@
     <item>
       <title>Compare AI Models: Pricing, Context &amp; Benchmarks</title>
       <link>https://openrouter.ai/models</link>
-      <description>…it. by amazon Dec 1, 2026 1.05M context $1 /M input tokens $3 /M output tokens ScaleDown: Toolcall (free) Toolcall (free) Free variant 10.4B tokens Toolcall is a Constrained Decoding Model (CDM) from Scal…</description>
+      <description>…the latest model in the Flint family. by recursive Dec 2, 2026 262K context Recursive: Flint 1.1 (free) Flint 1.1 (free) Free variant 251M tokens Flint 1.1 is an open-weight mixture-of-experts model fro…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dc10bd1ef35e32f</guid>
       <pubDate>Sat, 14 Nov 2026 01:27:10 +0800</pubDate>
       <category>OpenRouter</category>
@@ -88,20 +88,28 @@
       <category>智谱 GLM</category>
     </item>
     <item>
-      <title>Token fraud is here and it’s BAD (YouTube)</title>
-      <link>https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/</link>
-      <description>…post ) Claire describes the flood of token fraud she has seen from groups abusing the product&#39;s free trial, sometimes just to get free AI usage but often to resell tokens or run other commercial enterprises…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:2539a41342689930</guid>
-      <pubDate>Fri, 20 Nov 2026 17:30:30 +0800</pubDate>
-      <category>资讯·Simon Willison</category>
-    </item>
-    <item>
       <title>Different Types of API Keys and Rate Limits</title>
       <link>https://docs.cohere.com/docs/rate-limits</link>
       <description>…- v1 API: https://docs.cohere.com/v1/llms.txt Cohere offers two kinds of API keys: evaluation keys (free but limited in usage), and production keys (paid and much less limited in usage). You can create a…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:325373ce89188f63</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Cohere</category>
+    </item>
+    <item>
+      <title>01.AI - Make AI work</title>
+      <link>https://www.01.ai/</link>
+      <description>…to Advancing the AI Transformation of Industries Read more → 01.AI and Neijiang Launch an Industrial AI Hub in Sichuan to Advance Regional AI Transformation Read more → Kazakhstan Decree Draws on Kai-…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:3c571e58ddac8e15</guid>
+      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
+      <category>零一万物 01.AI</category>
+    </item>
+    <item>
+      <title>智享 AI · 特惠活动</title>
+      <link>https://tongyi.aliyun.com/</link>
+      <description>全新 Qoder 发布 你的智能体工作台 含 2,000 Credits ¥ 29 .9 /首月 ￥59/月 立即购买</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:3ec1d0c087540604</guid>
+      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
+      <category>通义千问</category>
     </item>
     <item>
       <title>Pricing</title>
@@ -128,6 +136,14 @@
       <category>Perplexity</category>
     </item>
     <item>
+      <title>体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新</title>
+      <link>http://www.geekpark.net/news/374701</link>
+      <description>头图来源：AI 生成 11 月 24 日上午，豆包旗下个人智能体「小豆」正式开启公测，公测阶段采用邀请制，用户凭邀请码开通，并获得相应的免费额度。 最近热度有所回落的 Personal AI 领域，终于迎来了一个备受关注的大厂玩家。 两个月前，Meta Muse 在北美上线，据 Sensor Tower 数据，其上线 40 天美国下载量即突破…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:4b555a1cb25c93eb</guid>
+      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
+      <category>资讯·极客公园</category>
+    </item>
+    <item>
       <title>GPU Cloud Pricing</title>
       <link>https://www.runpod.io/pricing</link>
       <description>…Dedicated GPU clusters with guaranteed availability, custom configurations, SLA-backed uptime, and discounted rates for enterprises scaling to 10,000+ GPUs. Talk to an engineer GPU 1mo 3mo 6mo 12mo 12mo+ B20…</description>
@@ -136,20 +152,20 @@
       <category>RunPod</category>
     </item>
     <item>
+      <title>Pricing | Grok</title>
+      <link>https://cursor.com/pricing</link>
+      <description>Free $ 0 /month Get started Limited AI usage AI features Limited Chat requests Limited Grok Build agent…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5126aacf495e0205</guid>
+      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
+      <category>Cursor</category>
+    </item>
+    <item>
       <title>Pricing: Pay per second for GPUs and CPUs</title>
       <link>https://modal.com/pricing</link>
       <description>…GiB / sec *minimum of 128 MiB per container Volumes $ 0.09 0 . 0 9 / GiB / mo *includes 1 TiB / mo free Network Egress $ 0.04 0 . 0 4 / GiB *See plan for included usage / mo Model APIs / 1M tokens Model…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:573469f2620924c1</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Modal</category>
-    </item>
-    <item>
-      <title>模型价格</title>
-      <link>https://www.volcengine.com/docs/82379/1099320</link>
-      <description>…​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ doubao-seedream-5-0-pro ​ 按生图场景区分定价 ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
-      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
-      <category>火山方舟·豆包</category>
     </item>
     <item>
       <title>Plans &amp; pricing</title>
@@ -178,7 +194,7 @@
     <item>
       <title>Plans and Pricing | Devin</title>
       <link>https://windsurf.com/pricing</link>
-      <description>…the perfect plan for your journey SWE-2.1, our latest model, is now available → INDIVIDUAL PLANS Free $0 Download Light quota to code with agents Limited model availability Unlimited inline edits Unlim…</description>
+      <description>…Teams Access to Devin Bots Share and collaborate with multiplayer sessions 2 concurrent sessions in Free mode per user SAML/OIDC SSO Cost controls with 3 usage tiers Centralized billing Slack channel supp…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:747206776c9a56c4</guid>
       <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
       <category>Windsurf</category>
@@ -190,6 +206,14 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:74b59133ae9afdfe</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>硅基流动 SiliconFlow</category>
+    </item>
+    <item>
+      <title>乐道沈斐：买车不该只因为换电，明年要让更多人喜欢乐道</title>
+      <link>https://www.leiphone.com/category/industrynews/AkeSp3hpvgeZgqc6.html</link>
+      <description>…一台车推送了两个大版本，对智能座舱和智能驾驶做了60多项升级，达到行业比较领先的水平。 还有一点非常重要，整个乐道团队保持了比较好的定力。我去年4月到乐道，印象当中L60的售价从那时到现在没有做过任何降价，甚至增加了一些配置，价格有一点点回升。硬件不担心、软件持续迭代、价格稳定，再加上运营上的动作，保值率是一个结果，可以保持下去。 俞斌：乐道从第一天开始，做车就不是为了比输赢而做产品定义。第一，围绕家…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:84a8da8e08db0d08</guid>
+      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
+      <category>资讯·雷锋网</category>
     </item>
     <item>
       <title>Mistral Pricing</title>
@@ -328,36 +352,68 @@
       <category>Replicate</category>
     </item>
     <item>
-      <title>智享 AI · 特惠活动</title>
-      <link>https://tongyi.aliyun.com/</link>
-      <description>全新 Qoder 发布 你的智能体工作台 含 2,000 Credits ¥ 59 /首月 立即购买</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:3ec1d0c087540604</guid>
-      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
-      <category>通义千问</category>
+      <title>Keyrings and TextOrca: a diversity</title>
+      <link>https://mistral.ai/news/keyrings-textorca-watermark/</link>
+      <description></description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:0b583c827926c9a1</guid>
+      <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
+      <category>Mistral</category>
     </item>
     <item>
-      <title>01.AI - Make AI work</title>
-      <link>https://www.01.ai/</link>
-      <description>…to Advancing the AI Transformation of Industries Read more → 01.AI and Neijiang Launch an Industrial AI Hub in Sichuan to Advance Regional AI Transformation Read more → Kazakhstan Decree Draws on Kai-…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:3c571e58ddac8e15</guid>
-      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
-      <category>零一万物 01.AI</category>
+      <title>PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验</title>
+      <link>https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html</link>
+      <description>…并通过 SGS 静态、动态与 120 分钟长时间佩戴评估，获得了SGS的Premium Performance Mark。 PICO Space Pro不仅带来了极致轻量化和舒适的体验，性能也同样不打折扣。传统一体式 MR 设备受限于头戴端的体积、散热与重量约束，算力释放始终存在天花板。PICO Space Pro 采用创新的双芯分体架构，在性能与重量间找到了平衡。 PICO Space Pro 采用…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e845e37b8a2b92cb</guid>
+      <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
+      <category>资讯·雷锋网</category>
     </item>
     <item>
-      <title>Pricing | Grok</title>
-      <link>https://cursor.com/pricing</link>
-      <description>Free $ 0 /month Get started Limited AI usage AI features Limited Chat requests Limited Grok Build agent…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5126aacf495e0205</guid>
-      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
-      <category>Cursor</category>
+      <title>李斌谈蔚来2027年增长：ES8一年多卖了17万辆之后，下一个增长点在哪？</title>
+      <link>https://www.leiphone.com/category/transportation/TDiKNwXL1iqY92W3.html</link>
+      <description>…和内部经营改革。他回顾称，公司在2025年第四季度实现盈利，2026年第一、第二季度经营利润转正。现场同时谈到了季度盈利和经营利润两个口径，李斌未给出2026年全年利润指引。 谈到行业竞争，李斌强调，降价可能在短期内提高销量，但经营收益未必同步增加。他以碳酸锂、铜和存储芯片为例：当需求集中涌向同一类零部件，采购量变大也可能遇到价格上涨。尤其是存储芯片，车企现在要和其他AI应用争夺供应。李斌举例称，ES…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:8c7f574186785731</guid>
+      <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
+      <category>资讯·雷锋网</category>
     </item>
     <item>
-      <title>乐道沈斐：买车不该只因为换电，明年要让更多人喜欢乐道</title>
-      <link>https://www.leiphone.com/category/industrynews/AkeSp3hpvgeZgqc6.html</link>
-      <description>…一台车推送了两个大版本，对智能座舱和智能驾驶做了60多项升级，达到行业比较领先的水平。 还有一点非常重要，整个乐道团队保持了比较好的定力。我去年4月到乐道，印象当中L60的售价从那时到现在没有做过任何降价，甚至增加了一些配置，价格有一点点回升。硬件不担心、软件持续迭代、价格稳定，再加上运营上的动作，保值率是一个结果，可以保持下去。 俞斌：乐道从第一天开始，做车就不是为了比输赢而做产品定义。第一，围绕家…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:84a8da8e08db0d08</guid>
+      <title>中国移动多地下线咪咕产品：话费支付体系已切割，到期自动退订</title>
+      <link>https://www.ithome.com/1/036/012.htm</link>
+      <description>…付点播版 2022999800038431 巨会养车 12 次普通洗车券第三方支付点播版 2022999800038434 巨会养车内饰干洗券第三方支付点播版 2022999800038432 海马体代金券（100 元）第三方支付点播版 2022999800021522 平安健康 e 疗宝尊享版年卡第三方支付点播版 2022999800021529 闪修侠上门清理手机软件垃圾第三方支付点播版 20229…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c4cd205e3f3ce90e</guid>
+      <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>小米 YU7 全新配色「靛石绿」实车亮相广州车展，12 月选装限时免费</title>
+      <link>https://www.ithome.com/1/036/010.htm</link>
+      <description>…全新颜色「靛石绿」实车已到广州车展小米汽车展台现场 。小米官方还放出了新配色实车现场照。 ▲ 图源：小米汽车官方微博（后同） 值得一提的是，小米 YU7「靛石绿」车漆价值 7000 元，12 月限时免费。</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:98e928bd40ecf820</guid>
+      <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>Token fraud is here and it’s BAD (YouTube)</title>
+      <link>https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/</link>
+      <description>…post ) Claire describes the flood of token fraud she has seen from groups abusing the product&#39;s free trial, sometimes just to get free AI usage but often to resell tokens or run other commercial enterprises…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:2539a41342689930</guid>
+      <pubDate>Fri, 20 Nov 2026 17:30:30 +0800</pubDate>
+      <category>资讯·Simon Willison</category>
+    </item>
+    <item>
+      <title>杨植麟的 Taste，梁文锋的克制：Kimi 与 DeepSeek 开始换打法</title>
+      <link>https://www.leiphone.com/category/yanxishe/qBGJoe6Fbp3l0JpP.html</link>
+      <description>…DeepSeek早期的选择则更多围绕基础模型架构和训练效率展开。2024年5月，DeepSeek-V2凭借架构创新降低了推理成本，并以低价API引发国内模型市场的降价潮。梁文锋后来解释，抢用户并非主要目的，降价既因为成本降低，也因为他认为AI应该是普惠的、人人都用得起的东西。与其通过应用争夺用户，DeepSeek更愿意先提高模型本身的能力，再通过开放技术让开发者和…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:57d84907e7eea978</guid>
       <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
       <category>资讯·雷锋网</category>
+    </item>
+    <item>
+      <title>模型价格</title>
+      <link>https://www.volcengine.com/docs/82379/1099320</link>
+      <description>…​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ doubao-seedream-5-0-pro ​ 按生图场景区分定价 ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
+      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
+      <category>火山方舟·豆包</category>
     </item>
     <item>
       <title>TRAE个人开发助理2.0发布：上线移动端和云端电脑，自动化任务主动接管</title>
@@ -374,22 +430,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:f34070590bfb98da</guid>
       <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
       <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>杨植麟的 Taste，梁文锋的克制：Kimi 与 DeepSeek 开始换打法</title>
-      <link>https://www.leiphone.com/category/yanxishe/qBGJoe6Fbp3l0JpP.html</link>
-      <description>…DeepSeek早期的选择则更多围绕基础模型架构和训练效率展开。2024年5月，DeepSeek-V2凭借架构创新降低了推理成本，并以低价API引发国内模型市场的降价潮。梁文锋后来解释，抢用户并非主要目的，降价既因为成本降低，也因为他认为AI应该是普惠的、人人都用得起的东西。与其通过应用争夺用户，DeepSeek更愿意先提高模型本身的能力，再通过开放技术让开发者和…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:57d84907e7eea978</guid>
-      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新</title>
-      <link>http://www.geekpark.net/news/374701</link>
-      <description>头图来源：AI 生成 11 月 24 日上午，豆包旗下个人智能体「小豆」正式开启公测，公测阶段采用邀请制，用户凭邀请码开通，并获得相应的免费额度。 最近热度有所回落的 Personal AI 领域，终于迎来了一个备受关注的大厂玩家。 两个月前，Meta Muse 在北美上线，据 Sensor Tower 数据，其上线 40 天美国下载量即突破…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:4b555a1cb25c93eb</guid>
-      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
-      <category>资讯·极客公园</category>
     </item>
     <item>
       <title>千问AI双11，好价好AI</title>
@@ -766,46 +806,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:220d70cfa2090633</guid>
       <pubDate>Wed, 11 Nov 2026 01:24:30 +0800</pubDate>
       <category>OpenAI</category>
-    </item>
-    <item>
-      <title>黄仁勋被曝考虑重返英伟达担任CEO！其硅谷盟友正施压董事会；女子因拒绝给HR带咖啡被取消面试，BOSS直聘回应；李牧青出任AI公司联席CEO</title>
-      <link>https://www.leiphone.com/category/zaobao/QP6ok2UwM4JBsMEx.html</link>
-      <description>…百万” 6.重磅！闻泰科技发布关于荷兰企业法庭作出临时措施裁定的声明 7.比亚迪辟谣收购“某数字能源”：无任何事实依据 8.连马斯克自己都嫌贵！吐槽特斯拉Cybercab每月花2000买FSD：喊话要降价 今日头条 黄仁勋被曝考虑重返英伟达担任 CEO！其硅谷盟友正施压董事会 11月16日消息， 据英媒报道，黄仁勋正考虑重返英伟达担任首席执行官，其硅谷盟友也在向公司董事会施压，推动恢复他的职务。 据多…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:565adf67658050d1</guid>
-      <pubDate>Tue, 17 Nov 2026 03:57:18 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>2026年Q3酒店业财报：降价的没换来客人，涨价的守住了?</title>
-      <link>https://www.tmtpost.com/8209385.html</link>
-      <description>2026年三季度酒店业最新财报来了。</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:b5eb0f8ea115a3ba</guid>
-      <pubDate>Wed, 18 Nov 2026 17:35:55 +0800</pubDate>
-      <category>资讯·钛媒体</category>
-    </item>
-    <item>
-      <title>Steam 新一周游戏销量榜公布：《欧卡 2》75% 折扣登顶，国区《影之刃零》连续霸榜</title>
-      <link>https://www.ithome.com/1/028/540.htm</link>
-      <description>…11 月 17 日消息，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 11 月 10 日 - 2026 年 11 月 17 日，无免费游戏），《欧洲卡车模拟 2》以 75% 折扣强势登顶全球榜，其全新 DLC《欧洲卡车模拟 2 - Coaches》与《欧洲卡车模拟 2 - Iceland》双双首次进入榜单，国区方面《影之刃零》继续蝉联榜首。 全球榜单： 欧洲卡车模拟 2 使命…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:b3a789fcc87e83af</guid>
-      <pubDate>Wed, 18 Nov 2026 02:58:56 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>Work at the Frontier: AI’s effect on freelance work</title>
-      <link>https://openai.com/index/ai-effect-on-freelance-work</link>
-      <description>New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:06fd976ba9f9eab9</guid>
-      <pubDate>Wed, 11 Nov 2026 01:24:30 +0800</pubDate>
-      <category>OpenAI</category>
-    </item>
-    <item>
-      <title>消息称苹果破例与三星洽谈 DRAM 长期供货协议，已启动最后磋商</title>
-      <link>https://www.ithome.com/1/028/325.htm</link>
-      <description>…从 明年上半年开始供货 。协议将规定 DRAM 最低供货量，具体价格则根据未来市场行情确定。 苹果向来以采购条件苛刻著称，凭借强势买方地位尽可能压低供应商的利润。苹果通常只签短期合同，每次续约还会要求降价。一名半导体行业人士称：“以苹果过去的采购作风来看，这次与三星签订长期供货协议，是 以往很难想象的破例之举 。” 业界认为， 存储芯片供应日趋紧张 ，是苹果改变采购策略的重要原因。为了保证 iPhon…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:f3e49962c182a5ca</guid>
-      <pubDate>Tue, 17 Nov 2026 17:58:35 +0800</pubDate>
-      <category>资讯·IT之家</category>
     </item>
   </channel>
 </rss>

@@ -1,21 +1,18 @@
-# 赛博鸡蛋日报 2026-12-02 02:26
+# 赛博鸡蛋日报 2026-12-03 07:41
 
 > 每日两次监控大模型厂商公开活动，发现"赛博鸡蛋"。
 > 仅做提醒与资讯，不自动领取，不登录，不绕过风控。
 
-今日新增：8
+今日新增：5
 需登录确认：0
 失败源：1
 
 ## 新增
-- [通义千问] 智享 AI · 特惠活动 | 全新 Qoder 发布 你的智能体工作台 含 2,000 Credits ¥ 59 /首月 立即购买 | 状态：待领取 | 需登录：否 | [链接](https://tongyi.aliyun.com/)
-- [零一万物 01.AI] 01.AI - Make AI work | …to Advancing the AI Transformation of Industries Read more → 01.AI and Neijiang Launch an Industrial AI Hub in Sichuan to Advance Regional AI Transformation Read more → Kazakhstan Decree Draws on Kai-… | 状态：待领取 | 需登录：否 | [链接](https://www.01.ai/)
-- [Cursor] Pricing | Grok | Free $ 0 /month Get started Limited AI usage AI features Limited Chat requests Limited Grok Build agent… | 状态：待领取 | 需登录：否 | [链接](https://cursor.com/pricing)
-- [资讯·雷锋网] 乐道沈斐：买车不该只因为换电，明年要让更多人喜欢乐道 | …一台车推送了两个大版本，对智能座舱和智能驾驶做了60多项升级，达到行业比较领先的水平。 还有一点非常重要，整个乐道团队保持了比较好的定力。我去年4月到乐道，印象当中L60的售价从那时到现在没有做过任何降价，甚至增加了一些配置，价格有一点点回升。硬件不担心、软件持续迭代、价格稳定，再加上运营上的动作，保值率是一个结果，可以保持下去。 俞斌：乐道从第一天开始，做车就不是为了比输赢而做产品定义。第一，围绕家… | 状态：待领取 | 需登录：否 | [链接](https://www.leiphone.com/category/industrynews/AkeSp3hpvgeZgqc6.html)
-- [资讯·雷锋网] TRAE个人开发助理2.0发布：上线移动端和云端电脑，自动化任务主动接管 | …以在手机上交办任务、查看产物并继续沟通，交给云端电脑执行的任务，在本地电脑关机后仍可继续运行。 目前，TRAE宝 2.0 版本正在灰度中，11 月 30 日 0 点至 12 月 2 日 0 点，会员可限时免费体验开发小助理 TRAE 宝。 TRAE 宝是 TRAE 内置的个人开发助理，用户以自然语言交办任务，它负责拆解工作项、安排执行，并汇报进展和产物。1.0 阶段，TRAE 宝的执行环境仅支持本地电脑，… | 状态：待领取 | 需登录：否 | [链接](https://www.leiphone.com/category/industrynews/IIqY1nQBwRTDSkWU.html)
-- [资讯·雷锋网] 热到融化的城市、十年后的自己、一条街的一千年：MAGI-2 上手实测 | …1165 分，紧跟它后面的是 Dreamina Seedance 2.5，1161。一个创业团队站在了字节的模型上方。（雷峰网） 最重要的是这支视频的成本仅仅只要 15 元。 本次我们有幸拿到该模型的内测资格，并对它进行了一系列测评。 01 MAGI-2 是什么 MAGI-2 是 Sand.ai 新发布的视频生成模型。卖点能力基本可以概括为： 一次最长生成 30 秒、1080P/25 帧，画面和声音一起制… | 状态：待领取 | 需登录：否 | [链接](https://www.leiphone.com/category/yanxishe/znbtdWKqJWRPSoWT.html)
-- [资讯·雷锋网] 杨植麟的 Taste，梁文锋的克制：Kimi 与 DeepSeek 开始换打法 | …DeepSeek早期的选择则更多围绕基础模型架构和训练效率展开。2024年5月，DeepSeek-V2凭借架构创新降低了推理成本，并以低价API引发国内模型市场的降价潮。梁文锋后来解释，抢用户并非主要目的，降价既因为成本降低，也因为他认为AI应该是普惠的、人人都用得起的东西。与其通过应用争夺用户，DeepSeek更愿意先提高模型本身的能力，再通过开放技术让开发者和… | 状态：待领取 | 需登录：否 | [链接](https://www.leiphone.com/category/yanxishe/qBGJoe6Fbp3l0JpP.html)
-- [资讯·极客公园] 体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新 | 头图来源：AI 生成 11 月 24 日上午，豆包旗下个人智能体「小豆」正式开启公测，公测阶段采用邀请制，用户凭邀请码开通，并获得相应的免费额度。 最近热度有所回落的 Personal AI 领域，终于迎来了一个备受关注的大厂玩家。 两个月前，Meta Muse 在北美上线，据 Sensor Tower 数据，其上线 40 天美国下载量即突破… | 状态：待领取 | 需登录：否 | [链接](http://www.geekpark.net/news/374701)
+- [Mistral] Keyrings and TextOrca: a diversity |  | 状态：待领取 | 需登录：否 | [链接](https://mistral.ai/news/keyrings-textorca-watermark/)
+- [资讯·雷锋网] PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验 | …并通过 SGS 静态、动态与 120 分钟长时间佩戴评估，获得了SGS的Premium Performance Mark。 PICO Space Pro不仅带来了极致轻量化和舒适的体验，性能也同样不打折扣。传统一体式 MR 设备受限于头戴端的体积、散热与重量约束，算力释放始终存在天花板。PICO Space Pro 采用创新的双芯分体架构，在性能与重量间找到了平衡。 PICO Space Pro 采用… | 状态：待领取 | 需登录：否 | [链接](https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html)
+- [资讯·雷锋网] 李斌谈蔚来2027年增长：ES8一年多卖了17万辆之后，下一个增长点在哪？ | …和内部经营改革。他回顾称，公司在2025年第四季度实现盈利，2026年第一、第二季度经营利润转正。现场同时谈到了季度盈利和经营利润两个口径，李斌未给出2026年全年利润指引。 谈到行业竞争，李斌强调，降价可能在短期内提高销量，但经营收益未必同步增加。他以碳酸锂、铜和存储芯片为例：当需求集中涌向同一类零部件，采购量变大也可能遇到价格上涨。尤其是存储芯片，车企现在要和其他AI应用争夺供应。李斌举例称，ES… | 状态：待领取 | 需登录：否 | [链接](https://www.leiphone.com/category/transportation/TDiKNwXL1iqY92W3.html)
+- [资讯·IT之家] 中国移动多地下线咪咕产品：话费支付体系已切割，到期自动退订 | …付点播版 2022999800038431 巨会养车 12 次普通洗车券第三方支付点播版 2022999800038434 巨会养车内饰干洗券第三方支付点播版 2022999800038432 海马体代金券（100 元）第三方支付点播版 2022999800021522 平安健康 e 疗宝尊享版年卡第三方支付点播版 2022999800021529 闪修侠上门清理手机软件垃圾第三方支付点播版 20229… | 状态：待领取 | 需登录：否 | [链接](https://www.ithome.com/1/036/012.htm)
+- [资讯·IT之家] 小米 YU7 全新配色「靛石绿」实车亮相广州车展，12 月选装限时免费 | …全新颜色「靛石绿」实车已到广州车展小米汽车展台现场 。小米官方还放出了新配色实车现场照。 ▲ 图源：小米汽车官方微博（后同） 值得一提的是，小米 YU7「靛石绿」车漆价值 7000 元，12 月限时免费。 | 状态：待领取 | 需登录：否 | [链接](https://www.ithome.com/1/036/010.htm)
 
 ## 失败 / 失效
 - 源 `https://api-docs.deepseek.com/news/` (html)：HTTPError: 404 Client Error: Not Found for url: https://api-docs.deepseek.com/news/
