@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:41:17 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:45:32 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -32,9 +32,17 @@
       <category>GitHub Copilot</category>
     </item>
     <item>
+      <title>Keyrings and TextOrca: a diversity</title>
+      <link>https://mistral.ai/news/keyrings-textorca-watermark/</link>
+      <description></description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:0b583c827926c9a1</guid>
+      <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
+      <category>Mistral</category>
+    </item>
+    <item>
       <title>Latest news</title>
       <link>https://mistral.ai/news</link>
-      <description>…December 2, 2026 By Mistral Research Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding December 2, 2026 By Mistral En…</description>
+      <description>…December 3, 2026 By Mistral Research Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding December 2, 2026 By Mistral En…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:17fe1240de605060</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Mistral</category>
@@ -50,7 +58,7 @@
     <item>
       <title>OpenRouter FAQ</title>
       <link>https://openrouter.ai/docs/faq</link>
-      <description>…a fee of 5% . Is there a fee for using my own provider keys (BYOK)? Yes. BYOK has a plan-dependent free allowance measured by list-price inference cost, not request count. Pay-as-you-go includes $25,000…</description>
+      <description>…a fee of 5%. Is there a fee for using my own provider keys (BYOK)? Yes. BYOK has a plan-dependent free allowance measured by list-price inference cost, not request count. Pay-as-you-go includes $25,000…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1d3f6027b51f1841</guid>
       <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
       <category>OpenRouter</category>
@@ -58,7 +66,7 @@
     <item>
       <title>Compare AI Models: Pricing, Context &amp; Benchmarks</title>
       <link>https://openrouter.ai/models</link>
-      <description>…the latest model in the Flint family. by recursive Dec 2, 2026 262K context Recursive: Flint 1.1 (free) Flint 1.1 (free) Free variant 251M tokens Flint 1.1 is an open-weight mixture-of-experts model fro…</description>
+      <description>…. See the speech-to-text guide . by microsoft Dec 3, 2026 $0.10/hour Recursive: Flint Latest (free) Flint Latest (free) Free variant This model always redirects to the latest model in the Flint fami…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dc10bd1ef35e32f</guid>
       <pubDate>Sat, 14 Nov 2026 01:27:10 +0800</pubDate>
       <category>OpenRouter</category>
@@ -118,14 +126,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:42ae868e6042a7ae</guid>
       <pubDate>Tue, 03 Nov 2026 16:54:01 +0800</pubDate>
       <category>Fireworks AI</category>
-    </item>
-    <item>
-      <title>豆包个人 AI 助理「小豆」开启公测；存储承压，小米三季度经调整净利润下滑近六成；红果短剧上线时间管理功能 | 极客早知道</title>
-      <link>http://www.geekpark.net/news/374438</link>
-      <description>豆包旗下 AI 个人助理「小豆」开启公测，能够帮你处理日常事务 11 月 24 日消息，豆包官方今天宣布「小豆」正式开启公测，采用邀请制开放。用户凭邀请码即可开启体验，并获赠一定量免费额度。 小豆是豆包旗下的 AI 个人助理产品，采用对话式交互方式，在用户明确指令与授权范围内，协助你高效处理日常事务。官方宣称它是「一个懂你，还能主动帮你办事的豆包」。未来，小豆上的能力与体验也将逐步在豆…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:440d8ae825c16871</guid>
-      <pubDate>Wed, 25 Nov 2026 18:45:21 +0800</pubDate>
-      <category>资讯·极客公园</category>
     </item>
     <item>
       <title>Pricing</title>
@@ -208,14 +208,6 @@
       <category>硅基流动 SiliconFlow</category>
     </item>
     <item>
-      <title>乐道沈斐：买车不该只因为换电，明年要让更多人喜欢乐道</title>
-      <link>https://www.leiphone.com/category/industrynews/AkeSp3hpvgeZgqc6.html</link>
-      <description>…一台车推送了两个大版本，对智能座舱和智能驾驶做了60多项升级，达到行业比较领先的水平。 还有一点非常重要，整个乐道团队保持了比较好的定力。我去年4月到乐道，印象当中L60的售价从那时到现在没有做过任何降价，甚至增加了一些配置，价格有一点点回升。硬件不担心、软件持续迭代、价格稳定，再加上运营上的动作，保值率是一个结果，可以保持下去。 俞斌：乐道从第一天开始，做车就不是为了比输赢而做产品定义。第一，围绕家…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:84a8da8e08db0d08</guid>
-      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
       <title>Mistral Pricing</title>
       <link>https://mistral.ai/pricing</link>
       <description>…Luxembourg Malta Netherlands Poland Portugal Romania Slovakia Slovenia Spain Sweden United Kingdom Free Your personal AI agent for everyday tasks. Test out Vibe’s capabilities. Access on web and mobile.…</description>
@@ -226,10 +218,18 @@
     <item>
       <title>Try NVIDIA NIM APIs</title>
       <link>https://build.nvidia.com/explore/discover</link>
-      <description>…Climate &amp; Weather Safety &amp; Moderation Industries Automotive Financial Services Healthcare Industrial Robotics Start Building with your DGX Spark Explore step-by-step playbooks, including setting up Ne…</description>
+      <description>…by the community, optimized and accelerated by NVIDIA&#39;s enterprise-ready inference runtime. NVIDIA Free Endpoint nemotron-3.5-super-vl-120b-a12b Nemotron 3.5 Super early-access reasoning model for agenti…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:8a143abe5f3a9d8b</guid>
       <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
       <category>NVIDIA NIM</category>
+    </item>
+    <item>
+      <title>李斌谈蔚来2027年增长：ES8一年多卖了17万辆之后，下一个增长点在哪？</title>
+      <link>https://www.leiphone.com/category/transportation/TDiKNwXL1iqY92W3.html</link>
+      <description>…和内部经营改革。他回顾称，公司在2025年第四季度实现盈利，2026年第一、第二季度经营利润转正。现场同时谈到了季度盈利和经营利润两个口径，李斌未给出2026年全年利润指引。 谈到行业竞争，李斌强调，降价可能在短期内提高销量，但经营收益未必同步增加。他以碳酸锂、铜和存储芯片为例：当需求集中涌向同一类零部件，采购量变大也可能遇到价格上涨。尤其是存储芯片，车企现在要和其他AI应用争夺供应。李斌举例称，ES…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:8c7f574186785731</guid>
+      <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
+      <category>资讯·雷锋网</category>
     </item>
     <item>
       <title>API Pricing</title>
@@ -298,7 +298,7 @@
     <item>
       <title>阿里云百炼模型价格</title>
       <link>https://help.aliyun.com/zh/model-studio/billing-for-model-studio</link>
-      <description>…Batch 调用 ，其输入和输出 Token 单价均按实时推理价格的 50%计费；若模型支持 上下文缓存 ，仅输入 Token 享有折扣。两者不能同时生效。 说明 以下模型仅在华北 2（北京）地域下有免费额度，其他地域均无免费额度。 华北 2（北京） 模型 ID（Model ID） 模式 单次请求的输入 Token 数 输入单价（每百万 Token） 输出单价（每百万 Token） 思维链+回答 免费…</description>
+      <description>…响计费的因素：若模型支持 Batch 调用 ，其输入和输出 Token 单价均按实时推理价格的 50%计费；若模型支持 上下文缓存 ，仅输入 Token 享有折扣。两者不能同时生效。 说明 下表所列的免费额度仅适用于华北 2（北京）地域。 华北 2（北京） 模型 ID（Model ID） 模式 单次请求的输入 Token 数 输入单价（每百万 Token） 输出单价（每百万 Token） 思维链+回答…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:cb7b29bd71a9e5c3</guid>
       <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
       <category>通义千问</category>
@@ -328,9 +328,17 @@
       <category>OpenAI</category>
     </item>
     <item>
+      <title>PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验</title>
+      <link>https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html</link>
+      <description>…并通过 SGS 静态、动态与 120 分钟长时间佩戴评估，获得了SGS的Premium Performance Mark。 PICO Space Pro不仅带来了极致轻量化和舒适的体验，性能也同样不打折扣。传统一体式 MR 设备受限于头戴端的体积、散热与重量约束，算力释放始终存在天花板。PICO Space Pro 采用创新的双芯分体架构，在性能与重量间找到了平衡。 PICO Space Pro 采用…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e845e37b8a2b92cb</guid>
+      <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
       <title>定价概览</title>
       <link>https://platform.minimaxi.com/document/price</link>
-      <description>…符数包括标点等 Token与字符比（估算）：1600 中文字符约消耗 1000 tokens 视频 立即充值 H3 系列旗舰模型 模型 输出分辨率 输出视频 每秒 输入视频 每秒 输入图片 每张 超出免费额度后 MiniMax-H3 画质优先，适合高品质视频创作 2K ¥0.80 ¥0.20 768P ¥0.50 ¥0.20 MiniMax-H3-Highspeed 兼顾质量与速度，适合日常内容创作…</description>
+      <description>…设为 priority 即可启用。该层级按标准价格的 1.5 倍计费。 视频 立即充值 H3 系列旗舰模型 模型 输出分辨率 输出视频 每秒 输入视频 每秒 输入图片 每张 超出免费额度后 MiniMax-H3 画质优先，适合高品质视频创作 2K ¥0.80 ¥0.20 768P ¥0.50 ¥0.20 MiniMax-H3-Highspeed 兼顾质量与速度，适合日常内容创作…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:efff6cc6ac0e23bf</guid>
       <pubDate>Wed, 14 Oct 2026 22:49:18 +0800</pubDate>
       <category>MiniMax</category>
@@ -352,42 +360,66 @@
       <category>Replicate</category>
     </item>
     <item>
-      <title>Keyrings and TextOrca: a diversity</title>
-      <link>https://mistral.ai/news/keyrings-textorca-watermark/</link>
-      <description></description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:0b583c827926c9a1</guid>
-      <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
-      <category>Mistral</category>
+      <title>Momentic builds software tests that adapt as products change</title>
+      <link>https://openai.com/business/customer-stories/momentic</link>
+      <description>…2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e1dcc79450fde770</guid>
+      <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
+      <category>OpenAI</category>
     </item>
     <item>
-      <title>PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验</title>
-      <link>https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html</link>
-      <description>…并通过 SGS 静态、动态与 120 分钟长时间佩戴评估，获得了SGS的Premium Performance Mark。 PICO Space Pro不仅带来了极致轻量化和舒适的体验，性能也同样不打折扣。传统一体式 MR 设备受限于头戴端的体积、散热与重量约束，算力释放始终存在天花板。PICO Space Pro 采用创新的双芯分体架构，在性能与重量间找到了平衡。 PICO Space Pro 采用…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e845e37b8a2b92cb</guid>
-      <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
+      <title>How OpenAlex went from week</title>
+      <link>https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks</link>
+      <description>OpenAlex is a non-profit that develops a free and open catalog of the world&#39;s research...</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:79011273563fd247</guid>
+      <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
+      <category>Databricks</category>
+    </item>
+    <item>
+      <title>速卖通YouTube合作后首个黑五，5万博主在视频里挂上速卖通链接</title>
+      <link>https://www.leiphone.com/category/industrynews/BEeVM2flxV7AhyWb.html</link>
+      <description>…五迎来高峰。平台数据显示，11月27日黑五当天，联盟GMV相比日常实现6倍爆发。 美国知名导购网站Slickdeals在首页为速卖通设置了固定推广位，消费者查优惠时，可以点链接进入速卖通购买。巴西头部折扣平台联合3D打印机Anycubic、游戏手柄GameSir等中国品牌开展专场直播，向当地消费者介绍商品和促销优惠。 速卖通持续为中国品牌拓展海外推广渠道。2025年，速卖通推出Brand+，为中国品牌…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a2a499abe7c5d5cf</guid>
+      <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
       <category>资讯·雷锋网</category>
     </item>
     <item>
-      <title>李斌谈蔚来2027年增长：ES8一年多卖了17万辆之后，下一个增长点在哪？</title>
-      <link>https://www.leiphone.com/category/transportation/TDiKNwXL1iqY92W3.html</link>
-      <description>…和内部经营改革。他回顾称，公司在2025年第四季度实现盈利，2026年第一、第二季度经营利润转正。现场同时谈到了季度盈利和经营利润两个口径，李斌未给出2026年全年利润指引。 谈到行业竞争，李斌强调，降价可能在短期内提高销量，但经营收益未必同步增加。他以碳酸锂、铜和存储芯片为例：当需求集中涌向同一类零部件，采购量变大也可能遇到价格上涨。尤其是存储芯片，车企现在要和其他AI应用争夺供应。李斌举例称，ES…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:8c7f574186785731</guid>
-      <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
-      <category>资讯·雷锋网</category>
+      <title>IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场</title>
+      <link>http://www.geekpark.net/news/374871</link>
+      <description>…区，为了保证良好的活动环境，活动现场禁止食用螺蛳粉、臭豆腐、辣条、泡面等味道浓烈的食物。 12 月 5 日 - 6 日，凭参会证件（包含嘉宾证/观众证/媒体证/展商证/工作证），到以下合作店铺享受专属折扣😎 1. 㞭客烘焙 DAICO. BAKERY（751 店）极客公园创新大会 【专属 9 折优惠】 2. 新西兰餐厅 Cafe Flatwhite（798 店）极客公园创新大会 【专属 9 折优惠】…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:2f875df619ee7f18</guid>
+      <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
+      <category>资讯·极客公园</category>
     </item>
     <item>
-      <title>中国移动多地下线咪咕产品：话费支付体系已切割，到期自动退订</title>
-      <link>https://www.ithome.com/1/036/012.htm</link>
-      <description>…付点播版 2022999800038431 巨会养车 12 次普通洗车券第三方支付点播版 2022999800038434 巨会养车内饰干洗券第三方支付点播版 2022999800038432 海马体代金券（100 元）第三方支付点播版 2022999800021522 平安健康 e 疗宝尊享版年卡第三方支付点播版 2022999800021529 闪修侠上门清理手机软件垃圾第三方支付点播版 20229…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c4cd205e3f3ce90e</guid>
-      <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
-      <category>资讯·IT之家</category>
+      <title>豆包个人 AI 助理「小豆」开启公测；存储承压，小米三季度经调整净利润下滑近六成；红果短剧上线时间管理功能 | 极客早知道</title>
+      <link>http://www.geekpark.net/news/374438</link>
+      <description>豆包旗下 AI 个人助理「小豆」开启公测，能够帮你处理日常事务 11 月 24 日消息，豆包官方今天宣布「小豆」正式开启公测，采用邀请制开放。用户凭邀请码即可开启体验，并获赠一定量免费额度。 小豆是豆包旗下的 AI 个人助理产品，采用对话式交互方式，在用户明确指令与授权范围内，协助你高效处理日常事务。官方宣称它是「一个懂你，还能主动帮你办事的豆包」。未来，小豆上的能力与体验也将逐步在豆…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:440d8ae825c16871</guid>
+      <pubDate>Wed, 25 Nov 2026 18:45:21 +0800</pubDate>
+      <category>资讯·极客公园</category>
+    </item>
+    <item>
+      <title>乐道沈斐：买车不该只因为换电，明年要让更多人喜欢乐道</title>
+      <link>https://www.leiphone.com/category/industrynews/AkeSp3hpvgeZgqc6.html</link>
+      <description>…一台车推送了两个大版本，对智能座舱和智能驾驶做了60多项升级，达到行业比较领先的水平。 还有一点非常重要，整个乐道团队保持了比较好的定力。我去年4月到乐道，印象当中L60的售价从那时到现在没有做过任何降价，甚至增加了一些配置，价格有一点点回升。硬件不担心、软件持续迭代、价格稳定，再加上运营上的动作，保值率是一个结果，可以保持下去。 俞斌：乐道从第一天开始，做车就不是为了比输赢而做产品定义。第一，围绕家…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:84a8da8e08db0d08</guid>
+      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
+      <category>资讯·雷锋网</category>
     </item>
     <item>
       <title>小米 YU7 全新配色「靛石绿」实车亮相广州车展，12 月选装限时免费</title>
       <link>https://www.ithome.com/1/036/010.htm</link>
       <description>…全新颜色「靛石绿」实车已到广州车展小米汽车展台现场 。小米官方还放出了新配色实车现场照。 ▲ 图源：小米汽车官方微博（后同） 值得一提的是，小米 YU7「靛石绿」车漆价值 7000 元，12 月限时免费。</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:98e928bd40ecf820</guid>
+      <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>中国移动多地下线咪咕产品：话费支付体系已切割，到期自动退订</title>
+      <link>https://www.ithome.com/1/036/012.htm</link>
+      <description>…付点播版 2022999800038431 巨会养车 12 次普通洗车券第三方支付点播版 2022999800038434 巨会养车内饰干洗券第三方支付点播版 2022999800038432 海马体代金券（100 元）第三方支付点播版 2022999800021522 平安健康 e 疗宝尊享版年卡第三方支付点播版 2022999800021529 闪修侠上门清理手机软件垃圾第三方支付点播版 20229…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c4cd205e3f3ce90e</guid>
       <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
       <category>资讯·IT之家</category>
     </item>
@@ -774,38 +806,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:ea4c29b396ea2217</guid>
       <pubDate>Thu, 19 Nov 2026 17:43:34 +0800</pubDate>
       <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>ChatGPT Plus for veterans and servicemembers</title>
-      <link>https://openai.com/index/chatgpt-plus-for-veterans</link>
-      <description>More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers.</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:35fb57602c97775c</guid>
-      <pubDate>Wed, 11 Nov 2026 16:42:22 +0800</pubDate>
-      <category>OpenAI</category>
-    </item>
-    <item>
-      <title>DeepSeek 悄悄收紧免费额度，或因算力资源紧张所致</title>
-      <link>https://www.oschina.net/news/503610</link>
-      <description>11 月 16 日，「DeepSeek 使用额度已达上限」冲上热搜。多名用户反馈，App 和网页端同时收紧了限制，而且一次收了三条。 最直接的一条：超过 7 天没交互的长对话不能再接着聊。页面上的原话是「因算力不足，不再支持 7 天不活跃的长对话」，系统给出的办法是新开一个对话，或者把历史记录导出去。 单次输入的文字上限也被...</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5588e6b3492f62b8</guid>
-      <pubDate>Tue, 17 Nov 2026 17:58:35 +0800</pubDate>
-      <category>资讯·开源中国</category>
-    </item>
-    <item>
-      <title>腾讯：WorkBuddy 最近七天收入按年化折算超 5 亿美元，三季度收入是第二季度的 5 倍以上</title>
-      <link>https://www.ithome.com/1/029/110.htm</link>
-      <description>…中国大语言模型日均 Token 用量最高 AI 产品 》 《 腾讯：受芯片限制影响，训练下一代模型将需要更长时间 》 《 腾讯高管：预计 2028 年 AI 投入产出效率改善，得益于基础设施复用、硬件降价与算力效率提升 》</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:da80b2ec8cb10702</guid>
-      <pubDate>Thu, 19 Nov 2026 02:33:57 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>Helping caregivers use AI in everyday life</title>
-      <link>https://openai.com/index/helping-caregivers-use-ai-in-everyday-life</link>
-      <description>OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skil…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:220d70cfa2090633</guid>
-      <pubDate>Wed, 11 Nov 2026 01:24:30 +0800</pubDate>
-      <category>OpenAI</category>
     </item>
   </channel>
 </rss>
