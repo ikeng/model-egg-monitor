@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:45:32 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:36:26 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -96,9 +96,17 @@
       <category>智谱 GLM</category>
     </item>
     <item>
+      <title>IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场</title>
+      <link>http://www.geekpark.net/news/374871</link>
+      <description>…区，为了保证良好的活动环境，活动现场禁止食用螺蛳粉、臭豆腐、辣条、泡面等味道浓烈的食物。 12 月 5 日 - 6 日，凭参会证件（包含嘉宾证/观众证/媒体证/展商证/工作证），到以下合作店铺享受专属折扣😎 1. 㞭客烘焙 DAICO. BAKERY（751 店）极客公园创新大会 【专属 9 折优惠】 2. 新西兰餐厅 Cafe Flatwhite（798 店）极客公园创新大会 【专属 9 折优惠】…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:2f875df619ee7f18</guid>
+      <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
+      <category>资讯·极客公园</category>
+    </item>
+    <item>
       <title>Different Types of API Keys and Rate Limits</title>
       <link>https://docs.cohere.com/docs/rate-limits</link>
-      <description>…- v1 API: https://docs.cohere.com/v1/llms.txt Cohere offers two kinds of API keys: evaluation keys (free but limited in usage), and production keys (paid and much less limited in usage). You can create a…</description>
+      <description>…- v1 API: https://docs.cohere.com/v1/llms.txt Cohere offers three kinds of API keys: Trial keys are free but limited in usage. Production keys are paid and much less limited in usage. Evaluation keys are…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:325373ce89188f63</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Cohere</category>
@@ -168,6 +176,14 @@
       <category>Modal</category>
     </item>
     <item>
+      <title>模型价格</title>
+      <link>https://www.volcengine.com/docs/82379/1099320</link>
+      <description>…​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ doubao-seedream-5-0-pro ​ 按生图场景区分定价 ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
+      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
+      <category>火山方舟·豆包</category>
+    </item>
+    <item>
       <title>Plans &amp; pricing</title>
       <link>https://www.anthropic.com/pricing</link>
       <description>Pricing Individual Team &amp; Enterprise API Free Try Claude $0 Free for everyone Try Claude Limited usage every 5 hours and every week * Chat on web…</description>
@@ -208,6 +224,14 @@
       <category>硅基流动 SiliconFlow</category>
     </item>
     <item>
+      <title>How OpenAlex went from week</title>
+      <link>https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks</link>
+      <description>OpenAlex is a non-profit that develops a free and open catalog of the world&#39;s research...</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:79011273563fd247</guid>
+      <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
+      <category>Databricks</category>
+    </item>
+    <item>
       <title>Mistral Pricing</title>
       <link>https://mistral.ai/pricing</link>
       <description>…Luxembourg Malta Netherlands Poland Portugal Romania Slovakia Slovenia Spain Sweden United Kingdom Free Your personal AI agent for everyday tasks. Test out Vibe’s capabilities. Access on web and mobile.…</description>
@@ -218,18 +242,10 @@
     <item>
       <title>Try NVIDIA NIM APIs</title>
       <link>https://build.nvidia.com/explore/discover</link>
-      <description>…by the community, optimized and accelerated by NVIDIA&#39;s enterprise-ready inference runtime. NVIDIA Free Endpoint nemotron-3.5-super-vl-120b-a12b Nemotron 3.5 Super early-access reasoning model for agenti…</description>
+      <description>…Climate &amp; Weather Safety &amp; Moderation Industries Automotive Financial Services Healthcare Industrial Robotics Start Building with your DGX Spark Explore step-by-step playbooks, including setting up Ne…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:8a143abe5f3a9d8b</guid>
       <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
       <category>NVIDIA NIM</category>
-    </item>
-    <item>
-      <title>李斌谈蔚来2027年增长：ES8一年多卖了17万辆之后，下一个增长点在哪？</title>
-      <link>https://www.leiphone.com/category/transportation/TDiKNwXL1iqY92W3.html</link>
-      <description>…和内部经营改革。他回顾称，公司在2025年第四季度实现盈利，2026年第一、第二季度经营利润转正。现场同时谈到了季度盈利和经营利润两个口径，李斌未给出2026年全年利润指引。 谈到行业竞争，李斌强调，降价可能在短期内提高销量，但经营收益未必同步增加。他以碳酸锂、铜和存储芯片为例：当需求集中涌向同一类零部件，采购量变大也可能遇到价格上涨。尤其是存储芯片，车企现在要和其他AI应用争夺供应。李斌举例称，ES…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:8c7f574186785731</guid>
-      <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
-      <category>资讯·雷锋网</category>
     </item>
     <item>
       <title>API Pricing</title>
@@ -328,12 +344,12 @@
       <category>OpenAI</category>
     </item>
     <item>
-      <title>PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验</title>
-      <link>https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html</link>
-      <description>…并通过 SGS 静态、动态与 120 分钟长时间佩戴评估，获得了SGS的Premium Performance Mark。 PICO Space Pro不仅带来了极致轻量化和舒适的体验，性能也同样不打折扣。传统一体式 MR 设备受限于头戴端的体积、散热与重量约束，算力释放始终存在天花板。PICO Space Pro 采用创新的双芯分体架构，在性能与重量间找到了平衡。 PICO Space Pro 采用…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e845e37b8a2b92cb</guid>
-      <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
-      <category>资讯·雷锋网</category>
+      <title>Momentic builds software tests that adapt as products change</title>
+      <link>https://openai.com/business/customer-stories/momentic</link>
+      <description>…2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e1dcc79450fde770</guid>
+      <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
+      <category>OpenAI</category>
     </item>
     <item>
       <title>定价概览</title>
@@ -360,20 +376,28 @@
       <category>Replicate</category>
     </item>
     <item>
-      <title>Momentic builds software tests that adapt as products change</title>
-      <link>https://openai.com/business/customer-stories/momentic</link>
-      <description>…2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e1dcc79450fde770</guid>
-      <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
-      <category>OpenAI</category>
+      <title>中国扫地机市场的「囚徒困境」：为什么越卖越不赚钱？</title>
+      <link>https://www.leiphone.com/category/weiwu/5iy3ju1HJOwGAc5V.html</link>
+      <description>…多少人真正赢得了这场竞争。 就是这样一个如火如荼的品类，在自己的大本营中国市场，却呈现出截然不同的景象：头部上市公司增收不增利，部分企业国内业务陷入亏损，代理商连年亏损、关店离场。 对每一个玩家来说，降价、压货、堆配置，都是眼前的理性选择；但当所有人同时这么做，结果就是集体的非理性——价格越来越低，营销费用越来越高，渠道利润越来越薄，没有人挣钱，也没有人敢先停下来。 问题是，这种困境为什么偏偏发生在中…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:ae5edcfa6fc66732</guid>
+      <pubDate>Sat, 05 Dec 2026 02:36:09 +0800</pubDate>
+      <category>资讯·雷锋网</category>
     </item>
     <item>
-      <title>How OpenAlex went from week</title>
-      <link>https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks</link>
-      <description>OpenAlex is a non-profit that develops a free and open catalog of the world&#39;s research...</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:79011273563fd247</guid>
-      <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
-      <category>Databricks</category>
+      <title>广汽充电网络布局已覆盖 31 省 242 城，自营充电桩 33049 根居车企第一</title>
+      <link>https://www.ithome.com/1/037/276.htm</link>
+      <description>…电免停 2 小时；江苏省南京华通科技园超充站配备 14 根枪。青海西宁、上海及浙江绍兴等地新增了目的地充电站。 其他区域新增站点包括河北张家口大境门景区超充站、山西长治欢乐太行谷超充站等。部分场站提供限时免费停车服务，海报底部提示部分内部场站不对外展示。 IT之家注：V2G（Vehicle-to-Grid）即车辆到电网技术，允许新能源汽车通过充电桩向电网反向输电，以支持电网调峰调频。目前广汽能源已布局 3…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:939f4d30b163940f</guid>
+      <pubDate>Sat, 05 Dec 2026 02:36:09 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>李斌谈蔚来2027年增长：ES8一年多卖了17万辆之后，下一个增长点在哪？</title>
+      <link>https://www.leiphone.com/category/transportation/TDiKNwXL1iqY92W3.html</link>
+      <description>…和内部经营改革。他回顾称，公司在2025年第四季度实现盈利，2026年第一、第二季度经营利润转正。现场同时谈到了季度盈利和经营利润两个口径，李斌未给出2026年全年利润指引。 谈到行业竞争，李斌强调，降价可能在短期内提高销量，但经营收益未必同步增加。他以碳酸锂、铜和存储芯片为例：当需求集中涌向同一类零部件，采购量变大也可能遇到价格上涨。尤其是存储芯片，车企现在要和其他AI应用争夺供应。李斌举例称，ES…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:8c7f574186785731</guid>
+      <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
+      <category>资讯·雷锋网</category>
     </item>
     <item>
       <title>速卖通YouTube合作后首个黑五，5万博主在视频里挂上速卖通链接</title>
@@ -384,12 +408,12 @@
       <category>资讯·雷锋网</category>
     </item>
     <item>
-      <title>IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场</title>
-      <link>http://www.geekpark.net/news/374871</link>
-      <description>…区，为了保证良好的活动环境，活动现场禁止食用螺蛳粉、臭豆腐、辣条、泡面等味道浓烈的食物。 12 月 5 日 - 6 日，凭参会证件（包含嘉宾证/观众证/媒体证/展商证/工作证），到以下合作店铺享受专属折扣😎 1. 㞭客烘焙 DAICO. BAKERY（751 店）极客公园创新大会 【专属 9 折优惠】 2. 新西兰餐厅 Cafe Flatwhite（798 店）极客公园创新大会 【专属 9 折优惠】…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:2f875df619ee7f18</guid>
-      <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
-      <category>资讯·极客公园</category>
+      <title>PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验</title>
+      <link>https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html</link>
+      <description>…并通过 SGS 静态、动态与 120 分钟长时间佩戴评估，获得了SGS的Premium Performance Mark。 PICO Space Pro不仅带来了极致轻量化和舒适的体验，性能也同样不打折扣。传统一体式 MR 设备受限于头戴端的体积、散热与重量约束，算力释放始终存在天花板。PICO Space Pro 采用创新的双芯分体架构，在性能与重量间找到了平衡。 PICO Space Pro 采用…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e845e37b8a2b92cb</guid>
+      <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
+      <category>资讯·雷锋网</category>
     </item>
     <item>
       <title>豆包个人 AI 助理「小豆」开启公测；存储承压，小米三季度经调整净利润下滑近六成；红果短剧上线时间管理功能 | 极客早知道</title>
@@ -438,14 +462,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:57d84907e7eea978</guid>
       <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
       <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>模型价格</title>
-      <link>https://www.volcengine.com/docs/82379/1099320</link>
-      <description>…​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ doubao-seedream-5-0-pro ​ 按生图场景区分定价 ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
-      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
-      <category>火山方舟·豆包</category>
     </item>
     <item>
       <title>TRAE个人开发助理2.0发布：上线移动端和云端电脑，自动化任务主动接管</title>
@@ -790,22 +806,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:3f41d9118eb4ec42</guid>
       <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
       <category>Google Gemini</category>
-    </item>
-    <item>
-      <title>继YouTube后，速卖通与全球头部联盟营销平台CJ达成战略合作</title>
-      <link>https://www.leiphone.com/category/industrynews/dDQc2ToCG7vy6d8x.html</link>
-      <description>…双方将以欧洲为起点，聚焦西班牙、德国、英国、波兰等重点国家推动规模化投放，依托CJ超100万个创作者生态，速卖通平台上的品牌与商家将获得包括内容媒体、优惠券平台、比价网站、创作者等多元渠道的即时触达能力。CJ的百万发布者生态与速卖通的本地履约能力叠加，为中国品牌构建“曝光—转化—履约”的完整闭环。 “此次合作是我们对‘全渠道商业’未来共同愿景迈出的重要一…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:9b913a71822b9e88</guid>
-      <pubDate>Wed, 18 Nov 2026 17:35:55 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>联力宣布限量活动：Edge V2 电源用户可免费领取短款主板、12V-2×6 供电线</title>
-      <link>https://www.ithome.com/1/029/521.htm</link>
-      <description>IT之家 11 月 19 日消息，联力 (LIAN LI) 昨日宣布一项限量活动：购买了其近期推出的 Edge 刃界 Gold / Platinum 电源的用户可 免费申请领取短款的主板和 12V-2×6 供电线 。 截至本文发稿时，本活动还剩余 773 个参与名额。 IT之家了解到，Edge V2 系列电源均配备标准长度的主板和 12V-2×6 供电线，同时 铂金效率的 1350W 款式还额外随…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:ea4c29b396ea2217</guid>
-      <pubDate>Thu, 19 Nov 2026 17:43:34 +0800</pubDate>
-      <category>资讯·IT之家</category>
     </item>
   </channel>
 </rss>

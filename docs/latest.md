@@ -1,17 +1,15 @@
-# 赛博鸡蛋日报 2026-12-04 10:45
+# 赛博鸡蛋日报 2026-12-05 02:36
 
 > 每日两次监控大模型厂商公开活动，发现"赛博鸡蛋"。
 > 仅做提醒与资讯，不自动领取，不登录，不绕过风控。
 
-今日新增：4
+今日新增：2
 需登录确认：0
 失败源：1
 
 ## 新增
-- [OpenAI] Momentic builds software tests that adapt as products change | …2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build. | 状态：待领取 | 需登录：否 | [链接](https://openai.com/business/customer-stories/momentic)
-- [Databricks] How OpenAlex went from week | OpenAlex is a non-profit that develops a free and open catalog of the world's research... | 状态：待领取 | 需登录：否 | [链接](https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks)
-- [资讯·雷锋网] 速卖通YouTube合作后首个黑五，5万博主在视频里挂上速卖通链接 | …五迎来高峰。平台数据显示，11月27日黑五当天，联盟GMV相比日常实现6倍爆发。 美国知名导购网站Slickdeals在首页为速卖通设置了固定推广位，消费者查优惠时，可以点链接进入速卖通购买。巴西头部折扣平台联合3D打印机Anycubic、游戏手柄GameSir等中国品牌开展专场直播，向当地消费者介绍商品和促销优惠。 速卖通持续为中国品牌拓展海外推广渠道。2025年，速卖通推出Brand+，为中国品牌… | 状态：待领取 | 需登录：否 | [链接](https://www.leiphone.com/category/industrynews/BEeVM2flxV7AhyWb.html)
-- [资讯·极客公园] IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场 | …区，为了保证良好的活动环境，活动现场禁止食用螺蛳粉、臭豆腐、辣条、泡面等味道浓烈的食物。 12 月 5 日 - 6 日，凭参会证件（包含嘉宾证/观众证/媒体证/展商证/工作证），到以下合作店铺享受专属折扣😎 1. 㞭客烘焙 DAICO. BAKERY（751 店）极客公园创新大会 【专属 9 折优惠】 2. 新西兰餐厅 Cafe Flatwhite（798 店）极客公园创新大会 【专属 9 折优惠】… | 状态：待领取 | 需登录：否 | [链接](http://www.geekpark.net/news/374871)
+- [资讯·雷锋网] 中国扫地机市场的「囚徒困境」：为什么越卖越不赚钱？ | …多少人真正赢得了这场竞争。 就是这样一个如火如荼的品类，在自己的大本营中国市场，却呈现出截然不同的景象：头部上市公司增收不增利，部分企业国内业务陷入亏损，代理商连年亏损、关店离场。 对每一个玩家来说，降价、压货、堆配置，都是眼前的理性选择；但当所有人同时这么做，结果就是集体的非理性——价格越来越低，营销费用越来越高，渠道利润越来越薄，没有人挣钱，也没有人敢先停下来。 问题是，这种困境为什么偏偏发生在中… | 状态：待领取 | 需登录：否 | [链接](https://www.leiphone.com/category/weiwu/5iy3ju1HJOwGAc5V.html)
+- [资讯·IT之家] 广汽充电网络布局已覆盖 31 省 242 城，自营充电桩 33049 根居车企第一 | …电免停 2 小时；江苏省南京华通科技园超充站配备 14 根枪。青海西宁、上海及浙江绍兴等地新增了目的地充电站。 其他区域新增站点包括河北张家口大境门景区超充站、山西长治欢乐太行谷超充站等。部分场站提供限时免费停车服务，海报底部提示部分内部场站不对外展示。 IT之家注：V2G（Vehicle-to-Grid）即车辆到电网技术，允许新能源汽车通过充电桩向电网反向输电，以支持电网调峰调频。目前广汽能源已布局 3… | 状态：待领取 | 需登录：否 | [链接](https://www.ithome.com/1/037/276.htm)
 
 ## 失败 / 失效
 - 源 `https://api-docs.deepseek.com/news/` (html)：HTTPError: 404 Client Error: Not Found for url: https://api-docs.deepseek.com/news/

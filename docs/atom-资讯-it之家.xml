@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://ikeng.github.io/model-egg-monitor/atom-资讯-it之家.xml</id>
   <title>赛博鸡蛋 · 资讯·IT之家</title>
-  <updated>2026-12-04T10:45:32+08:00</updated>
+  <updated>2026-12-05T02:36:27+08:00</updated>
   <subtitle>大模型厂商活动监控</subtitle>
   <link rel="self" href="https://ikeng.github.io/model-egg-monitor/atom-资讯-it之家.xml"/>
   <link rel="alternate" href="https://ikeng.github.io/model-egg-monitor/"/>
@@ -11,6 +11,25 @@
   <author>
     <name>ai-egg-monitor</name>
   </author>
+  <entry>
+    <id>tag:ai-egg-monitor,2026:activity:939f4d30b163940f</id>
+    <title>广汽充电网络布局已覆盖 31 省 242 城，自营充电桩 33049 根居车企第一</title>
+    <updated>2026-12-05T02:36:09+08:00</updated>
+    <published>2026-12-05T02:36:09+08:00</published>
+    <link rel="alternate" href="https://www.ithome.com/1/037/276.htm"/>
+    <author><name>资讯·IT之家</name></author>
+    <category term="资讯·IT之家"/>
+    <summary type="text">…电免停 2 小时；江苏省南京华通科技园超充站配备 14 根枪。青海西宁、上海及浙江绍兴等地新增了目的地充电站。 其他区域新增站点包括河北张家口大境门景区超充站、山西长治欢乐太行谷超充站等。部分场站提供限时免费停车服务，海报底部提示部分内部场站不对外展示。 IT之家注：V2G（Vehicle-to-Grid）即车辆到电网技术，允许新能源汽车通过充电桩向电网反向输电，以支持电网调峰调频。目前广汽能源已布局 3…</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：广汽充电网络布局已覆盖 31 省 242 城，自营充电桩 33049 根居车企第一&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…电免停 2 小时；江苏省南京华通科技园超充站配备 14 根枪。青海西宁、上海及浙江绍兴等地新增了目的地充电站。 其他区域新增站点包括河北张家口大境门景区超充站、山西长治欢乐太行谷超充站等。部分场站提供限时免费停车服务，海报底部提示部分内部场站不对外展示。 IT之家注：V2G（Vehicle-to-Grid）即车辆到电网技术，允许新能源汽车通过充电桩向电网反向输电，以支持电网调峰调频。目前广汽能源已布局 3…&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：限时免费&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-05T02:36:09+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-05T02:36:09+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/037/276.htm&#34;&gt;https://www.ithome.com/1/037/276.htm&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:ai-egg-monitor,2026:activity:98e928bd40ecf820</id>
     <title>小米 YU7 全新配色「靛石绿」实车亮相广州车展，12 月选装限时免费</title>
@@ -1891,24 +1910,5 @@
 &lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-10-15T22:36:15+08:00&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-10-15T22:36:15+08:00&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/013/425.htm&#34;&gt;https://www.ithome.com/1/013/425.htm&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:ai-egg-monitor,2026:activity:9ee0bd4f9cfc6a0a</id>
-    <title>2598 元 → 1664 元国补直降：大疆 Osmo Action 5 Pro 破冰新低</title>
-    <updated>2026-10-15T22:36:15+08:00</updated>
-    <published>2026-10-15T22:36:15+08:00</published>
-    <link rel="alternate" href="https://www.ithome.com/1/013/660.htm"/>
-    <author><name>资讯·IT之家</name></author>
-    <category term="资讯·IT之家"/>
-    <summary type="text">…活动可能随时变更，需以实付款为准】 大疆 Osmo Action 5 Pro 运动相机发布于 2024 年 9 月 19 日，标准套装售价 2598 元。 京东 11.11 大促期间，领取 240 元优惠券，叠加 15% 国补（立减 293.7 元）后仅需 1664.3 元： 京东 大疆 Osmo Action 5 Pro 标准套装 国补后 1664.3 元 领 240 元券 京东 11.11 红包至高…</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：2598 元 → 1664 元国补直降：大疆 Osmo Action 5 Pro 破冰新低&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…活动可能随时变更，需以实付款为准】 大疆 Osmo Action 5 Pro 运动相机发布于 2024 年 9 月 19 日，标准套装售价 2598 元。 京东 11.11 大促期间，领取 240 元优惠券，叠加 15% 国补（立减 293.7 元）后仅需 1664.3 元： 京东 大疆 Osmo Action 5 Pro 标准套装 国补后 1664.3 元 领 240 元券 京东 11.11 红包至高…&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：优惠券&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-10-15T22:36:15+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-10-15T22:36:15+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/013/660.htm&#34;&gt;https://www.ithome.com/1/013/660.htm&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
