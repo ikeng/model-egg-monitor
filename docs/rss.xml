@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 02:36:26 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:03:39 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -58,7 +58,7 @@
     <item>
       <title>OpenRouter FAQ</title>
       <link>https://openrouter.ai/docs/faq</link>
-      <description>…a fee of 5%. Is there a fee for using my own provider keys (BYOK)? Yes. BYOK has a plan-dependent free allowance measured by list-price inference cost, not request count. Pay-as-you-go includes $25,000…</description>
+      <description>….50 by crypto. Is there a fee for using my own provider keys (BYOK)? Yes. BYOK has a plan-dependent free allowance measured by list-price inference cost, not request count. Pay-as-you-go includes $25,000…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1d3f6027b51f1841</guid>
       <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
       <category>OpenRouter</category>
@@ -66,7 +66,7 @@
     <item>
       <title>Compare AI Models: Pricing, Context &amp; Benchmarks</title>
       <link>https://openrouter.ai/models</link>
-      <description>…. See the speech-to-text guide . by microsoft Dec 3, 2026 $0.10/hour Recursive: Flint Latest (free) Flint Latest (free) Free variant This model always redirects to the latest model in the Flint fami…</description>
+      <description>…and use Tinsel Alpha to carry out the individual steps. Tinsel Alpha is a stealth model offered free to use to gather feedback. OpenRouter routes requests to it and is not its developer, owner, or pro…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dc10bd1ef35e32f</guid>
       <pubDate>Sat, 14 Nov 2026 01:27:10 +0800</pubDate>
       <category>OpenRouter</category>
@@ -96,14 +96,6 @@
       <category>智谱 GLM</category>
     </item>
     <item>
-      <title>IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场</title>
-      <link>http://www.geekpark.net/news/374871</link>
-      <description>…区，为了保证良好的活动环境，活动现场禁止食用螺蛳粉、臭豆腐、辣条、泡面等味道浓烈的食物。 12 月 5 日 - 6 日，凭参会证件（包含嘉宾证/观众证/媒体证/展商证/工作证），到以下合作店铺享受专属折扣😎 1. 㞭客烘焙 DAICO. BAKERY（751 店）极客公园创新大会 【专属 9 折优惠】 2. 新西兰餐厅 Cafe Flatwhite（798 店）极客公园创新大会 【专属 9 折优惠】…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:2f875df619ee7f18</guid>
-      <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
-      <category>资讯·极客公园</category>
-    </item>
-    <item>
       <title>Different Types of API Keys and Rate Limits</title>
       <link>https://docs.cohere.com/docs/rate-limits</link>
       <description>…- v1 API: https://docs.cohere.com/v1/llms.txt Cohere offers three kinds of API keys: Trial keys are free but limited in usage. Production keys are paid and much less limited in usage. Evaluation keys are…</description>
@@ -130,7 +122,7 @@
     <item>
       <title>Pricing</title>
       <link>https://fireworks.ai/pricing</link>
-      <description>…See our inference rates or talk to us about a custom deployment. Muse Glimmer 30B SFT is free through November 30 In the UI and the Serverless Training API. No credit card required. Start a job…</description>
+      <description>…See our inference rates or talk to us about a custom deployment. Muse Glimmer 30B SFT is free through December 7th. In the UI and the Serverless Training API. No credit card required. Start a j…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:42ae868e6042a7ae</guid>
       <pubDate>Tue, 03 Nov 2026 16:54:01 +0800</pubDate>
       <category>Fireworks AI</category>
@@ -142,14 +134,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:454f941d51e15f39</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Perplexity</category>
-    </item>
-    <item>
-      <title>体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新</title>
-      <link>http://www.geekpark.net/news/374701</link>
-      <description>头图来源：AI 生成 11 月 24 日上午，豆包旗下个人智能体「小豆」正式开启公测，公测阶段采用邀请制，用户凭邀请码开通，并获得相应的免费额度。 最近热度有所回落的 Personal AI 领域，终于迎来了一个备受关注的大厂玩家。 两个月前，Meta Muse 在北美上线，据 Sensor Tower 数据，其上线 40 天美国下载量即突破…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:4b555a1cb25c93eb</guid>
-      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
-      <category>资讯·极客公园</category>
     </item>
     <item>
       <title>GPU Cloud Pricing</title>
@@ -178,7 +162,7 @@
     <item>
       <title>模型价格</title>
       <link>https://www.volcengine.com/docs/82379/1099320</link>
-      <description>…​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ doubao-seedream-5-0-pro ​ 按生图场景区分定价 ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
+      <description>…​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ Doubao-Seedream-5.0-pro ​ 按生图场景区分定价 ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
       <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
       <category>火山方舟·豆包</category>
@@ -198,14 +182,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:6036ae7091e69ce3</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Ollama</category>
-    </item>
-    <item>
-      <title>好消息，AI 可以替你打客服电话了；坏消息，电话那头也是 AI</title>
-      <link>http://www.geekpark.net/news/374536</link>
-      <description>…相关条款和问题经过，企业客服也没有必要再花五分钟问一遍「请问您今天遇到了什么问题」。 只不过，眼下的现实还没有这么先进。 孙雨润观察到，不少企业的 AI 客服仍然停留在初步问答和信息收集阶段。真正涉及降价、退款、处理争议时，往往还需要转给真人或更高权限的部门。 「相当于 AI 客服只是 Tier 1。」 AI 已经可以替企业接电话，却未必有权替企业作决定。 所以，双方 Agent 未来的核心问题，可能…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:73a7ff76da7bc514</guid>
-      <pubDate>Thu, 26 Nov 2026 18:17:55 +0800</pubDate>
-      <category>资讯·极客公园</category>
     </item>
     <item>
       <title>Plans and Pricing | Devin</title>
@@ -288,6 +264,14 @@
       <category>Cerebras</category>
     </item>
     <item>
+      <title>中国扫地机市场的「囚徒困境」：为什么越卖越不赚钱？</title>
+      <link>https://www.leiphone.com/category/weiwu/5iy3ju1HJOwGAc5V.html</link>
+      <description>…多少人真正赢得了这场竞争。 就是这样一个如火如荼的品类，在自己的大本营中国市场，却呈现出截然不同的景象：头部上市公司增收不增利，部分企业国内业务陷入亏损，代理商连年亏损、关店离场。 对每一个玩家来说，降价、压货、堆配置，都是眼前的理性选择；但当所有人同时这么做，结果就是集体的非理性——价格越来越低，营销费用越来越高，渠道利润越来越薄，没有人挣钱，也没有人敢先停下来。 问题是，这种困境为什么偏偏发生在中…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:ae5edcfa6fc66732</guid>
+      <pubDate>Sat, 05 Dec 2026 02:36:09 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
       <title>Newsroom \ Anthropic</title>
       <link>https://www.anthropic.com/news</link>
       <description>…General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API. Partnerships Oct 27, 2026 Oct 27,…</description>
@@ -360,14 +344,6 @@
       <category>MiniMax</category>
     </item>
     <item>
-      <title>智谱辟谣 GLM</title>
-      <link>http://www.geekpark.net/news/374546</link>
-      <description>…加快 25% 11 月 27 日消息，OpenAI 已紧急修复 GPT-6.2 上线初期的一项计费错误——此前该问题导致大多数用户使用 GPT-6.2 Astra 和 Sol 时，消耗的套餐额度按折扣价进行了计算。 OpenAI Codex 与 ChatGPT 负责人 Thibault Sottiaux（Tibo）表示，修复后，用户完成相同工作量时将消耗更多额度：与上周相比，Astra 用户触及使…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:f6d34beaec90b605</guid>
-      <pubDate>Fri, 27 Nov 2026 18:23:47 +0800</pubDate>
-      <category>资讯·极客公园</category>
-    </item>
-    <item>
       <title>Pricing</title>
       <link>https://replicate.com/pricing</link>
       <description>…are 50% until end of year Replicate glyph Explore Pricing Enterprise Docs Blog Sign in Try for free Menu Explore Pricing Enterprise Docs Blog Sign in Try for free Compare models in the Playground Pri…</description>
@@ -376,12 +352,28 @@
       <category>Replicate</category>
     </item>
     <item>
-      <title>中国扫地机市场的「囚徒困境」：为什么越卖越不赚钱？</title>
-      <link>https://www.leiphone.com/category/weiwu/5iy3ju1HJOwGAc5V.html</link>
-      <description>…多少人真正赢得了这场竞争。 就是这样一个如火如荼的品类，在自己的大本营中国市场，却呈现出截然不同的景象：头部上市公司增收不增利，部分企业国内业务陷入亏损，代理商连年亏损、关店离场。 对每一个玩家来说，降价、压货、堆配置，都是眼前的理性选择；但当所有人同时这么做，结果就是集体的非理性——价格越来越低，营销费用越来越高，渠道利润越来越薄，没有人挣钱，也没有人敢先停下来。 问题是，这种困境为什么偏偏发生在中…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:ae5edcfa6fc66732</guid>
-      <pubDate>Sat, 05 Dec 2026 02:36:09 +0800</pubDate>
-      <category>资讯·雷锋网</category>
+      <title>IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场</title>
+      <link>http://www.geekpark.net/news/374871</link>
+      <description>…区，为了保证良好的活动环境，活动现场禁止食用螺蛳粉、臭豆腐、辣条、泡面等味道浓烈的食物。 12 月 5 日 - 6 日，凭参会证件（包含嘉宾证/观众证/媒体证/展商证/工作证），到以下合作店铺享受专属折扣😎 1. 㞭客烘焙 DAICO. BAKERY（751 店）极客公园创新大会 【专属 9 折优惠】 2. 新西兰餐厅 Cafe Flatwhite（798 店）极客公园创新大会 【专属 9 折优惠】…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:2f875df619ee7f18</guid>
+      <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
+      <category>资讯·极客公园</category>
+    </item>
+    <item>
+      <title>体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新</title>
+      <link>http://www.geekpark.net/news/374701</link>
+      <description>头图来源：AI 生成 11 月 24 日上午，豆包旗下个人智能体「小豆」正式开启公测，公测阶段采用邀请制，用户凭邀请码开通，并获得相应的免费额度。 最近热度有所回落的 Personal AI 领域，终于迎来了一个备受关注的大厂玩家。 两个月前，Meta Muse 在北美上线，据 Sensor Tower 数据，其上线 40 天美国下载量即突破…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:4b555a1cb25c93eb</guid>
+      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
+      <category>资讯·极客公园</category>
+    </item>
+    <item>
+      <title>好消息，AI 可以替你打客服电话了；坏消息，电话那头也是 AI</title>
+      <link>http://www.geekpark.net/news/374536</link>
+      <description>…相关条款和问题经过，企业客服也没有必要再花五分钟问一遍「请问您今天遇到了什么问题」。 只不过，眼下的现实还没有这么先进。 孙雨润观察到，不少企业的 AI 客服仍然停留在初步问答和信息收集阶段。真正涉及降价、退款、处理争议时，往往还需要转给真人或更高权限的部门。 「相当于 AI 客服只是 Tier 1。」 AI 已经可以替企业接电话，却未必有权替企业作决定。 所以，双方 Agent 未来的核心问题，可能…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:73a7ff76da7bc514</guid>
+      <pubDate>Thu, 26 Nov 2026 18:17:55 +0800</pubDate>
+      <category>资讯·极客公园</category>
     </item>
     <item>
       <title>广汽充电网络布局已覆盖 31 省 242 城，自营充电桩 33049 根居车企第一</title>
@@ -390,6 +382,14 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:939f4d30b163940f</guid>
       <pubDate>Sat, 05 Dec 2026 02:36:09 +0800</pubDate>
       <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>智谱辟谣 GLM</title>
+      <link>http://www.geekpark.net/news/374546</link>
+      <description>…加快 25% 11 月 27 日消息，OpenAI 已紧急修复 GPT-6.2 上线初期的一项计费错误——此前该问题导致大多数用户使用 GPT-6.2 Astra 和 Sol 时，消耗的套餐额度按折扣价进行了计算。 OpenAI Codex 与 ChatGPT 负责人 Thibault Sottiaux（Tibo）表示，修复后，用户完成相同工作量时将消耗更多额度：与上周相比，Astra 用户触及使…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:f6d34beaec90b605</guid>
+      <pubDate>Fri, 27 Nov 2026 18:23:47 +0800</pubDate>
+      <category>资讯·极客公园</category>
     </item>
     <item>
       <title>李斌谈蔚来2027年增长：ES8一年多卖了17万辆之后，下一个增长点在哪？</title>
