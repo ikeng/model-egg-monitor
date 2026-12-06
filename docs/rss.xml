@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 18:03:39 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 17:44:32 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -96,6 +96,14 @@
       <category>智谱 GLM</category>
     </item>
     <item>
+      <title>IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场</title>
+      <link>http://www.geekpark.net/news/374871</link>
+      <description>…区，为了保证良好的活动环境，活动现场禁止食用螺蛳粉、臭豆腐、辣条、泡面等味道浓烈的食物。 12 月 5 日 - 6 日，凭参会证件（包含嘉宾证/观众证/媒体证/展商证/工作证），到以下合作店铺享受专属折扣😎 1. 㞭客烘焙 DAICO. BAKERY（751 店）极客公园创新大会 【专属 9 折优惠】 2. 新西兰餐厅 Cafe Flatwhite（798 店）极客公园创新大会 【专属 9 折优惠】…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:2f875df619ee7f18</guid>
+      <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
+      <category>资讯·极客公园</category>
+    </item>
+    <item>
       <title>Different Types of API Keys and Rate Limits</title>
       <link>https://docs.cohere.com/docs/rate-limits</link>
       <description>…- v1 API: https://docs.cohere.com/v1/llms.txt Cohere offers three kinds of API keys: Trial keys are free but limited in usage. Production keys are paid and much less limited in usage. Evaluation keys are…</description>
@@ -134,6 +142,14 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:454f941d51e15f39</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Perplexity</category>
+    </item>
+    <item>
+      <title>体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新</title>
+      <link>http://www.geekpark.net/news/374701</link>
+      <description>头图来源：AI 生成 11 月 24 日上午，豆包旗下个人智能体「小豆」正式开启公测，公测阶段采用邀请制，用户凭邀请码开通，并获得相应的免费额度。 最近热度有所回落的 Personal AI 领域，终于迎来了一个备受关注的大厂玩家。 两个月前，Meta Muse 在北美上线，据 Sensor Tower 数据，其上线 40 天美国下载量即突破…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:4b555a1cb25c93eb</guid>
+      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
+      <category>资讯·极客公园</category>
     </item>
     <item>
       <title>GPU Cloud Pricing</title>
@@ -352,20 +368,28 @@
       <category>Replicate</category>
     </item>
     <item>
-      <title>IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场</title>
-      <link>http://www.geekpark.net/news/374871</link>
-      <description>…区，为了保证良好的活动环境，活动现场禁止食用螺蛳粉、臭豆腐、辣条、泡面等味道浓烈的食物。 12 月 5 日 - 6 日，凭参会证件（包含嘉宾证/观众证/媒体证/展商证/工作证），到以下合作店铺享受专属折扣😎 1. 㞭客烘焙 DAICO. BAKERY（751 店）极客公园创新大会 【专属 9 折优惠】 2. 新西兰餐厅 Cafe Flatwhite（798 店）极客公园创新大会 【专属 9 折优惠】…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:2f875df619ee7f18</guid>
-      <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
-      <category>资讯·极客公园</category>
+      <title>上映 17 天，大逃杀电影《饥饿游戏：收获日出》中国内地票房破 8000 万</title>
+      <link>https://www.ithome.com/1/037/710.htm</link>
+      <description>…家注意到，这部大逃杀电影时长达到 158 分钟 / 2 小时 38 分钟，为迄今“饥饿游戏”电影里最长的一部，影片于 11 月 20 日在中国内地上映。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:ff3c70846df4772e</guid>
+      <pubDate>Sun, 06 Dec 2026 17:44:08 +0800</pubDate>
+      <category>资讯·IT之家</category>
     </item>
     <item>
-      <title>体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新</title>
-      <link>http://www.geekpark.net/news/374701</link>
-      <description>头图来源：AI 生成 11 月 24 日上午，豆包旗下个人智能体「小豆」正式开启公测，公测阶段采用邀请制，用户凭邀请码开通，并获得相应的免费额度。 最近热度有所回落的 Personal AI 领域，终于迎来了一个备受关注的大厂玩家。 两个月前，Meta Muse 在北美上线，据 Sensor Tower 数据，其上线 40 天美国下载量即突破…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:4b555a1cb25c93eb</guid>
-      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
-      <category>资讯·极客公园</category>
+      <title>腾讯云：12 月 8 日 0 点对混元 3D 3.6&amp;Texture 积分档位调整，标准、高清、8K 超清三档计费</title>
+      <link>https://www.ithome.com/1/037/707.htm</link>
+      <description>…计费按用户所选档位执行，用量与档位一一对应。同时，腾讯云对各档位的积分档位做了动态的调整，标准与高清档位所需积分相应优化，整体更贴合实际用量。 本次调整仅涉及积分档位划分，不涉及积分单价，用户已享有的折扣与所购资源均按原规则继续生效，现有权益不受影响。 型 功能 版本（具体参数对应） 调整前扣减积分 调整后积分 ﻿ Hy3D 3.6 ﻿ 单图生几何（image_base64/image_url） ge…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a4e830786a1e49dd</guid>
+      <pubDate>Sun, 06 Dec 2026 17:44:08 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>关店潮之后：摸索三年，超市是否摸出一条新路？</title>
+      <link>https://www.tmtpost.com/8230211.html</link>
+      <description>三年出清，超市走出低谷。这不是行情回暖，而是盈利范式换轨——从场地租金生意转向商品价值生意。会员店、硬折扣、生鲜熟食、平台店各认一种活法；复苏是结构性而非普涨。商业地产招商，须从看面积转向看商品力。</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:dbcae6e9d1e292e0</guid>
+      <pubDate>Sun, 06 Dec 2026 17:44:08 +0800</pubDate>
+      <category>资讯·钛媒体</category>
     </item>
     <item>
       <title>好消息，AI 可以替你打客服电话了；坏消息，电话那头也是 AI</title>
@@ -782,30 +806,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:2b55f6f436bc0aea</guid>
       <pubDate>Fri, 13 Nov 2026 16:58:05 +0800</pubDate>
       <category>OpenAI</category>
-    </item>
-    <item>
-      <title>创业者做 Personal Agent，有没有一线生机？</title>
-      <link>http://www.geekpark.net/news/373650</link>
-      <description>…。 大厂为什么下场？创业者又在面对什么难题？ 看看各家科技巨头的打法：Anthropic 把 Claude 的订阅定价压得远低于同等额度 API 的成本，时不时还刷新一次额度。各家也在客户端里纷纷推出免费额度吸引用户，还将免费时效一延再延。马斯克都忍不住在 X 上感慨，Grok Bot 的服务成本相对于其收入而言高得不可持续。 把用户吸引到自己的应用里跑任务，可以看得到用户设置了什么任务、如何分段提问、如…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e55dbcf6e9fdc20b</guid>
-      <pubDate>Sun, 08 Nov 2026 16:25:55 +0800</pubDate>
-      <category>资讯·极客公园</category>
-    </item>
-    <item>
-      <title>Epic 喜加一：《深渊之印》免费领取</title>
-      <link>https://www.ithome.com/1/029/710.htm</link>
-      <description>IT之家 11 月 20 日消息，Epic 本周送出的游戏是《深渊之印》，下周送出的游戏是《火之石 – 放置点击英雄 RPG》，《Bread and Fred》。 领取链接： 《Mark of the Deep》 IT之家附游戏简介： 深渊之印是一款史诗般的海盗冒险游戏，拥有强烈的叙事性，并融合了广受好评的银河恶魔城游戏与魂系游戏的惊险元素。 深渊之印是一款史诗般的海盗冒险游戏，拥有强烈的叙事性，…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:fde6861a233dcad5</guid>
-      <pubDate>Fri, 20 Nov 2026 02:45:37 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>Google Beam expands with new regions, partners, and customers</title>
-      <link>https://blog.google/innovation-and-ai/technology/research/google-beam-expansion/</link>
-      <description>Google Beam promotional animation</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:3f41d9118eb4ec42</guid>
-      <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
-      <category>Google Gemini</category>
     </item>
   </channel>
 </rss>
