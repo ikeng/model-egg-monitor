@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://ikeng.github.io/model-egg-monitor/atom-资讯-雷锋网.xml</id>
   <title>赛博鸡蛋 · 资讯·雷锋网</title>
-  <updated>2026-12-07T02:26:54+08:00</updated>
+  <updated>2026-12-07T18:51:49+08:00</updated>
   <subtitle>大模型厂商活动监控</subtitle>
   <link rel="self" href="https://ikeng.github.io/model-egg-monitor/atom-资讯-雷锋网.xml"/>
   <link rel="alternate" href="https://ikeng.github.io/model-egg-monitor/"/>
@@ -11,6 +11,25 @@
   <author>
     <name>ai-egg-monitor</name>
   </author>
+  <entry>
+    <id>tag:ai-egg-monitor,2026:activity:277ca96f39d8a5b0</id>
+    <title>具身数采的风向变了：模型公司正在成为主角</title>
+    <updated>2026-12-07T18:51:25+08:00</updated>
+    <published>2026-12-07T18:51:25+08:00</published>
+    <link rel="alternate" href="https://www.leiphone.com/category/robot/vJOlLDfAcNzIM8i2.html"/>
+    <author><name>资讯·雷锋网</name></author>
+    <category term="资讯·雷锋网"/>
+    <summary type="text">…先说 舒适度 。无本体采集靠人穿戴、握持设备长时间作业，如果设备过重、不合身、不好操作，采集人员会更容易疲惫，而疲惫直接反映在数据上，就是动作变形、轨迹抖动、有效时长下降，数据的有效性和一致性都会打折扣。 墨奇在这两台设备上花的功夫，单看参数可能不显眼，实际都是冲着“长时不累”去的。比如他们的Ego头梁带与双侧绑带可以调节，适配不同头围，配上柔软衬垫和亲肤织物，能缓解长时佩戴的压迫感。另外UMI整机…</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·雷锋网&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：具身数采的风向变了：模型公司正在成为主角&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…先说 舒适度 。无本体采集靠人穿戴、握持设备长时间作业，如果设备过重、不合身、不好操作，采集人员会更容易疲惫，而疲惫直接反映在数据上，就是动作变形、轨迹抖动、有效时长下降，数据的有效性和一致性都会打折扣。 墨奇在这两台设备上花的功夫，单看参数可能不显眼，实际都是冲着“长时不累”去的。比如他们的Ego头梁带与双侧绑带可以调节，适配不同头围，配上柔软衬垫和亲肤织物，能缓解长时佩戴的压迫感。另外UMI整机…&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：折扣&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-07T18:51:25+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-07T18:51:25+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.leiphone.com/category/robot/vJOlLDfAcNzIM8i2.html&#34;&gt;https://www.leiphone.com/category/robot/vJOlLDfAcNzIM8i2.html&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:ai-egg-monitor,2026:activity:ae5edcfa6fc66732</id>
     <title>中国扫地机市场的「囚徒困境」：为什么越卖越不赚钱？</title>
