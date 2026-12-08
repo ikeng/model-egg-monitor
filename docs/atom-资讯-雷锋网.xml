@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://ikeng.github.io/model-egg-monitor/atom-资讯-雷锋网.xml</id>
   <title>赛博鸡蛋 · 资讯·雷锋网</title>
-  <updated>2026-12-07T18:51:49+08:00</updated>
+  <updated>2026-12-08T20:41:30+08:00</updated>
   <subtitle>大模型厂商活动监控</subtitle>
   <link rel="self" href="https://ikeng.github.io/model-egg-monitor/atom-资讯-雷锋网.xml"/>
   <link rel="alternate" href="https://ikeng.github.io/model-egg-monitor/"/>
@@ -11,6 +11,25 @@
   <author>
     <name>ai-egg-monitor</name>
   </author>
+  <entry>
+    <id>tag:ai-egg-monitor,2026:activity:55ee09d8da669813</id>
+    <title>钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始</title>
+    <updated>2026-12-08T20:41:07+08:00</updated>
+    <published>2026-12-08T20:41:07+08:00</published>
+    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html"/>
+    <author><name>资讯·雷锋网</name></author>
+    <category term="资讯·雷锋网"/>
+    <summary type="text">…本，内置扭矩传感器，可实时感知关节输出力矩，为碰撞检测、柔顺控制等力控应用提供硬件基础。 参数同级，售价降低 60%，整机厂商由此多了一条兼顾性能与成本的选型路径。 从关节到整机，为量产铺路 关节模组降价的效应，会从单个部件延伸到整机，为整机厂商在定价、配置和部署节奏上腾出空间，以更高性价比推动更多应用场景落地。整机价格下探，应用门槛随之降低；部署规模扩大后，又会反过来摊薄零部件成本，形成正向循环。…</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·雷锋网&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…本，内置扭矩传感器，可实时感知关节输出力矩，为碰撞检测、柔顺控制等力控应用提供硬件基础。 参数同级，售价降低 60%，整机厂商由此多了一条兼顾性能与成本的选型路径。 从关节到整机，为量产铺路 关节模组降价的效应，会从单个部件延伸到整机，为整机厂商在定价、配置和部署节奏上腾出空间，以更高性价比推动更多应用场景落地。整机价格下探，应用门槛随之降低；部署规模扩大后，又会反过来摊薄零部件成本，形成正向循环。…&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：降价&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-08T20:41:07+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-08T20:41:07+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html&#34;&gt;https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:ai-egg-monitor,2026:activity:277ca96f39d8a5b0</id>
     <title>具身数采的风向变了：模型公司正在成为主角</title>

@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 18:51:49 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:41:30 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -350,6 +350,22 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:fa59899fb80cc144</guid>
       <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
       <category>Replicate</category>
+    </item>
+    <item>
+      <title>钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始</title>
+      <link>https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html</link>
+      <description>…本，内置扭矩传感器，可实时感知关节输出力矩，为碰撞检测、柔顺控制等力控应用提供硬件基础。 参数同级，售价降低 60%，整机厂商由此多了一条兼顾性能与成本的选型路径。 从关节到整机，为量产铺路 关节模组降价的效应，会从单个部件延伸到整机，为整机厂商在定价、配置和部署节奏上腾出空间，以更高性价比推动更多应用场景落地。整机价格下探，应用门槛随之降低；部署规模扩大后，又会反过来摊薄零部件成本，形成正向循环。…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:55ee09d8da669813</guid>
+      <pubDate>Tue, 08 Dec 2026 20:41:07 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
+      <title>SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道</title>
+      <link>http://www.geekpark.net/news/375031</link>
+      <description>…通过模型蒸馏推出 V14 Lite 版本适配旧硬件，但 HW3 仍难以运行完整的 FSD V15，也无法满足无监督驾驶的硬件需求。 对于已花费约 6.4 万元购买 FSD 的老车主，马斯克认可通过购车折扣或权益迁移提供补偿的思路，但具体方案和退款政策尚未公布。这意味着部分老车主可能需要更换新车，才能体验完整的新一代 FSD 功能。（来源：TechWeb） 一加推出 OnePlus Pad Go 2r…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e24afadbe9465645</guid>
+      <pubDate>Tue, 08 Dec 2026 20:41:07 +0800</pubDate>
+      <category>资讯·极客公园</category>
     </item>
     <item>
       <title>具身数采的风向变了：模型公司正在成为主角</title>
@@ -790,22 +806,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:26bf35d5cbf2e270</guid>
       <pubDate>Thu, 19 Nov 2026 17:43:34 +0800</pubDate>
       <category>资讯·开源中国</category>
-    </item>
-    <item>
-      <title>Lazada双11：品牌商城贡献近八成成交，天猫一键轻出海增长超200%</title>
-      <link>https://www.leiphone.com/category/industrynews/eimD3gxofdJcSrVY.html</link>
-      <description>…种草和达人直播推广街头运动风格女装品牌FPA、Crying Center，两者成交增长显著。在菲律宾，Lazada则为各个运动鞋品牌搭建起面向当地球鞋爱好者的推广渠道，通过球鞋社群种草、买手博主推荐和折扣信息分享，让品牌商品精准触达当地运动消费人群。 好商品也要被看见。Cube Asia报告显示，超过八成的消费者经常在电商平台之外发现商品，社交媒体和内容推荐已成为重要的购物入口。顺应这一趋势，Laza…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:8220ebebc82acb52</guid>
-      <pubDate>Sat, 21 Nov 2026 02:12:27 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>千问办公押注 Team Agent，企业 AI 的流水线时刻真的来了</title>
-      <link>http://www.geekpark.net/news/373760</link>
-      <description>…得完整的上下文却需要企业把完整工作流迁移过来。 甚至客户沟通、部门讨论、文档修改，最好都发生在这个新产品里。 你可以把同事拉进自己的 Agent，却很难要求客户先安装一个新的 AI 产品，才能向他发送优惠券。 对于企业来说，既有 IM 也远不只是聊天工具。人员关系、权限、审批和业务习惯，都已经形成。企业愿意为新能力付费，并不意味着它可以为新产品重新组织一遍所有人的工作。 也是因此，另一条路径选择反过来，…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:9644a871df752bbe</guid>
-      <pubDate>Tue, 10 Nov 2026 17:02:36 +0800</pubDate>
-      <category>资讯·极客公园</category>
     </item>
   </channel>
 </rss>
