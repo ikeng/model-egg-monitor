@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://ikeng.github.io/model-egg-monitor/atom-资讯-极客公园.xml</id>
   <title>赛博鸡蛋 · 资讯·极客公园</title>
-  <updated>2026-12-08T20:41:30+08:00</updated>
+  <updated>2026-12-09T22:02:48+08:00</updated>
   <subtitle>大模型厂商活动监控</subtitle>
   <link rel="self" href="https://ikeng.github.io/model-egg-monitor/atom-资讯-极客公园.xml"/>
   <link rel="alternate" href="https://ikeng.github.io/model-egg-monitor/"/>
@@ -14,7 +14,7 @@
   <entry>
     <id>tag:ai-egg-monitor,2026:activity:2f875df619ee7f18</id>
     <title>IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场</title>
-    <updated>2026-12-08T20:41:07+08:00</updated>
+    <updated>2026-12-09T22:02:24+08:00</updated>
     <published>2026-12-04T10:45:03+08:00</published>
     <link rel="alternate" href="http://www.geekpark.net/news/374871"/>
     <author><name>资讯·极客公园</name></author>
@@ -27,8 +27,27 @@
 &lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：折扣&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-04T10:45:03+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-08T20:41:07+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-09T22:02:24+08:00&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;http://www.geekpark.net/news/374871&#34;&gt;http://www.geekpark.net/news/374871&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai-egg-monitor,2026:activity:e24afadbe9465645</id>
+    <title>SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道</title>
+    <updated>2026-12-09T22:02:24+08:00</updated>
+    <published>2026-12-08T20:41:07+08:00</published>
+    <link rel="alternate" href="http://www.geekpark.net/news/375031"/>
+    <author><name>资讯·极客公园</name></author>
+    <category term="资讯·极客公园"/>
+    <summary type="text">…通过模型蒸馏推出 V14 Lite 版本适配旧硬件，但 HW3 仍难以运行完整的 FSD V15，也无法满足无监督驾驶的硬件需求。 对于已花费约 6.4 万元购买 FSD 的老车主，马斯克认可通过购车折扣或权益迁移提供补偿的思路，但具体方案和退款政策尚未公布。这意味着部分老车主可能需要更换新车，才能体验完整的新一代 FSD 功能。（来源：TechWeb） 一加推出 OnePlus Pad Go 2r…</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·极客公园&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…通过模型蒸馏推出 V14 Lite 版本适配旧硬件，但 HW3 仍难以运行完整的 FSD V15，也无法满足无监督驾驶的硬件需求。 对于已花费约 6.4 万元购买 FSD 的老车主，马斯克认可通过购车折扣或权益迁移提供补偿的思路，但具体方案和退款政策尚未公布。这意味着部分老车主可能需要更换新车，才能体验完整的新一代 FSD 功能。（来源：TechWeb） 一加推出 OnePlus Pad Go 2r…&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：折扣&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-08T20:41:07+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-09T22:02:24+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;http://www.geekpark.net/news/375031&#34;&gt;http://www.geekpark.net/news/375031&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:ai-egg-monitor,2026:activity:4b555a1cb25c93eb</id>
@@ -48,25 +67,6 @@
 &lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-02T02:26:16+08:00&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-08T20:41:07+08:00&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;http://www.geekpark.net/news/374701&#34;&gt;http://www.geekpark.net/news/374701&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:ai-egg-monitor,2026:activity:e24afadbe9465645</id>
-    <title>SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道</title>
-    <updated>2026-12-08T20:41:07+08:00</updated>
-    <published>2026-12-08T20:41:07+08:00</published>
-    <link rel="alternate" href="http://www.geekpark.net/news/375031"/>
-    <author><name>资讯·极客公园</name></author>
-    <category term="资讯·极客公园"/>
-    <summary type="text">…通过模型蒸馏推出 V14 Lite 版本适配旧硬件，但 HW3 仍难以运行完整的 FSD V15，也无法满足无监督驾驶的硬件需求。 对于已花费约 6.4 万元购买 FSD 的老车主，马斯克认可通过购车折扣或权益迁移提供补偿的思路，但具体方案和退款政策尚未公布。这意味着部分老车主可能需要更换新车，才能体验完整的新一代 FSD 功能。（来源：TechWeb） 一加推出 OnePlus Pad Go 2r…</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·极客公园&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…通过模型蒸馏推出 V14 Lite 版本适配旧硬件，但 HW3 仍难以运行完整的 FSD V15，也无法满足无监督驾驶的硬件需求。 对于已花费约 6.4 万元购买 FSD 的老车主，马斯克认可通过购车折扣或权益迁移提供补偿的思路，但具体方案和退款政策尚未公布。这意味着部分老车主可能需要更换新车，才能体验完整的新一代 FSD 功能。（来源：TechWeb） 一加推出 OnePlus Pad Go 2r…&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：折扣&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-08T20:41:07+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-08T20:41:07+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;http://www.geekpark.net/news/375031&#34;&gt;http://www.geekpark.net/news/375031&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:ai-egg-monitor,2026:activity:73a7ff76da7bc514</id>

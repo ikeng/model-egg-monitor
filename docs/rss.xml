@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:41:30 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:02:48 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -66,7 +66,7 @@
     <item>
       <title>Compare AI Models: Pricing, Context &amp; Benchmarks</title>
       <link>https://openrouter.ai/models</link>
-      <description>…and use Tinsel Alpha to carry out the individual steps. Tinsel Alpha is a stealth model offered free to use to gather feedback. OpenRouter routes requests to it and is not its developer, owner, or pro…</description>
+      <description>…by google Dec 8, 2026 131K context $1.50 /M input tokens $30 /M output tokens Meta: Muse Ember 1.1 (free) Muse Ember 1.1 (free) Free variant 802B tokens Muse Ember 1.1 is a lightweight execution model fro…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dc10bd1ef35e32f</guid>
       <pubDate>Sat, 14 Nov 2026 01:27:10 +0800</pubDate>
       <category>OpenRouter</category>
@@ -130,7 +130,7 @@
     <item>
       <title>Pricing</title>
       <link>https://fireworks.ai/pricing</link>
-      <description>…See our inference rates or talk to us about a custom deployment. Muse Glimmer 30B SFT is free through December 7th. In the UI and the Serverless Training API. No credit card required. Start a j…</description>
+      <description>…or a Dedicated Deployment. See our inference rates or talk to us about a custom deployment. FREE THROUGH JANUARY 7 Train Inkling 2 Small and GLM-5.3-Flash for free Take control of your model’s qua…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:42ae868e6042a7ae</guid>
       <pubDate>Tue, 03 Nov 2026 16:54:01 +0800</pubDate>
       <category>Fireworks AI</category>
@@ -142,14 +142,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:454f941d51e15f39</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Perplexity</category>
-    </item>
-    <item>
-      <title>体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新</title>
-      <link>http://www.geekpark.net/news/374701</link>
-      <description>头图来源：AI 生成 11 月 24 日上午，豆包旗下个人智能体「小豆」正式开启公测，公测阶段采用邀请制，用户凭邀请码开通，并获得相应的免费额度。 最近热度有所回落的 Personal AI 领域，终于迎来了一个备受关注的大厂玩家。 两个月前，Meta Muse 在北美上线，据 Sensor Tower 数据，其上线 40 天美国下载量即突破…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:4b555a1cb25c93eb</guid>
-      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
-      <category>资讯·极客公园</category>
     </item>
     <item>
       <title>GPU Cloud Pricing</title>
@@ -168,12 +160,28 @@
       <category>Cursor</category>
     </item>
     <item>
+      <title>钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始</title>
+      <link>https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html</link>
+      <description>…本，内置扭矩传感器，可实时感知关节输出力矩，为碰撞检测、柔顺控制等力控应用提供硬件基础。 参数同级，售价降低 60%，整机厂商由此多了一条兼顾性能与成本的选型路径。 从关节到整机，为量产铺路 关节模组降价的效应，会从单个部件延伸到整机，为整机厂商在定价、配置和部署节奏上腾出空间，以更高性价比推动更多应用场景落地。整机价格下探，应用门槛随之降低；部署规模扩大后，又会反过来摊薄零部件成本，形成正向循环。…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:55ee09d8da669813</guid>
+      <pubDate>Tue, 08 Dec 2026 20:41:07 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
       <title>Pricing: Pay per second for GPUs and CPUs</title>
       <link>https://modal.com/pricing</link>
       <description>…GiB / sec *minimum of 128 MiB per container Volumes $ 0.09 0 . 0 9 / GiB / mo *includes 1 TiB / mo free Network Egress $ 0.04 0 . 0 4 / GiB *See plan for included usage / mo Model APIs / 1M tokens Model…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:573469f2620924c1</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Modal</category>
+    </item>
+    <item>
+      <title>模型价格</title>
+      <link>https://www.volcengine.com/docs/82379/1099320</link>
+      <description>…​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ Doubao-Seedream-5.0-pro ​ 按生图场景区分定价 ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
+      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
+      <category>火山方舟·豆包</category>
     </item>
     <item>
       <title>Plans &amp; pricing</title>
@@ -206,14 +214,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:74b59133ae9afdfe</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>硅基流动 SiliconFlow</category>
-    </item>
-    <item>
-      <title>How OpenAlex went from week</title>
-      <link>https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks</link>
-      <description>OpenAlex is a non-profit that develops a free and open catalog of the world&#39;s research...</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:79011273563fd247</guid>
-      <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
-      <category>Databricks</category>
     </item>
     <item>
       <title>Mistral Pricing</title>
@@ -254,14 +254,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a1e58ab50093411f</guid>
       <pubDate>Fri, 20 Nov 2026 17:30:30 +0800</pubDate>
       <category>Together AI</category>
-    </item>
-    <item>
-      <title>新人免费额度获取及用完即停开关规则</title>
-      <link>https://help.aliyun.com/zh/model-studio/new-free-quota</link>
-      <description>首页 大模型服务平台百炼 模型 模型计费 新人免费额度 更新时间： 复制 MD 格式 产品详情 我的收藏 当您首次开通阿里云百炼时，平台会自动为您发放各模型的新人专属免费额度。 说明 仅华北 2（北京）地域模型享有免费额度，其他地域无免费额度。 开通…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a2d522c721ea08c9</guid>
-      <pubDate>Thu, 08 Oct 2026 17:58:35 +0800</pubDate>
-      <category>通义千问</category>
     </item>
     <item>
       <title>Cerebras Inference Pricing</title>
@@ -336,6 +328,14 @@
       <category>OpenAI</category>
     </item>
     <item>
+      <title>SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道</title>
+      <link>http://www.geekpark.net/news/375031</link>
+      <description>…通过模型蒸馏推出 V14 Lite 版本适配旧硬件，但 HW3 仍难以运行完整的 FSD V15，也无法满足无监督驾驶的硬件需求。 对于已花费约 6.4 万元购买 FSD 的老车主，马斯克认可通过购车折扣或权益迁移提供补偿的思路，但具体方案和退款政策尚未公布。这意味着部分老车主可能需要更换新车，才能体验完整的新一代 FSD 功能。（来源：TechWeb） 一加推出 OnePlus Pad Go 2r…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e24afadbe9465645</guid>
+      <pubDate>Tue, 08 Dec 2026 20:41:07 +0800</pubDate>
+      <category>资讯·极客公园</category>
+    </item>
+    <item>
       <title>定价概览</title>
       <link>https://platform.minimaxi.com/document/price</link>
       <description>…设为 priority 即可启用。该层级按标准价格的 1.5 倍计费。 视频 立即充值 H3 系列旗舰模型 模型 输出分辨率 输出视频 每秒 输入视频 每秒 输入图片 每张 超出免费额度后 MiniMax-H3 画质优先，适合高品质视频创作 2K ¥0.80 ¥0.20 768P ¥0.50 ¥0.20 MiniMax-H3-Highspeed 兼顾质量与速度，适合日常内容创作…</description>
@@ -346,26 +346,66 @@
     <item>
       <title>Pricing</title>
       <link>https://replicate.com/pricing</link>
-      <description>…are 50% until end of year Replicate glyph Explore Pricing Enterprise Docs Blog Sign in Try for free Menu Explore Pricing Enterprise Docs Blog Sign in Try for free Compare models in the Playground Pri…</description>
+      <description>…Logo Kling Image 4.0 70% off Replicate glyph Explore Pricing Enterprise Docs Blog Sign in Try for free Menu Explore Pricing Enterprise Docs Blog Sign in Try for free Compare models in the Playground Pri…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:fa59899fb80cc144</guid>
       <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
       <category>Replicate</category>
     </item>
     <item>
-      <title>钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始</title>
-      <link>https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html</link>
-      <description>…本，内置扭矩传感器，可实时感知关节输出力矩，为碰撞检测、柔顺控制等力控应用提供硬件基础。 参数同级，售价降低 60%，整机厂商由此多了一条兼顾性能与成本的选型路径。 从关节到整机，为量产铺路 关节模组降价的效应，会从单个部件延伸到整机，为整机厂商在定价、配置和部署节奏上腾出空间，以更高性价比推动更多应用场景落地。整机价格下探，应用门槛随之降低；部署规模扩大后，又会反过来摊薄零部件成本，形成正向循环。…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:55ee09d8da669813</guid>
-      <pubDate>Tue, 08 Dec 2026 20:41:07 +0800</pubDate>
+      <title>新人免费额度获取及使用说明</title>
+      <link>https://help.aliyun.com/zh/model-studio/new-free-quota</link>
+      <description>首页 大模型服务平台百炼 模型 模型计费 新人免费额度 更新时间： 复制 MD 格式 产品详情 我的收藏 当您首次开通阿里云百炼时，平台会自动为您发放各模型的新人专属免费额度。 说明 仅华北 2（北京）地域模型享有免费额度，其他地域无免费额度。 开通…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:ff2224cdcfe21fd5</guid>
+      <pubDate>Wed, 09 Dec 2026 22:02:24 +0800</pubDate>
+      <category>通义千问</category>
+    </item>
+    <item>
+      <title>千问创作上线HappyWan，首次生成限时免费</title>
+      <link>https://www.qbitai.com/2026/12/516091.html</link>
+      <description>千问创作首发上线阿里新一代视频生成大模型HappyWan</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:440db3eb892d45bf</guid>
+      <pubDate>Wed, 09 Dec 2026 22:02:24 +0800</pubDate>
+      <category>资讯·量子位</category>
+    </item>
+    <item>
+      <title>千问创作上线HappyWan，首次生成限时免费</title>
+      <link>https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html</link>
+      <description>12月8日，千问创作首发上线阿里新一代视频生成大模型HappyWan，视频创作能力再度升级。即日起，用户在千问创作首次使用HappyWan生成时，可限时免费体验。 此次首发上线的HappyWan，在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级：全球首个可一次性生成 45 秒视频的生成模型；支持70个全模态参考，为业内最多；力求准确还…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:aa12fa089f8f3aec</guid>
+      <pubDate>Wed, 09 Dec 2026 22:02:24 +0800</pubDate>
       <category>资讯·雷锋网</category>
     </item>
     <item>
-      <title>SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道</title>
-      <link>http://www.geekpark.net/news/375031</link>
-      <description>…通过模型蒸馏推出 V14 Lite 版本适配旧硬件，但 HW3 仍难以运行完整的 FSD V15，也无法满足无监督驾驶的硬件需求。 对于已花费约 6.4 万元购买 FSD 的老车主，马斯克认可通过购车折扣或权益迁移提供补偿的思路，但具体方案和退款政策尚未公布。这意味着部分老车主可能需要更换新车，才能体验完整的新一代 FSD 功能。（来源：TechWeb） 一加推出 OnePlus Pad Go 2r…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e24afadbe9465645</guid>
-      <pubDate>Tue, 08 Dec 2026 20:41:07 +0800</pubDate>
+      <title>都是戏别当真：中核集团谈挖穿地球项目可行性，《流浪地球》导演郭帆连发三个“别”</title>
+      <link>https://www.ithome.com/1/039/508.htm</link>
+      <description>…IT之家注意到，《流浪地球》系列导演郭帆随后转发了中核集团官方微博，就“到底能不能把地球挖穿”发声：“ 别别别，都是戏都是戏，咱可别真挖穿了啊…… ” IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:3454a6f8fa2457b6</guid>
+      <pubDate>Wed, 09 Dec 2026 22:02:24 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新</title>
+      <link>http://www.geekpark.net/news/374701</link>
+      <description>头图来源：AI 生成 11 月 24 日上午，豆包旗下个人智能体「小豆」正式开启公测，公测阶段采用邀请制，用户凭邀请码开通，并获得相应的免费额度。 最近热度有所回落的 Personal AI 领域，终于迎来了一个备受关注的大厂玩家。 两个月前，Meta Muse 在北美上线，据 Sensor Tower 数据，其上线 40 天美国下载量即突破…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:4b555a1cb25c93eb</guid>
+      <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
       <category>资讯·极客公园</category>
+    </item>
+    <item>
+      <title>How OpenAlex went from week</title>
+      <link>https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks</link>
+      <description>OpenAlex is a non-profit that develops a free and open catalog of the world&#39;s research...</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:79011273563fd247</guid>
+      <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
+      <category>Databricks</category>
+    </item>
+    <item>
+      <title>新人免费额度获取及用完即停开关规则</title>
+      <link>https://help.aliyun.com/zh/model-studio/new-free-quota</link>
+      <description>首页 大模型服务平台百炼 模型 模型计费 新人免费额度 更新时间： 复制 MD 格式 产品详情 我的收藏 当您首次开通阿里云百炼时，平台会自动为您发放各模型的新人专属免费额度。 说明 仅华北 2（北京）地域模型享有免费额度，其他地域无免费额度。 开通…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a2d522c721ea08c9</guid>
+      <pubDate>Thu, 08 Oct 2026 17:58:35 +0800</pubDate>
+      <category>通义千问</category>
     </item>
     <item>
       <title>具身数采的风向变了：模型公司正在成为主角</title>
@@ -398,14 +438,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:ae5edcfa6fc66732</guid>
       <pubDate>Sat, 05 Dec 2026 02:36:09 +0800</pubDate>
       <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>模型价格</title>
-      <link>https://www.volcengine.com/docs/82379/1099320</link>
-      <description>…​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ Doubao-Seedream-5.0-pro ​ 按生图场景区分定价 ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
-      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
-      <category>火山方舟·豆包</category>
     </item>
     <item>
       <title>腾讯云：12 月 8 日 0 点对混元 3D 3.6&amp;Texture 积分档位调整，标准、高清、8K 超清三档计费</title>
@@ -774,38 +806,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a2dbc08f09b87811</guid>
       <pubDate>Fri, 13 Nov 2026 01:49:33 +0800</pubDate>
       <category>资讯·极客公园</category>
-    </item>
-    <item>
-      <title>享界V8上市即开启全国大规模交付，以为家而生的100个设计锁定爆款</title>
-      <link>https://www.leiphone.com/category/industrynews/cjpukqhxIgaEYhyQ.html</link>
-      <description>…要当下良好的竞技状态，还要预留足够余量，应对赛道上所有不可预判的变数。放到家庭用车场景，这份“余量”，就是整车安全。 MPV第三排座位，曾因为“应急座位”饱受诟病。安全配置、乘坐舒适性对比前排，都大打折扣。而这，正是享界V8为家而生的100个设计的重点之一。即，三排安全无差别对待。 依靠13横11纵玄武车身架构，享界V8超高强钢与铝合金占比达到79.35%，16处区域搭载2.0GPa热成型超强钢，A柱…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:cb0011ccc2f0ef65</guid>
-      <pubDate>Sat, 21 Nov 2026 17:02:01 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>llm-gemini 0.37</title>
-      <link>https://simonwillison.net/2026/Nov/12/llm-gemini/</link>
-      <description>…as the high-efficiency execution engine in multi-model workflows. Most notably, Hydrogen is the new free tier model, and is the model that will power AI features in Google Search. Tags: gemini , llm , google ,…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:d989c5e1c9dd107f</guid>
-      <pubDate>Fri, 13 Nov 2026 16:58:05 +0800</pubDate>
-      <category>资讯·Simon Willison</category>
-    </item>
-    <item>
-      <title>当美国无法建设数据中心，会对 AI 产生怎样的冲击</title>
-      <link>http://www.geekpark.net/news/373816</link>
-      <description>…。 两种算法口径下，电力冻结前后的有效算力年增速（推算）｜图片来源：极客公园 这里还有一个隐患。芯片能效的红利，前提是新芯片能顺利装进机房。机房总电量锁死后，供电和散热改造的难度，可能让这 2 倍也打折扣。 即便如此，每年约 6 倍依然是可观的数字。推演下来，结论很清楚： 极端场景下， AI 会 明显减速，但不会停摆 。 不过这笔账只算了训练需要的算力部分， 把视野放到整个 AI 的运转上，电量锁死之…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e9ab14c6db1daf54</guid>
-      <pubDate>Wed, 11 Nov 2026 16:42:22 +0800</pubDate>
-      <category>资讯·极客公园</category>
-    </item>
-    <item>
-      <title>Gemini 4 Neon 发布：Google 在最强和最便宜之间，塞进了一个中间档</title>
-      <link>https://www.oschina.net/news/503675/google-gemini-4-neon</link>
-      <description>…长周期项目，Hydrogen 负责日常快速执行，新来的 Neon 卡在中间——按 Google 自己的说法，是「平衡深度与效率」。 输入每百万 token 3 美元，缓存输入 0.15 美元（95% 折扣），输出每百万 token 15 美元，上下文窗口 100 万 token。 这个定价放在前沿模型里不算激进，但...</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:26bf35d5cbf2e270</guid>
-      <pubDate>Thu, 19 Nov 2026 17:43:34 +0800</pubDate>
-      <category>资讯·开源中国</category>
     </item>
   </channel>
 </rss>
