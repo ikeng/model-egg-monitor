@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 22:02:48 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:14:31 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -66,7 +66,7 @@
     <item>
       <title>Compare AI Models: Pricing, Context &amp; Benchmarks</title>
       <link>https://openrouter.ai/models</link>
-      <description>…by google Dec 8, 2026 131K context $1.50 /M input tokens $30 /M output tokens Meta: Muse Ember 1.1 (free) Muse Ember 1.1 (free) Free variant 802B tokens Muse Ember 1.1 is a lightweight execution model fro…</description>
+      <description>…by google Dec 8, 2026 131K context $1.50 /M input tokens $30 /M output tokens Meta: Muse Ember 1.1 (free) Muse Ember 1.1 (free) Free variant 3.31T tokens Legal (#30) Programming (#44) Muse Ember 1.1 is a…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dc10bd1ef35e32f</guid>
       <pubDate>Sat, 14 Nov 2026 01:27:10 +0800</pubDate>
       <category>OpenRouter</category>
@@ -136,6 +136,14 @@
       <category>Fireworks AI</category>
     </item>
     <item>
+      <title>千问创作上线HappyWan，首次生成限时免费</title>
+      <link>https://www.qbitai.com/2026/12/516091.html</link>
+      <description>千问创作首发上线阿里新一代视频生成大模型HappyWan</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:440db3eb892d45bf</guid>
+      <pubDate>Wed, 09 Dec 2026 22:02:24 +0800</pubDate>
+      <category>资讯·量子位</category>
+    </item>
+    <item>
       <title>Pricing</title>
       <link>https://docs.perplexity.ai/getting-started/pricing</link>
       <description>…fetched URLs from succeeded Page runs) × $0.001. Failed and skipped Search and Page runs are free. A succeeded Search run is billed once, even if it performs multiple searches or returns no finding…</description>
@@ -160,28 +168,12 @@
       <category>Cursor</category>
     </item>
     <item>
-      <title>钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始</title>
-      <link>https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html</link>
-      <description>…本，内置扭矩传感器，可实时感知关节输出力矩，为碰撞检测、柔顺控制等力控应用提供硬件基础。 参数同级，售价降低 60%，整机厂商由此多了一条兼顾性能与成本的选型路径。 从关节到整机，为量产铺路 关节模组降价的效应，会从单个部件延伸到整机，为整机厂商在定价、配置和部署节奏上腾出空间，以更高性价比推动更多应用场景落地。整机价格下探，应用门槛随之降低；部署规模扩大后，又会反过来摊薄零部件成本，形成正向循环。…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:55ee09d8da669813</guid>
-      <pubDate>Tue, 08 Dec 2026 20:41:07 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
       <title>Pricing: Pay per second for GPUs and CPUs</title>
       <link>https://modal.com/pricing</link>
       <description>…GiB / sec *minimum of 128 MiB per container Volumes $ 0.09 0 . 0 9 / GiB / mo *includes 1 TiB / mo free Network Egress $ 0.04 0 . 0 4 / GiB *See plan for included usage / mo Model APIs / 1M tokens Model…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:573469f2620924c1</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Modal</category>
-    </item>
-    <item>
-      <title>模型价格</title>
-      <link>https://www.volcengine.com/docs/82379/1099320</link>
-      <description>…​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ Doubao-Seedream-5.0-pro ​ 按生图场景区分定价 ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
-      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
-      <category>火山方舟·豆包</category>
     </item>
     <item>
       <title>Plans &amp; pricing</title>
@@ -360,20 +352,36 @@
       <category>通义千问</category>
     </item>
     <item>
-      <title>千问创作上线HappyWan，首次生成限时免费</title>
-      <link>https://www.qbitai.com/2026/12/516091.html</link>
-      <description>千问创作首发上线阿里新一代视频生成大模型HappyWan</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:440db3eb892d45bf</guid>
-      <pubDate>Wed, 09 Dec 2026 22:02:24 +0800</pubDate>
-      <category>资讯·量子位</category>
+      <title>今年市场已投放超 1100 款新车，1800 万辆大盘将成新常态？</title>
+      <link>https://www.leiphone.com/category/transportation/PGoNCK1ZgxQWAMLp.html</link>
+      <description>…今年前11个月，全国乘用车市场累计零售1667.1万辆，同比下降22%。新车密集上市，消费者却没有以同样的速度走进展厅。对车企而言，产品供给的增加，正在面对需求收缩的考验。 收入预期影响大额消费，持续降价和快速换代又让部分用户持币观望。但在蔚来创始人、董事长、CEO李斌看来，还有一个容易被忽略的原因：市场有大量产品供给，却仍然缺少满足特定人群需求的品牌供给。 在蔚来第三季度财报发布后的一场沟通会上，他…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:d1664a96d67fa9e4</guid>
+      <pubDate>Fri, 11 Dec 2026 00:14:07 +0800</pubDate>
+      <category>资讯·雷锋网</category>
     </item>
     <item>
-      <title>千问创作上线HappyWan，首次生成限时免费</title>
-      <link>https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html</link>
-      <description>12月8日，千问创作首发上线阿里新一代视频生成大模型HappyWan，视频创作能力再度升级。即日起，用户在千问创作首次使用HappyWan生成时，可限时免费体验。 此次首发上线的HappyWan，在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级：全球首个可一次性生成 45 秒视频的生成模型；支持70个全模态参考，为业内最多；力求准确还…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:aa12fa089f8f3aec</guid>
-      <pubDate>Wed, 09 Dec 2026 22:02:24 +0800</pubDate>
+      <title>英矽智能CEO对话Immortal Dragons创始人：模型降至每月20美元后，AI制药的钱往哪流</title>
+      <link>https://www.leiphone.com/category/industrynews/xexltfTUIVOkoKwb.html</link>
+      <description>…进至III期临床。 公司披露的财务数据也显示，其2026年上半年实现经调整盈利，年内先后与礼来、SK生物制药等达成潜在交易总额最高可达数十亿美元的对外授权合作。 进展密集的另一面，是模型能力本身的快速降价。Alex Zhavoronkov在接受采访时提到，过去三个月，OpenAI、Anthropic等前沿模型厂商发布的通用模型已具备蛋白质结构预测和蛋白折叠能力，订阅价格低至每月20美元。 当计算能力趋…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:d7439c4353cfb1b9</guid>
+      <pubDate>Fri, 11 Dec 2026 00:14:07 +0800</pubDate>
       <category>资讯·雷锋网</category>
+    </item>
+    <item>
+      <title>Epic 游戏商城 2026 圣诞 15 连送第一弹：育碧《碧海黑帆》豪华版免费领</title>
+      <link>https://www.ithome.com/1/040/191.htm</link>
+      <description>…月 10 日消息，Epic 游戏商城 2026 年圣诞假日特惠免费游戏活动正式开启，首款神秘游戏现已揭晓，为育碧《 碧海黑帆 》豪华版，但中国区可能有所不同（Epic 所有育碧游戏都锁国区）。 本次免费领取活动于北京时间 12 月 11 日 0:00 开始，持续至 12 月 18 日 0:00。玩家可在活动期间免费领取，入库后永久保留。 本次赠送的是《碧海黑帆》豪华版，该版本在美国市场的常规售价为 39…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:54b554c21caf630b</guid>
+      <pubDate>Fri, 11 Dec 2026 00:14:07 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」</title>
+      <link>http://www.geekpark.net/news/375204</link>
+      <description>…1 元多。 12 月 8 日，TapNow 全网同步首发上线了新一代国产视频模型 HappyWan Prime。按照 TapNow 此次推出的限时优惠，每秒视频生成仅需消耗 5 Tapies，叠加年包折扣后，生成一段 15 秒的 480P 视频，成本约为 1.96 元。目前开通 TapNow 会员，还能享受最高 7 天的 0 积分无限畅用权益。 作为新一代旗舰视频模型，HappyWan 将单次原生视频…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:357c3374e9595fd2</guid>
+      <pubDate>Fri, 11 Dec 2026 00:14:07 +0800</pubDate>
+      <category>资讯·极客公园</category>
     </item>
     <item>
       <title>都是戏别当真：中核集团谈挖穿地球项目可行性，《流浪地球》导演郭帆连发三个“别”</title>
@@ -382,6 +390,30 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:3454a6f8fa2457b6</guid>
       <pubDate>Wed, 09 Dec 2026 22:02:24 +0800</pubDate>
       <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始</title>
+      <link>https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html</link>
+      <description>…本，内置扭矩传感器，可实时感知关节输出力矩，为碰撞检测、柔顺控制等力控应用提供硬件基础。 参数同级，售价降低 60%，整机厂商由此多了一条兼顾性能与成本的选型路径。 从关节到整机，为量产铺路 关节模组降价的效应，会从单个部件延伸到整机，为整机厂商在定价、配置和部署节奏上腾出空间，以更高性价比推动更多应用场景落地。整机价格下探，应用门槛随之降低；部署规模扩大后，又会反过来摊薄零部件成本，形成正向循环。…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:55ee09d8da669813</guid>
+      <pubDate>Tue, 08 Dec 2026 20:41:07 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
+      <title>模型价格</title>
+      <link>https://www.volcengine.com/docs/82379/1099320</link>
+      <description>…​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ Doubao-Seedream-5.0-pro ​ 按生图场景区分定价 ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
+      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
+      <category>火山方舟·豆包</category>
+    </item>
+    <item>
+      <title>千问创作上线HappyWan，首次生成限时免费</title>
+      <link>https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html</link>
+      <description>12月8日，千问创作首发上线阿里新一代视频生成大模型HappyWan，视频创作能力再度升级。即日起，用户在千问创作首次使用HappyWan生成时，可限时免费体验。 此次首发上线的HappyWan，在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级：全球首个可一次性生成 45 秒视频的生成模型；支持70个全模态参考，为业内最多；力求准确还…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:aa12fa089f8f3aec</guid>
+      <pubDate>Wed, 09 Dec 2026 22:02:24 +0800</pubDate>
+      <category>资讯·雷锋网</category>
     </item>
     <item>
       <title>体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新</title>
@@ -774,38 +806,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:7f684d69823686c4</guid>
       <pubDate>Tue, 24 Nov 2026 19:53:30 +0800</pubDate>
       <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>From prompt to app: Build with Google Maps in AI Studio</title>
-      <link>https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio/</link>
-      <description>…providing one-click demo keys that generate instantly without requiring Cloud Console redirects or credit cards. This setup grants developers immediate access to core APIs—including Maps, Places, and Route…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:b15b0d7e8447f82d</guid>
-      <pubDate>Tue, 10 Nov 2026 04:20:11 +0800</pubDate>
-      <category>Google Gemini</category>
-    </item>
-    <item>
-      <title>大促过后继续低过 5000 元：iPhone 17 手机国补后 4970 元近期好价</title>
-      <link>https://www.ithome.com/1/031/713.htm</link>
-      <description>iPhone 17 手机 256G 版官网售价 6799 元，今日联通京东自营旗舰店补贴价 5699 元； 下单领取 200 元优惠券； 国补立减 500 元； PLUS 会员立减 28.49 元； 到手价为 4970.51 元： 京东 苹果 iPhone 17 256GB 白色 券后 4970.51 元 领 200 元券 所有颜色…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:bc657af7d28a2260</guid>
-      <pubDate>Tue, 24 Nov 2026 19:53:30 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>国内首个！蚂蚁阿福医生版上线“循证金标准”UpToDate ，打造全场景医生AI工作台</title>
-      <link>https://www.leiphone.com/category/industrynews/Ljtu9TVFrPPeiBsX.html</link>
-      <description>…发布PC工作台（电脑端）版本，同时接入威科集团循证医学临床决策支持解决方案UpToDate，成为国内首个接入该专业功能的AI平台。 即日起，全国医生、护士及药师等卫生专业技术人员都可通过阿福医生版限时免费试用UpToDate。 此次升级， 阿福医生版实现了手机App加PC工作台的双端布局， 医生既可以便捷地在手机上借助阿福在线接诊、管理和沟通患者，也能在电脑上借助阿福的AI工具完成整理病历、分析数据、生成…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:260a3bd32b2a7fa0</guid>
-      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>接入多款第三方模型，豆包工作也模型自由了</title>
-      <link>http://www.geekpark.net/news/373881</link>
-      <description>…需选型完成任务。同步在模型选择页面标注各模型额度消耗倍率，倍率越低消耗越少，便于用户结合任务需求与使用成本做决策。 同时平台推出两项限时优惠：一是工作日及节假日的指定时段内，使用活动模型可享受额度消耗折扣；二是豆包 2.1 Lite、DeepSeek V4.1 Flash 两款模型限时下调额度消耗倍率，同等任务消耗额度更少。 一、补全多模型，解决「有的选」 本轮更新中，豆包工作一次性接入 Kimi 3…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a2dbc08f09b87811</guid>
-      <pubDate>Fri, 13 Nov 2026 01:49:33 +0800</pubDate>
-      <category>资讯·极客公园</category>
     </item>
   </channel>
 </rss>
