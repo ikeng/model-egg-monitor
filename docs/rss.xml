@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:14:31 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:28:08 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -66,7 +66,7 @@
     <item>
       <title>Compare AI Models: Pricing, Context &amp; Benchmarks</title>
       <link>https://openrouter.ai/models</link>
-      <description>…by google Dec 8, 2026 131K context $1.50 /M input tokens $30 /M output tokens Meta: Muse Ember 1.1 (free) Muse Ember 1.1 (free) Free variant 3.31T tokens Legal (#30) Programming (#44) Muse Ember 1.1 is a…</description>
+      <description>…by google Dec 8, 2026 131K context $1.50 /M input tokens $30 /M output tokens Meta: Muse Ember 1.1 (free) Muse Ember 1.1 (free) Free variant 6.49T tokens Legal (#23) Programming (#29) Muse Ember 1.1 is a…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dc10bd1ef35e32f</guid>
       <pubDate>Sat, 14 Nov 2026 01:27:10 +0800</pubDate>
       <category>OpenRouter</category>
@@ -112,6 +112,14 @@
       <category>Cohere</category>
     </item>
     <item>
+      <title>新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」</title>
+      <link>http://www.geekpark.net/news/375204</link>
+      <description>…1 元多。 12 月 8 日，TapNow 全网同步首发上线了新一代国产视频模型 HappyWan Prime。按照 TapNow 此次推出的限时优惠，每秒视频生成仅需消耗 5 Tapies，叠加年包折扣后，生成一段 15 秒的 480P 视频，成本约为 1.96 元。目前开通 TapNow 会员，还能享受最高 7 天的 0 积分无限畅用权益。 作为新一代旗舰视频模型，HappyWan 将单次原生视频…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:357c3374e9595fd2</guid>
+      <pubDate>Fri, 11 Dec 2026 00:14:07 +0800</pubDate>
+      <category>资讯·极客公园</category>
+    </item>
+    <item>
       <title>01.AI - Make AI work</title>
       <link>https://www.01.ai/</link>
       <description>…to Advancing the AI Transformation of Industries Read more → 01.AI and Neijiang Launch an Industrial AI Hub in Sichuan to Advance Regional AI Transformation Read more → Kazakhstan Decree Draws on Kai-…</description>
@@ -134,14 +142,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:42ae868e6042a7ae</guid>
       <pubDate>Tue, 03 Nov 2026 16:54:01 +0800</pubDate>
       <category>Fireworks AI</category>
-    </item>
-    <item>
-      <title>千问创作上线HappyWan，首次生成限时免费</title>
-      <link>https://www.qbitai.com/2026/12/516091.html</link>
-      <description>千问创作首发上线阿里新一代视频生成大模型HappyWan</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:440db3eb892d45bf</guid>
-      <pubDate>Wed, 09 Dec 2026 22:02:24 +0800</pubDate>
-      <category>资讯·量子位</category>
     </item>
     <item>
       <title>Pricing</title>
@@ -174,6 +174,14 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:573469f2620924c1</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Modal</category>
+    </item>
+    <item>
+      <title>模型价格</title>
+      <link>https://www.volcengine.com/docs/82379/1099320</link>
+      <description>…​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ Doubao-Seedream-5.0-pro ​ 按生图场景区分定价 ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
+      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
+      <category>火山方舟·豆包</category>
     </item>
     <item>
       <title>Plans &amp; pricing</title>
@@ -248,6 +256,14 @@
       <category>Together AI</category>
     </item>
     <item>
+      <title>新人免费额度获取及用完即停开关规则</title>
+      <link>https://help.aliyun.com/zh/model-studio/new-free-quota</link>
+      <description>首页 大模型服务平台百炼 模型 模型计费 新人免费额度 更新时间： 复制 MD 格式 产品详情 我的收藏 当您首次开通阿里云百炼时，平台会自动为您发放各模型的新人专属免费额度。 说明 仅华北 2（北京）地域模型享有免费额度，其他地域无免费额度。 开通…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a2d522c721ea08c9</guid>
+      <pubDate>Thu, 08 Oct 2026 17:58:35 +0800</pubDate>
+      <category>通义千问</category>
+    </item>
+    <item>
       <title>Cerebras Inference Pricing</title>
       <link>https://www.cerebras.ai/pricing</link>
       <description>…use. ** Available by agreement. *** Add a valid payment method to receive a one-time $5 promotional credit. The credit expires 30 days after activation. You will not be charged or automatically enrolled in…</description>
@@ -286,6 +302,14 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:cb7b29bd71a9e5c3</guid>
       <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
       <category>通义千问</category>
+    </item>
+    <item>
+      <title>今年市场已投放超 1100 款新车，1800 万辆大盘将成新常态？</title>
+      <link>https://www.leiphone.com/category/transportation/PGoNCK1ZgxQWAMLp.html</link>
+      <description>…今年前11个月，全国乘用车市场累计零售1667.1万辆，同比下降22%。新车密集上市，消费者却没有以同样的速度走进展厅。对车企而言，产品供给的增加，正在面对需求收缩的考验。 收入预期影响大额消费，持续降价和快速换代又让部分用户持币观望。但在蔚来创始人、董事长、CEO李斌看来，还有一个容易被忽略的原因：市场有大量产品供给，却仍然缺少满足特定人群需求的品牌供给。 在蔚来第三季度财报发布后的一场沟通会上，他…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:d1664a96d67fa9e4</guid>
+      <pubDate>Fri, 11 Dec 2026 00:14:07 +0800</pubDate>
+      <category>资讯·雷锋网</category>
     </item>
     <item>
       <title>OpenRouter Models</title>
@@ -344,28 +368,28 @@
       <category>Replicate</category>
     </item>
     <item>
-      <title>新人免费额度获取及使用说明</title>
-      <link>https://help.aliyun.com/zh/model-studio/new-free-quota</link>
-      <description>首页 大模型服务平台百炼 模型 模型计费 新人免费额度 更新时间： 复制 MD 格式 产品详情 我的收藏 当您首次开通阿里云百炼时，平台会自动为您发放各模型的新人专属免费额度。 说明 仅华北 2（北京）地域模型享有免费额度，其他地域无免费额度。 开通…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:ff2224cdcfe21fd5</guid>
+      <title>Hugging Face 被要求「下载实名制」，美国这一刀要切向谁？</title>
+      <link>https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html</link>
+      <description>…影响力。一是欧美企业会出于合规主动 “避险”，直接放弃中国开源模型，拉低国产大模型在欧美市场的渗透率；二是会浇灭海外开发者的参与热情，减少针对中国模型的二次创作，其在海外的口碑传播与生态活跃度都会大打折扣。 开源模型从来不是午餐，而是全球开发者用代码投票的结果。 当下载也要“报备”、衍生版本也被连坐时，这其实已经在改写这场投票的规则。 对于中国开源模型来说，被美国监管机构“点名”，这既是压力，也是对中…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:9e7db4229835d744</guid>
+      <pubDate>Sat, 12 Dec 2026 01:27:50 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
+      <title>美国拟切断中国企业获取美国境内AI算力的渠道；DeepSeek拟春节前提交IPO申请，估值或达1.67万亿元；百度集团将分红1.5亿美元丨雷峰早报</title>
+      <link>https://www.leiphone.com/category/zaobao/NeeT49BTw9rrasEc.html</link>
+      <description>…曝DeepSeek拟春节前提交IPO申请，最新估值或达1.67万亿元 3.法拉第未来面临退市压力：贾跃亭主动降薪只拿最低工资 4.百度宣布首次现金分红，派息总额约1.5亿美元 5.华为星芒上市不到1月降价千元，官方回应 6.月之暗面 Kimi 近期将发布旗下首款 Flash 模型，能用国产芯片推理 7.玛莎拉蒂官宣：与江淮、引望、鸿蒙智行达成合作 8.马斯克一周四次为梁杰财发声 今日头条 美国拟切断中…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:de210ecbde33ff77</guid>
+      <pubDate>Sat, 12 Dec 2026 01:27:50 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
+      <title>千问创作上线HappyWan，首次生成限时免费</title>
+      <link>https://www.qbitai.com/2026/12/516091.html</link>
+      <description>千问创作首发上线阿里新一代视频生成大模型HappyWan</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:440db3eb892d45bf</guid>
       <pubDate>Wed, 09 Dec 2026 22:02:24 +0800</pubDate>
-      <category>通义千问</category>
-    </item>
-    <item>
-      <title>今年市场已投放超 1100 款新车，1800 万辆大盘将成新常态？</title>
-      <link>https://www.leiphone.com/category/transportation/PGoNCK1ZgxQWAMLp.html</link>
-      <description>…今年前11个月，全国乘用车市场累计零售1667.1万辆，同比下降22%。新车密集上市，消费者却没有以同样的速度走进展厅。对车企而言，产品供给的增加，正在面对需求收缩的考验。 收入预期影响大额消费，持续降价和快速换代又让部分用户持币观望。但在蔚来创始人、董事长、CEO李斌看来，还有一个容易被忽略的原因：市场有大量产品供给，却仍然缺少满足特定人群需求的品牌供给。 在蔚来第三季度财报发布后的一场沟通会上，他…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:d1664a96d67fa9e4</guid>
-      <pubDate>Fri, 11 Dec 2026 00:14:07 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>英矽智能CEO对话Immortal Dragons创始人：模型降至每月20美元后，AI制药的钱往哪流</title>
-      <link>https://www.leiphone.com/category/industrynews/xexltfTUIVOkoKwb.html</link>
-      <description>…进至III期临床。 公司披露的财务数据也显示，其2026年上半年实现经调整盈利，年内先后与礼来、SK生物制药等达成潜在交易总额最高可达数十亿美元的对外授权合作。 进展密集的另一面，是模型能力本身的快速降价。Alex Zhavoronkov在接受采访时提到，过去三个月，OpenAI、Anthropic等前沿模型厂商发布的通用模型已具备蛋白质结构预测和蛋白折叠能力，订阅价格低至每月20美元。 当计算能力趋…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:d7439c4353cfb1b9</guid>
-      <pubDate>Fri, 11 Dec 2026 00:14:07 +0800</pubDate>
-      <category>资讯·雷锋网</category>
+      <category>资讯·量子位</category>
     </item>
     <item>
       <title>Epic 游戏商城 2026 圣诞 15 连送第一弹：育碧《碧海黑帆》豪华版免费领</title>
@@ -376,12 +400,20 @@
       <category>资讯·IT之家</category>
     </item>
     <item>
-      <title>新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」</title>
-      <link>http://www.geekpark.net/news/375204</link>
-      <description>…1 元多。 12 月 8 日，TapNow 全网同步首发上线了新一代国产视频模型 HappyWan Prime。按照 TapNow 此次推出的限时优惠，每秒视频生成仅需消耗 5 Tapies，叠加年包折扣后，生成一段 15 秒的 480P 视频，成本约为 1.96 元。目前开通 TapNow 会员，还能享受最高 7 天的 0 积分无限畅用权益。 作为新一代旗舰视频模型，HappyWan 将单次原生视频…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:357c3374e9595fd2</guid>
+      <title>英矽智能CEO对话Immortal Dragons创始人：模型降至每月20美元后，AI制药的钱往哪流</title>
+      <link>https://www.leiphone.com/category/industrynews/xexltfTUIVOkoKwb.html</link>
+      <description>…进至III期临床。 公司披露的财务数据也显示，其2026年上半年实现经调整盈利，年内先后与礼来、SK生物制药等达成潜在交易总额最高可达数十亿美元的对外授权合作。 进展密集的另一面，是模型能力本身的快速降价。Alex Zhavoronkov在接受采访时提到，过去三个月，OpenAI、Anthropic等前沿模型厂商发布的通用模型已具备蛋白质结构预测和蛋白折叠能力，订阅价格低至每月20美元。 当计算能力趋…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:d7439c4353cfb1b9</guid>
       <pubDate>Fri, 11 Dec 2026 00:14:07 +0800</pubDate>
-      <category>资讯·极客公园</category>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
+      <title>新人免费额度获取及使用说明</title>
+      <link>https://help.aliyun.com/zh/model-studio/new-free-quota</link>
+      <description>首页 大模型服务平台百炼 模型 模型计费 新人免费额度 更新时间： 复制 MD 格式 产品详情 我的收藏 当您首次开通阿里云百炼时，平台会自动为您发放各模型的新人专属免费额度。 说明 仅华北 2（北京）地域模型享有免费额度，其他地域无免费额度。 开通…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:ff2224cdcfe21fd5</guid>
+      <pubDate>Wed, 09 Dec 2026 22:02:24 +0800</pubDate>
+      <category>通义千问</category>
     </item>
     <item>
       <title>都是戏别当真：中核集团谈挖穿地球项目可行性，《流浪地球》导演郭帆连发三个“别”</title>
@@ -398,14 +430,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:55ee09d8da669813</guid>
       <pubDate>Tue, 08 Dec 2026 20:41:07 +0800</pubDate>
       <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>模型价格</title>
-      <link>https://www.volcengine.com/docs/82379/1099320</link>
-      <description>…​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ Doubao-Seedream-5.0-pro ​ 按生图场景区分定价 ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
-      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
-      <category>火山方舟·豆包</category>
     </item>
     <item>
       <title>千问创作上线HappyWan，首次生成限时免费</title>
@@ -430,14 +454,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:79011273563fd247</guid>
       <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
       <category>Databricks</category>
-    </item>
-    <item>
-      <title>新人免费额度获取及用完即停开关规则</title>
-      <link>https://help.aliyun.com/zh/model-studio/new-free-quota</link>
-      <description>首页 大模型服务平台百炼 模型 模型计费 新人免费额度 更新时间： 复制 MD 格式 产品详情 我的收藏 当您首次开通阿里云百炼时，平台会自动为您发放各模型的新人专属免费额度。 说明 仅华北 2（北京）地域模型享有免费额度，其他地域无免费额度。 开通…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a2d522c721ea08c9</guid>
-      <pubDate>Thu, 08 Oct 2026 17:58:35 +0800</pubDate>
-      <category>通义千问</category>
     </item>
     <item>
       <title>具身数采的风向变了：模型公司正在成为主角</title>
@@ -790,22 +806,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e0cf5ae513da2fcb</guid>
       <pubDate>Wed, 25 Nov 2026 18:45:21 +0800</pubDate>
       <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>英伟达恢复黄仁勋CEO职务！黄仁勋重返公司总部，受到数百名员工迎接；DeepSeek最新估值或达6078亿元；蚂蚁开源医疗AI模型家族丨雷峰早报</title>
-      <link>https://www.leiphone.com/category/zaobao/Ao31dQuXPBTU7qpK.html</link>
-      <description>…）将于 12 月 29 日至 12 月 30 日，在北京中关村国际创新中心举办。本次大会将带来摩尔线程 MUSA 平台的最新进展。（IT之家） 华为云：DeepSeek-V4.1-Flash-1017降价 11月23日消息，华为云MaaS模型即服务于2026年11月23日00:00（北京时间）起下调贵阳一region的DeepSeek-V4.1-Flash-1017模型服务的价格：缓存命中输入价格调整…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:72eb1a299650e818</guid>
-      <pubDate>Tue, 24 Nov 2026 19:53:30 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>独家解读丨苦战三个月，AI办公经得起财报检验吗？</title>
-      <link>https://www.leiphone.com/category/industrynews/A2PIgIjrlQx63RSp.html</link>
-      <description>…产品自身的盈利情况等 ，腾讯均未对外披露。但对一款尚在投入期的产品，这并不意外。 因此，也有分析师保持审慎态度： “AI办公目前给大厂带来的消耗还是高于收入。” 从短期来看，To C用户容易受到补贴和免费额度影响，业内担心一旦停止送积分，用户量就会下滑；To B商业化周期更长，尤其是企业AI落地，FDE本身就是一项交付较重的工作，距离真正规模化还需要一段时间。（AI办公究竟该是门To C生意还是To B生…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:7f684d69823686c4</guid>
-      <pubDate>Tue, 24 Nov 2026 19:53:30 +0800</pubDate>
-      <category>资讯·雷锋网</category>
     </item>
   </channel>
 </rss>
