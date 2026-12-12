@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:28:08 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:21:03 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -61,14 +61,6 @@
       <description>….50 by crypto. Is there a fee for using my own provider keys (BYOK)? Yes. BYOK has a plan-dependent free allowance measured by list-price inference cost, not request count. Pay-as-you-go includes $25,000…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1d3f6027b51f1841</guid>
       <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
-      <category>OpenRouter</category>
-    </item>
-    <item>
-      <title>Compare AI Models: Pricing, Context &amp; Benchmarks</title>
-      <link>https://openrouter.ai/models</link>
-      <description>…by google Dec 8, 2026 131K context $1.50 /M input tokens $30 /M output tokens Meta: Muse Ember 1.1 (free) Muse Ember 1.1 (free) Free variant 6.49T tokens Legal (#23) Programming (#29) Muse Ember 1.1 is a…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dc10bd1ef35e32f</guid>
-      <pubDate>Sat, 14 Nov 2026 01:27:10 +0800</pubDate>
       <category>OpenRouter</category>
     </item>
     <item>
@@ -154,7 +146,7 @@
     <item>
       <title>GPU Cloud Pricing</title>
       <link>https://www.runpod.io/pricing</link>
-      <description>…Dedicated GPU clusters with guaranteed availability, custom configurations, SLA-backed uptime, and discounted rates for enterprises scaling to 10,000+ GPUs. Talk to an engineer GPU 1mo 3mo 6mo 12mo 12mo+ B20…</description>
+      <description>…Dedicated GPU clusters with guaranteed availability, custom configurations, SLA-backed uptime, and discounted rates for enterprises scaling to 10,000+ GPUs. Talk to an engineer GPU 1mo 3mo 6mo 12mo 12mo+ H20…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:50e017209458414f</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>RunPod</category>
@@ -174,14 +166,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:573469f2620924c1</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Modal</category>
-    </item>
-    <item>
-      <title>模型价格</title>
-      <link>https://www.volcengine.com/docs/82379/1099320</link>
-      <description>…​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ Doubao-Seedream-5.0-pro ​ 按生图场景区分定价 ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
-      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
-      <category>火山方舟·豆包</category>
     </item>
     <item>
       <title>Plans &amp; pricing</title>
@@ -248,6 +232,14 @@
       <category>Cerebras</category>
     </item>
     <item>
+      <title>Hugging Face 被要求「下载实名制」，美国这一刀要切向谁？</title>
+      <link>https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html</link>
+      <description>…影响力。一是欧美企业会出于合规主动 “避险”，直接放弃中国开源模型，拉低国产大模型在欧美市场的渗透率；二是会浇灭海外开发者的参与热情，减少针对中国模型的二次创作，其在海外的口碑传播与生态活跃度都会大打折扣。 开源模型从来不是午餐，而是全球开发者用代码投票的结果。 当下载也要“报备”、衍生版本也被连坐时，这其实已经在改写这场投票的规则。 对于中国开源模型来说，被美国监管机构“点名”，这既是压力，也是对中…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:9e7db4229835d744</guid>
+      <pubDate>Sat, 12 Dec 2026 01:27:50 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
       <title>Introducing Together Storage Accelerator: fast, free data caching for your GPU cluster</title>
       <link>https://www.together.ai/blog/introducing-together-storage-accelerator</link>
       <description>…20x faster warm reads, one origin fetch per cluster, no application changes, and it&#39;s included free.</description>
@@ -304,14 +296,6 @@
       <category>通义千问</category>
     </item>
     <item>
-      <title>今年市场已投放超 1100 款新车，1800 万辆大盘将成新常态？</title>
-      <link>https://www.leiphone.com/category/transportation/PGoNCK1ZgxQWAMLp.html</link>
-      <description>…今年前11个月，全国乘用车市场累计零售1667.1万辆，同比下降22%。新车密集上市，消费者却没有以同样的速度走进展厅。对车企而言，产品供给的增加，正在面对需求收缩的考验。 收入预期影响大额消费，持续降价和快速换代又让部分用户持币观望。但在蔚来创始人、董事长、CEO李斌看来，还有一个容易被忽略的原因：市场有大量产品供给，却仍然缺少满足特定人群需求的品牌供给。 在蔚来第三季度财报发布后的一场沟通会上，他…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:d1664a96d67fa9e4</guid>
-      <pubDate>Fri, 11 Dec 2026 00:14:07 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
       <title>OpenRouter Models</title>
       <link>https://openrouter.ai/docs/overview/models</link>
       <description>…. Close () fmt . Println ( string ( body )) } Output {&#34;data&#34;:[{&#34;id&#34;:&#34;baidu/ernie-5.5-flash-preview:free&#34;,&#34;canonical_slug&#34;:&#34;baidu/ernie-5.5-flash-preview-20261110&#34;,&#34;hugging_face_id&#34;:&#34;baidu/ERNIE-5.5-Flash…</description>
@@ -352,14 +336,6 @@
       <category>资讯·极客公园</category>
     </item>
     <item>
-      <title>定价概览</title>
-      <link>https://platform.minimaxi.com/document/price</link>
-      <description>…设为 priority 即可启用。该层级按标准价格的 1.5 倍计费。 视频 立即充值 H3 系列旗舰模型 模型 输出分辨率 输出视频 每秒 输入视频 每秒 输入图片 每张 超出免费额度后 MiniMax-H3 画质优先，适合高品质视频创作 2K ¥0.80 ¥0.20 768P ¥0.50 ¥0.20 MiniMax-H3-Highspeed 兼顾质量与速度，适合日常内容创作…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:efff6cc6ac0e23bf</guid>
-      <pubDate>Wed, 14 Oct 2026 22:49:18 +0800</pubDate>
-      <category>MiniMax</category>
-    </item>
-    <item>
       <title>Pricing</title>
       <link>https://replicate.com/pricing</link>
       <description>…Logo Kling Image 4.0 70% off Replicate glyph Explore Pricing Enterprise Docs Blog Sign in Try for free Menu Explore Pricing Enterprise Docs Blog Sign in Try for free Compare models in the Playground Pri…</description>
@@ -368,11 +344,51 @@
       <category>Replicate</category>
     </item>
     <item>
-      <title>Hugging Face 被要求「下载实名制」，美国这一刀要切向谁？</title>
-      <link>https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html</link>
-      <description>…影响力。一是欧美企业会出于合规主动 “避险”，直接放弃中国开源模型，拉低国产大模型在欧美市场的渗透率；二是会浇灭海外开发者的参与热情，减少针对中国模型的二次创作，其在海外的口碑传播与生态活跃度都会大打折扣。 开源模型从来不是午餐，而是全球开发者用代码投票的结果。 当下载也要“报备”、衍生版本也被连坐时，这其实已经在改写这场投票的规则。 对于中国开源模型来说，被美国监管机构“点名”，这既是压力，也是对中…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:9e7db4229835d744</guid>
-      <pubDate>Sat, 12 Dec 2026 01:27:50 +0800</pubDate>
+      <title>概览 - MiniMax 开放平台文档中心</title>
+      <link>https://platform.minimaxi.com/document/price</link>
+      <description>…MiniMax Hailuo 2.3 全新视频生成模型，肢体动作、面部表情、物理表现与指令遵循再度突破 MiniMax Hailuo 2.3 Fast 全新图生视频模型，物理表现与指令遵循具佳，更快更优惠 MiniMax Hailuo 02 新一代视频生成模型，1080p 原生，SOTA 指令遵循，极致物理表现 图片模型 模型名称 介绍 MiniMax-H3-Image 图片生成模型，支持文生图与图片…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:4dc5b1f574e040ac</guid>
+      <pubDate>Sun, 13 Dec 2026 00:20:37 +0800</pubDate>
+      <category>MiniMax</category>
+    </item>
+    <item>
+      <title>马斯克 The Boring 无聊公司打通拉斯维加斯最新隧道，UNLV 首个校园车站将加入</title>
+      <link>https://www.ithome.com/1/041/050.htm</link>
+      <description>…入，并有权在全国总决赛牛仔竞技赛（National Finals Rodeo）等大型校园活动期间关闭车站。 此外，内华达州高等教育系统旗下各院校的学生乘坐 Vegas Loop 可享受 25% 的票价折扣，教职员工则可享受 10% 的折扣。协议还要求项目在正式启动建设后 12 个月内完成。 此次隧道贯通也发生在 Vegas Loop 网络扩张期间。克拉克县已批准该网络建设 123 座车站。The Bo…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e235f01a0de1a056</guid>
+      <pubDate>Sun, 13 Dec 2026 00:20:37 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>漫威宣布《复仇者联盟 5》预售票房破 2 亿，中国内地 12 月 16 日全球领先上映</title>
+      <link>https://www.ithome.com/1/041/041.htm</link>
+      <description>…德罗・帕斯卡、凡妮莎・柯比、汤姆・希德勒斯顿、安东尼・麦凯、塞巴斯蒂安・斯坦等人主演，将于 2026 年 12 月 18 日北美上映，中国大陆更早一些。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a233f4c1c0c58afb</guid>
+      <pubDate>Sun, 13 Dec 2026 00:20:37 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>Compare AI Models: Pricing, Context &amp; Benchmarks</title>
+      <link>https://openrouter.ai/models</link>
+      <description>…by google Dec 8, 2026 131K context $1.50 /M input tokens $30 /M output tokens Meta: Muse Ember 1.1 (free) Muse Ember 1.1 (free) Free variant 6.49T tokens Legal (#23) Programming (#29) Muse Ember 1.1 is a…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dc10bd1ef35e32f</guid>
+      <pubDate>Sat, 14 Nov 2026 01:27:10 +0800</pubDate>
+      <category>OpenRouter</category>
+    </item>
+    <item>
+      <title>模型价格</title>
+      <link>https://www.volcengine.com/docs/82379/1099320</link>
+      <description>…​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ Doubao-Seedream-5.0-pro ​ 按生图场景区分定价 ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
+      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
+      <category>火山方舟·豆包</category>
+    </item>
+    <item>
+      <title>今年市场已投放超 1100 款新车，1800 万辆大盘将成新常态？</title>
+      <link>https://www.leiphone.com/category/transportation/PGoNCK1ZgxQWAMLp.html</link>
+      <description>…今年前11个月，全国乘用车市场累计零售1667.1万辆，同比下降22%。新车密集上市，消费者却没有以同样的速度走进展厅。对车企而言，产品供给的增加，正在面对需求收缩的考验。 收入预期影响大额消费，持续降价和快速换代又让部分用户持币观望。但在蔚来创始人、董事长、CEO李斌看来，还有一个容易被忽略的原因：市场有大量产品供给，却仍然缺少满足特定人群需求的品牌供给。 在蔚来第三季度财报发布后的一场沟通会上，他…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:d1664a96d67fa9e4</guid>
+      <pubDate>Fri, 11 Dec 2026 00:14:07 +0800</pubDate>
       <category>资讯·雷锋网</category>
     </item>
     <item>
@@ -382,6 +398,14 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:de210ecbde33ff77</guid>
       <pubDate>Sat, 12 Dec 2026 01:27:50 +0800</pubDate>
       <category>资讯·雷锋网</category>
+    </item>
+    <item>
+      <title>定价概览</title>
+      <link>https://platform.minimaxi.com/document/price</link>
+      <description>…设为 priority 即可启用。该层级按标准价格的 1.5 倍计费。 视频 立即充值 H3 系列旗舰模型 模型 输出分辨率 输出视频 每秒 输入视频 每秒 输入图片 每张 超出免费额度后 MiniMax-H3 画质优先，适合高品质视频创作 2K ¥0.80 ¥0.20 768P ¥0.50 ¥0.20 MiniMax-H3-Highspeed 兼顾质量与速度，适合日常内容创作…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:efff6cc6ac0e23bf</guid>
+      <pubDate>Wed, 14 Oct 2026 22:49:18 +0800</pubDate>
+      <category>MiniMax</category>
     </item>
     <item>
       <title>千问创作上线HappyWan，首次生成限时免费</title>
@@ -782,30 +806,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c917bb0f75fe143e</guid>
       <pubDate>Thu, 26 Nov 2026 18:17:55 +0800</pubDate>
       <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>How partners use Genie&#39;s free tier on Azure Databricks</title>
-      <link>https://www.databricks.com/blog/how-partners-use-genies-free-tier-azure-databricks</link>
-      <description>Every Azure Databricks user gets $10 of free Genie usage each month, usage that many...</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:ebec4bdbaa916073</guid>
-      <pubDate>Fri, 20 Nov 2026 02:45:37 +0800</pubDate>
-      <category>Databricks</category>
-    </item>
-    <item>
-      <title>全村希望，千问 4 Max 正式发布，2.4 万亿参数模型「进厂打工」</title>
-      <link>http://www.geekpark.net/news/374079</link>
-      <description>…被进一步放大。在国内华北 2（北京）节点，千问 4 Max 的标准按量定价为每百万 Token 输入 10 元、输出 30 元，比前代的 12 元和 36 元便宜了一截，新开通用户还直接送 100 万免费 Token；针对 Agent 反复读取背景资料的场景，它的显式和隐式缓存命中价格直接打到了每百万 Token 0.5 元（创建缓存 5 分钟为 12.5 元，1 小时为 20 元）。国际版定价也同步降至输入 1…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:0da000e81addc909</guid>
-      <pubDate>Tue, 17 Nov 2026 17:58:35 +0800</pubDate>
-      <category>资讯·极客公园</category>
-    </item>
-    <item>
-      <title>《复仇者联盟 5》必过剧情：B站官宣 12 月 6 日播出漫威网剧《洛基第一季》</title>
-      <link>https://www.ithome.com/1/032/375.htm</link>
-      <description>…过剧情之一。 根据规划， 《复仇者联盟 5：毁灭之日》内地已定档 12 月 16 日领先全球上映 。而在漫威官方最新海报中，执掌时间之力的洛基也有现身。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e0cf5ae513da2fcb</guid>
-      <pubDate>Wed, 25 Nov 2026 18:45:21 +0800</pubDate>
-      <category>资讯·IT之家</category>
     </item>
   </channel>
 </rss>
