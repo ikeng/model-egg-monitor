@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:21:03 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 23:21:25 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -64,6 +64,14 @@
       <category>OpenRouter</category>
     </item>
     <item>
+      <title>Compare AI Models: Pricing, Context &amp; Benchmarks</title>
+      <link>https://openrouter.ai/models</link>
+      <description>…by google Dec 8, 2026 131K context $1.50 /M input tokens $30 /M output tokens Meta: Muse Ember 1.1 (free) Muse Ember 1.1 (free) Free variant 13.2T tokens Finance (#41) Legal (#17) Programming (#16) Scienc…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dc10bd1ef35e32f</guid>
+      <pubDate>Sat, 14 Nov 2026 01:27:10 +0800</pubDate>
+      <category>OpenRouter</category>
+    </item>
+    <item>
       <title>Claude Code by Anthropic</title>
       <link>https://www.anthropic.com/claude-code</link>
       <description>…Export to various formats (PNG, SVG, JSON) - Customizable drawing tools (rectangle, circle, arrows, freehand) - Dark mode support - Localization - Library of shapes and components - Arrow bindings and lab…</description>
@@ -86,14 +94,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:2472035a4555976f</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>智谱 GLM</category>
-    </item>
-    <item>
-      <title>IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场</title>
-      <link>http://www.geekpark.net/news/374871</link>
-      <description>…区，为了保证良好的活动环境，活动现场禁止食用螺蛳粉、臭豆腐、辣条、泡面等味道浓烈的食物。 12 月 5 日 - 6 日，凭参会证件（包含嘉宾证/观众证/媒体证/展商证/工作证），到以下合作店铺享受专属折扣😎 1. 㞭客烘焙 DAICO. BAKERY（751 店）极客公园创新大会 【专属 9 折优惠】 2. 新西兰餐厅 Cafe Flatwhite（798 店）极客公园创新大会 【专属 9 折优惠】…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:2f875df619ee7f18</guid>
-      <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
-      <category>资讯·极客公园</category>
     </item>
     <item>
       <title>Different Types of API Keys and Rate Limits</title>
@@ -142,6 +142,14 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:454f941d51e15f39</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Perplexity</category>
+    </item>
+    <item>
+      <title>概览 - MiniMax 开放平台文档中心</title>
+      <link>https://platform.minimaxi.com/document/price</link>
+      <description>…MiniMax Hailuo 2.3 全新视频生成模型，肢体动作、面部表情、物理表现与指令遵循再度突破 MiniMax Hailuo 2.3 Fast 全新图生视频模型，物理表现与指令遵循具佳，更快更优惠 MiniMax Hailuo 02 新一代视频生成模型，1080p 原生，SOTA 指令遵循，极致物理表现 图片模型 模型名称 介绍 MiniMax-H3-Image 图片生成模型，支持文生图与图片…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:4dc5b1f574e040ac</guid>
+      <pubDate>Sun, 13 Dec 2026 00:20:37 +0800</pubDate>
+      <category>MiniMax</category>
     </item>
     <item>
       <title>GPU Cloud Pricing</title>
@@ -344,20 +352,12 @@
       <category>Replicate</category>
     </item>
     <item>
-      <title>概览 - MiniMax 开放平台文档中心</title>
-      <link>https://platform.minimaxi.com/document/price</link>
-      <description>…MiniMax Hailuo 2.3 全新视频生成模型，肢体动作、面部表情、物理表现与指令遵循再度突破 MiniMax Hailuo 2.3 Fast 全新图生视频模型，物理表现与指令遵循具佳，更快更优惠 MiniMax Hailuo 02 新一代视频生成模型，1080p 原生，SOTA 指令遵循，极致物理表现 图片模型 模型名称 介绍 MiniMax-H3-Image 图片生成模型，支持文生图与图片…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:4dc5b1f574e040ac</guid>
-      <pubDate>Sun, 13 Dec 2026 00:20:37 +0800</pubDate>
-      <category>MiniMax</category>
-    </item>
-    <item>
-      <title>马斯克 The Boring 无聊公司打通拉斯维加斯最新隧道，UNLV 首个校园车站将加入</title>
-      <link>https://www.ithome.com/1/041/050.htm</link>
-      <description>…入，并有权在全国总决赛牛仔竞技赛（National Finals Rodeo）等大型校园活动期间关闭车站。 此外，内华达州高等教育系统旗下各院校的学生乘坐 Vegas Loop 可享受 25% 的票价折扣，教职员工则可享受 10% 的折扣。协议还要求项目在正式启动建设后 12 个月内完成。 此次隧道贯通也发生在 Vegas Loop 网络扩张期间。克拉克县已批准该网络建设 123 座车站。The Bo…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e235f01a0de1a056</guid>
-      <pubDate>Sun, 13 Dec 2026 00:20:37 +0800</pubDate>
-      <category>资讯·IT之家</category>
+      <title>IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场</title>
+      <link>http://www.geekpark.net/news/374871</link>
+      <description>…区，为了保证良好的活动环境，活动现场禁止食用螺蛳粉、臭豆腐、辣条、泡面等味道浓烈的食物。 12 月 5 日 - 6 日，凭参会证件（包含嘉宾证/观众证/媒体证/展商证/工作证），到以下合作店铺享受专属折扣😎 1. 㞭客烘焙 DAICO. BAKERY（751 店）极客公园创新大会 【专属 9 折优惠】 2. 新西兰餐厅 Cafe Flatwhite（798 店）极客公园创新大会 【专属 9 折优惠】…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:2f875df619ee7f18</guid>
+      <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
+      <category>资讯·极客公园</category>
     </item>
     <item>
       <title>漫威宣布《复仇者联盟 5》预售票房破 2 亿，中国内地 12 月 16 日全球领先上映</title>
@@ -368,12 +368,12 @@
       <category>资讯·IT之家</category>
     </item>
     <item>
-      <title>Compare AI Models: Pricing, Context &amp; Benchmarks</title>
-      <link>https://openrouter.ai/models</link>
-      <description>…by google Dec 8, 2026 131K context $1.50 /M input tokens $30 /M output tokens Meta: Muse Ember 1.1 (free) Muse Ember 1.1 (free) Free variant 6.49T tokens Legal (#23) Programming (#29) Muse Ember 1.1 is a…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dc10bd1ef35e32f</guid>
-      <pubDate>Sat, 14 Nov 2026 01:27:10 +0800</pubDate>
-      <category>OpenRouter</category>
+      <title>马斯克 The Boring 无聊公司打通拉斯维加斯最新隧道，UNLV 首个校园车站将加入</title>
+      <link>https://www.ithome.com/1/041/050.htm</link>
+      <description>…入，并有权在全国总决赛牛仔竞技赛（National Finals Rodeo）等大型校园活动期间关闭车站。 此外，内华达州高等教育系统旗下各院校的学生乘坐 Vegas Loop 可享受 25% 的票价折扣，教职员工则可享受 10% 的折扣。协议还要求项目在正式启动建设后 12 个月内完成。 此次隧道贯通也发生在 Vegas Loop 网络扩张期间。克拉克县已批准该网络建设 123 座车站。The Bo…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e235f01a0de1a056</guid>
+      <pubDate>Sun, 13 Dec 2026 00:20:37 +0800</pubDate>
+      <category>资讯·IT之家</category>
     </item>
     <item>
       <title>模型价格</title>

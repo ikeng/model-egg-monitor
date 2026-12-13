@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://ikeng.github.io/model-egg-monitor/atom-资讯-it之家.xml</id>
   <title>赛博鸡蛋 · 资讯·IT之家</title>
-  <updated>2026-12-13T00:21:03+08:00</updated>
+  <updated>2026-12-13T23:21:25+08:00</updated>
   <subtitle>大模型厂商活动监控</subtitle>
   <link rel="self" href="https://ikeng.github.io/model-egg-monitor/atom-资讯-it之家.xml"/>
   <link rel="alternate" href="https://ikeng.github.io/model-egg-monitor/"/>
@@ -11,25 +11,6 @@
   <author>
     <name>ai-egg-monitor</name>
   </author>
-  <entry>
-    <id>tag:ai-egg-monitor,2026:activity:e235f01a0de1a056</id>
-    <title>马斯克 The Boring 无聊公司打通拉斯维加斯最新隧道，UNLV 首个校园车站将加入</title>
-    <updated>2026-12-13T00:20:37+08:00</updated>
-    <published>2026-12-13T00:20:37+08:00</published>
-    <link rel="alternate" href="https://www.ithome.com/1/041/050.htm"/>
-    <author><name>资讯·IT之家</name></author>
-    <category term="资讯·IT之家"/>
-    <summary type="text">…入，并有权在全国总决赛牛仔竞技赛（National Finals Rodeo）等大型校园活动期间关闭车站。 此外，内华达州高等教育系统旗下各院校的学生乘坐 Vegas Loop 可享受 25% 的票价折扣，教职员工则可享受 10% 的折扣。协议还要求项目在正式启动建设后 12 个月内完成。 此次隧道贯通也发生在 Vegas Loop 网络扩张期间。克拉克县已批准该网络建设 123 座车站。The Bo…</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：马斯克 The Boring 无聊公司打通拉斯维加斯最新隧道，UNLV 首个校园车站将加入&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…入，并有权在全国总决赛牛仔竞技赛（National Finals Rodeo）等大型校园活动期间关闭车站。 此外，内华达州高等教育系统旗下各院校的学生乘坐 Vegas Loop 可享受 25% 的票价折扣，教职员工则可享受 10% 的折扣。协议还要求项目在正式启动建设后 12 个月内完成。 此次隧道贯通也发生在 Vegas Loop 网络扩张期间。克拉克县已批准该网络建设 123 座车站。The Bo…&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：折扣&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-13T00:20:37+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-13T00:20:37+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/041/050.htm&#34;&gt;https://www.ithome.com/1/041/050.htm&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
   <entry>
     <id>tag:ai-egg-monitor,2026:activity:a233f4c1c0c58afb</id>
     <title>漫威宣布《复仇者联盟 5》预售票房破 2 亿，中国内地 12 月 16 日全球领先上映</title>
@@ -48,6 +29,25 @@
 &lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-13T00:20:37+08:00&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-13T00:20:37+08:00&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/041/041.htm&#34;&gt;https://www.ithome.com/1/041/041.htm&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai-egg-monitor,2026:activity:e235f01a0de1a056</id>
+    <title>马斯克 The Boring 无聊公司打通拉斯维加斯最新隧道，UNLV 首个校园车站将加入</title>
+    <updated>2026-12-13T00:20:37+08:00</updated>
+    <published>2026-12-13T00:20:37+08:00</published>
+    <link rel="alternate" href="https://www.ithome.com/1/041/050.htm"/>
+    <author><name>资讯·IT之家</name></author>
+    <category term="资讯·IT之家"/>
+    <summary type="text">…入，并有权在全国总决赛牛仔竞技赛（National Finals Rodeo）等大型校园活动期间关闭车站。 此外，内华达州高等教育系统旗下各院校的学生乘坐 Vegas Loop 可享受 25% 的票价折扣，教职员工则可享受 10% 的折扣。协议还要求项目在正式启动建设后 12 个月内完成。 此次隧道贯通也发生在 Vegas Loop 网络扩张期间。克拉克县已批准该网络建设 123 座车站。The Bo…</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：马斯克 The Boring 无聊公司打通拉斯维加斯最新隧道，UNLV 首个校园车站将加入&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…入，并有权在全国总决赛牛仔竞技赛（National Finals Rodeo）等大型校园活动期间关闭车站。 此外，内华达州高等教育系统旗下各院校的学生乘坐 Vegas Loop 可享受 25% 的票价折扣，教职员工则可享受 10% 的折扣。协议还要求项目在正式启动建设后 12 个月内完成。 此次隧道贯通也发生在 Vegas Loop 网络扩张期间。克拉克县已批准该网络建设 123 座车站。The Bo…&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：折扣&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-13T00:20:37+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-13T00:20:37+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/041/050.htm&#34;&gt;https://www.ithome.com/1/041/050.htm&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:ai-egg-monitor,2026:activity:54b554c21caf630b</id>
