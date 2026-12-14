@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 23:21:25 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:42:27 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -58,7 +58,7 @@
     <item>
       <title>OpenRouter FAQ</title>
       <link>https://openrouter.ai/docs/faq</link>
-      <description>….50 by crypto. Is there a fee for using my own provider keys (BYOK)? Yes. BYOK has a plan-dependent free allowance measured by list-price inference cost, not request count. Pay-as-you-go includes $25,000…</description>
+      <description>…you buy. Is there a fee for using my own provider keys (BYOK)? Yes. BYOK has a plan-dependent free allowance measured by list-price inference cost, not request count. Pay-as-you-go includes $25,000…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1d3f6027b51f1841</guid>
       <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
       <category>OpenRouter</category>
@@ -66,7 +66,7 @@
     <item>
       <title>Compare AI Models: Pricing, Context &amp; Benchmarks</title>
       <link>https://openrouter.ai/models</link>
-      <description>…by google Dec 8, 2026 131K context $1.50 /M input tokens $30 /M output tokens Meta: Muse Ember 1.1 (free) Muse Ember 1.1 (free) Free variant 13.2T tokens Finance (#41) Legal (#17) Programming (#16) Scienc…</description>
+      <description>…by google Dec 8, 2026 131K context $1.50 /M input tokens $30 /M output tokens Meta: Muse Ember 1.1 (free) Muse Ember 1.1 (free) Free variant 16.9T tokens Finance (#38) Legal (#16) SEO (#50) Programming (#…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dc10bd1ef35e32f</guid>
       <pubDate>Sat, 14 Nov 2026 01:27:10 +0800</pubDate>
       <category>OpenRouter</category>
@@ -176,6 +176,14 @@
       <category>Modal</category>
     </item>
     <item>
+      <title>模型价格</title>
+      <link>https://www.volcengine.com/docs/82379/1099320</link>
+      <description>…05 ​ P ≤ 2.61M：0.13 ​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ Doubao-Seedream-5.0-pro ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
+      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
+      <category>火山方舟·豆包</category>
+    </item>
+    <item>
       <title>Plans &amp; pricing</title>
       <link>https://www.anthropic.com/pricing</link>
       <description>Pricing Individual Team &amp; Enterprise API Free Try Claude $0 Free for everyone Try Claude Limited usage every 5 hours and every week * Chat on web…</description>
@@ -238,14 +246,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:95b83aca5ff8baff</guid>
       <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
       <category>Cerebras</category>
-    </item>
-    <item>
-      <title>Hugging Face 被要求「下载实名制」，美国这一刀要切向谁？</title>
-      <link>https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html</link>
-      <description>…影响力。一是欧美企业会出于合规主动 “避险”，直接放弃中国开源模型，拉低国产大模型在欧美市场的渗透率；二是会浇灭海外开发者的参与热情，减少针对中国模型的二次创作，其在海外的口碑传播与生态活跃度都会大打折扣。 开源模型从来不是午餐，而是全球开发者用代码投票的结果。 当下载也要“报备”、衍生版本也被连坐时，这其实已经在改写这场投票的规则。 对于中国开源模型来说，被美国监管机构“点名”，这既是压力，也是对中…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:9e7db4229835d744</guid>
-      <pubDate>Sat, 12 Dec 2026 01:27:50 +0800</pubDate>
-      <category>资讯·雷锋网</category>
     </item>
     <item>
       <title>Introducing Together Storage Accelerator: fast, free data caching for your GPU cluster</title>
@@ -352,6 +352,46 @@
       <category>Replicate</category>
     </item>
     <item>
+      <title>奥迪A6L价格低至26万！较42万指导价降价近16万；苹果首款产品Apple</title>
+      <link>https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html</link>
+      <description>要闻提示 1.三星电子会长李在镕长女入职谷歌，22岁担任数据科学家，曾在高通实习 2.较42万指导价降价近16万！奥迪A6L价格低至26万 3.曝腾讯员工晋升将无需答辩 4.拼多多创始人黄峥拟套现5.81亿元 5.《黑神话：悟空》制作人实测GPT-6.3，直呼“惨绝人寰” 6.90后女子每天仅花3到4小…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:ac2f5a40ba60f2d8</guid>
+      <pubDate>Tue, 15 Dec 2026 00:42:06 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
+      <title>16.98万元起，吉利银河M8正式上市，拿六座SUV的尺寸打大五座市场</title>
+      <link>https://www.leiphone.com/category/transportation/mWTTX6UXKnM09K8z.html</link>
+      <description>…此外，价值12800元的后排双行政座椅套装、价值8000元的臻享影院套装也将限时免费赠送，后者包含17.3英寸二排娱乐屏和柔云仿麂皮顶棚。 在已经拥有银河M9的情况下，吉利为何还要推出一款尺寸相当、价格高度重合的银河M8？ 从产品定义来看，吉利银河正在进一步细分家庭用户的购车需求。…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:0869800fc0897402</guid>
+      <pubDate>Tue, 15 Dec 2026 00:42:06 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
+      <title>GPT-6.3 冲击波，又让这几个行业开始震颤了</title>
+      <link>http://www.geekpark.net/news/375371</link>
+      <description>…价格维持不变。表面上看，GPT-6.3 Astra 的 API 定价维持了上一代 GPT-6.2 Astra 的标准，每百万 token 输入 8 美元、缓存输入 0.40 美元、输出 40 美元，与降价后的 Claude Fable 5.2 单价分毫不差。ChatGPT Plus、Pro 和 Business 用户的可用额度直接提到了上一代的 3 倍，API 速度还快了 25%。 GPT-6.3 A…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a57cb7d8712040a5</guid>
+      <pubDate>Tue, 15 Dec 2026 00:42:06 +0800</pubDate>
+      <category>资讯·极客公园</category>
+    </item>
+    <item>
+      <title>鸿蒙破亿之后：让开发者把生意做下去</title>
+      <link>http://www.geekpark.net/news/375367</link>
+      <description>…上，增长至 2026 年 11 月的 340 万以上。 双十一期间，用户可以通过鸿蒙的系统入口看到某电商平台推荐的商品，借助鸿蒙有礼、鸿券通领取消费权益，再通过该电商平台的元服务直接完成购物。如果领了优惠券却忘了用，用户还可以收到临期提醒。该电商平台也可以通过服务号，为用户提供再次访问的入口。 此次峰会披露，该电商平台的元服务新增用户 1400 万、月活超过 360 万，订单量提升 13%。 对于短剧、…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:2bea3501610a6dfd</guid>
+      <pubDate>Tue, 15 Dec 2026 00:42:06 +0800</pubDate>
+      <category>资讯·极客公园</category>
+    </item>
+    <item>
+      <title>Hugging Face 被要求「下载实名制」，美国这一刀要切向谁？</title>
+      <link>https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html</link>
+      <description>…影响力。一是欧美企业会出于合规主动 “避险”，直接放弃中国开源模型，拉低国产大模型在欧美市场的渗透率；二是会浇灭海外开发者的参与热情，减少针对中国模型的二次创作，其在海外的口碑传播与生态活跃度都会大打折扣。 开源模型从来不是午餐，而是全球开发者用代码投票的结果。 当下载也要“报备”、衍生版本也被连坐时，这其实已经在改写这场投票的规则。 对于中国开源模型来说，被美国监管机构“点名”，这既是压力，也是对中…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:9e7db4229835d744</guid>
+      <pubDate>Sat, 12 Dec 2026 01:27:50 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
       <title>IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场</title>
       <link>http://www.geekpark.net/news/374871</link>
       <description>…区，为了保证良好的活动环境，活动现场禁止食用螺蛳粉、臭豆腐、辣条、泡面等味道浓烈的食物。 12 月 5 日 - 6 日，凭参会证件（包含嘉宾证/观众证/媒体证/展商证/工作证），到以下合作店铺享受专属折扣😎 1. 㞭客烘焙 DAICO. BAKERY（751 店）极客公园创新大会 【专属 9 折优惠】 2. 新西兰餐厅 Cafe Flatwhite（798 店）极客公园创新大会 【专属 9 折优惠】…</description>
@@ -374,14 +414,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e235f01a0de1a056</guid>
       <pubDate>Sun, 13 Dec 2026 00:20:37 +0800</pubDate>
       <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>模型价格</title>
-      <link>https://www.volcengine.com/docs/82379/1099320</link>
-      <description>…​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ Doubao-Seedream-5.0-pro ​ 按生图场景区分定价 ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
-      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
-      <category>火山方舟·豆包</category>
     </item>
     <item>
       <title>今年市场已投放超 1100 款新车，1800 万辆大盘将成新常态？</title>
@@ -774,38 +806,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:3ac0b32d689ddafa</guid>
       <pubDate>Tue, 17 Nov 2026 17:58:35 +0800</pubDate>
       <category>资讯·极客公园</category>
-    </item>
-    <item>
-      <title>Kagi 推出邮件服务</title>
-      <link>https://www.solidot.org/story?sid=85984</link>
-      <description>付费搜索引擎（有免费试用）Kagi 推出了其邮件服务 Kagi Mail 的公开 beta 版本。Kagi 承诺该服务无监控、无广告、支持开放标准，不会锁定。Kagi 表示：“这个世界还需要另一个电子邮件服务吗？我们不止一次…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:57d9a48aad2d5a8b</guid>
-      <pubDate>Wed, 25 Nov 2026 18:45:21 +0800</pubDate>
-      <category>资讯·Solidot</category>
-    </item>
-    <item>
-      <title>阿维塔06T Max先锋版上新，限时权益后19.99万元</title>
-      <link>https://www.leiphone.com/category/industrynews/u4v3A1QiYM6qUcP1.html</link>
-      <description>…优惠、10000元购置税补贴、价值23920元5年0息限时金融政策、10000元阿维塔车主增换购补贴、首任车主终身三电质保、价值21000元ADS Max高阶功能包等额抵扣券、价值3000元外饰色限时折扣、价值10000元副驾零重力座椅免费升级。 自上市以来，阿维塔06T收获了用户的广泛认可：从容的智能辅助驾驶、可靠的全维安全保障，出色的酣畅灵动驾控，让用户的每一次出发都尽兴而归。调研显示，阿维塔06…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:6452e648981a3274</guid>
-      <pubDate>Thu, 26 Nov 2026 18:17:55 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>腾讯 Hy4 flash 实测：快速、实惠、聪明，国模进入过日子时代</title>
-      <link>http://www.geekpark.net/news/374083</link>
-      <description>…的库存系统。仓库里现有测试都是通过的，但线上却出了 4 个问题：预占库存后数字对不上（预占库存后，在库数量也跟着减少，取消后又恢复不了）、整单出库会报错（某件商品的库存被全部预占后，整单出库会报错）、优惠券没有按上限封顶（400 元订单使用 20% 优惠券，抵扣超过了 50 元上限；）、月末报表漏了一天（11 月报表漏掉了 11 月 30 日当天的出库）。 我让模型根据项目里的代码和问题清单，自己找到这…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a0089fb1d8730bb5</guid>
-      <pubDate>Tue, 17 Nov 2026 17:58:35 +0800</pubDate>
-      <category>资讯·极客公园</category>
-    </item>
-    <item>
-      <title>从婴儿睡袋到时尚孕产服饰，Nest Designs在 Shopee 找到了新机会</title>
-      <link>https://www.leiphone.com/category/industrynews/3zKYASqpb5PEKGwC.html</link>
-      <description>…平台相对灵活的活动机制也是吸引品牌的重要原因。 对于同时经营线上和线下渠道的 Nest Designs 而言，保持价格体系的一致性尤为重要。品牌不希望依靠不断压低售价争取订单，而 Shopee 提供的优惠券、活动资源及多样化营销机制，让其有了更多选择。 2026 年 4 月至 5 月，Nest Designs 正式启动 Shopee 项目，从最初沟通到店铺上线仅用了几周。虽然团队此前已有跨境电商运营经验…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c917bb0f75fe143e</guid>
-      <pubDate>Thu, 26 Nov 2026 18:17:55 +0800</pubDate>
-      <category>资讯·雷锋网</category>
     </item>
   </channel>
 </rss>
