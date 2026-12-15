@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://ikeng.github.io/model-egg-monitor/atom-资讯-雷锋网.xml</id>
   <title>赛博鸡蛋 · 资讯·雷锋网</title>
-  <updated>2026-12-15T00:42:27+08:00</updated>
+  <updated>2026-12-16T05:03:53+08:00</updated>
   <subtitle>大模型厂商活动监控</subtitle>
   <link rel="self" href="https://ikeng.github.io/model-egg-monitor/atom-资讯-雷锋网.xml"/>
   <link rel="alternate" href="https://ikeng.github.io/model-egg-monitor/"/>
@@ -12,23 +12,42 @@
     <name>ai-egg-monitor</name>
   </author>
   <entry>
-    <id>tag:ai-egg-monitor,2026:activity:ac2f5a40ba60f2d8</id>
-    <title>奥迪A6L价格低至26万！较42万指导价降价近16万；苹果首款产品Apple</title>
-    <updated>2026-12-15T00:42:06+08:00</updated>
-    <published>2026-12-15T00:42:06+08:00</published>
-    <link rel="alternate" href="https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html"/>
+    <id>tag:ai-egg-monitor,2026:activity:bb306ab9fc3419b6</id>
+    <title>API限时免费！模思智能升级全双工实时交互系统MOSS-Live 1.1</title>
+    <updated>2026-12-16T05:03:33+08:00</updated>
+    <published>2026-12-16T05:03:33+08:00</published>
+    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html"/>
     <author><name>资讯·雷锋网</name></author>
     <category term="资讯·雷锋网"/>
-    <summary type="text">要闻提示 1.三星电子会长李在镕长女入职谷歌，22岁担任数据科学家，曾在高通实习 2.较42万指导价降价近16万！奥迪A6L价格低至26万 3.曝腾讯员工晋升将无需答辩 4.拼多多创始人黄峥拟套现5.81亿元 5.《黑神话：悟空》制作人实测GPT-6.3，直呼“惨绝人寰” 6.90后女子每天仅花3到4小…</summary>
+    <summary type="text">…，实时传入音视频并接收语音和文本。开发者还可管理对话记录，为长时间在线的设备配置待机和唤醒条件。 在 API 定价策略上，模思智能宣布， 12 月 14 日至 20 日，开发者可免费调用 MOSS-Live 1.1 API 。 此外，模思智能 MOSS 还计划推出面向开发者的月度 Token Plan ，进一步降低开发者的长期使用成本。（雷峰网） MOSS-Live 官网体验入口：…</summary>
     <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·雷锋网&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：奥迪A6L价格低至26万！较42万指导价降价近16万；苹果首款产品Apple&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：要闻提示 1.三星电子会长李在镕长女入职谷歌，22岁担任数据科学家，曾在高通实习 2.较42万指导价降价近16万！奥迪A6L价格低至26万 3.曝腾讯员工晋升将无需答辩 4.拼多多创始人黄峥拟套现5.81亿元 5.《黑神话：悟空》制作人实测GPT-6.3，直呼“惨绝人寰” 6.90后女子每天仅花3到4小…&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：API限时免费！模思智能升级全双工实时交互系统MOSS-Live 1.1&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…，实时传入音视频并接收语音和文本。开发者还可管理对话记录，为长时间在线的设备配置待机和唤醒条件。 在 API 定价策略上，模思智能宣布， 12 月 14 日至 20 日，开发者可免费调用 MOSS-Live 1.1 API 。 此外，模思智能 MOSS 还计划推出面向开发者的月度 Token Plan ，进一步降低开发者的长期使用成本。（雷峰网） MOSS-Live 官网体验入口：…&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：免费调用&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-16T05:03:33+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-16T05:03:33+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html&#34;&gt;https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai-egg-monitor,2026:activity:cb5ae0c3e923479f</id>
+    <title>AI推高存储需求，2027年为何内存紧缺、闪存却可能过剩？</title>
+    <updated>2026-12-16T05:03:33+08:00</updated>
+    <published>2026-12-16T05:03:33+08:00</published>
+    <link rel="alternate" href="https://www.leiphone.com/category/chips/qOp9VxiiRLgzAZ1m.html"/>
+    <author><name>资讯·雷锋网</name></author>
+    <category term="资讯·雷锋网"/>
+    <summary type="text">…智文进一步给出的判断是，2027年一季度NAND晶圆价格将首先承压，二季度价格调整扩展至各条产品线， 全年全产品线平均价格预计下跌15%至20% 。 但整体供需转松，并不意味着所有NAND产品都会同步降价。时创意模组产品事业部总经理陶亮认为，率先松动的多是较老、性能偏低、可用于消费级SSD的NAND颗粒，部分高端消费级SSD使用的颗粒则保持较强价格；而数据中心使用的高性能颗粒价格仍然坚挺。 这种分化也…</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·雷锋网&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：AI推高存储需求，2027年为何内存紧缺、闪存却可能过剩？&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…智文进一步给出的判断是，2027年一季度NAND晶圆价格将首先承压，二季度价格调整扩展至各条产品线， 全年全产品线平均价格预计下跌15%至20% 。 但整体供需转松，并不意味着所有NAND产品都会同步降价。时创意模组产品事业部总经理陶亮认为，率先松动的多是较老、性能偏低、可用于消费级SSD的NAND颗粒，部分高端消费级SSD使用的颗粒则保持较强价格；而数据中心使用的高性能颗粒价格仍然坚挺。 这种分化也…&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：降价&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-15T00:42:06+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-15T00:42:06+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html&#34;&gt;https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html&lt;/a&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-16T05:03:33+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-16T05:03:33+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.leiphone.com/category/chips/qOp9VxiiRLgzAZ1m.html&#34;&gt;https://www.leiphone.com/category/chips/qOp9VxiiRLgzAZ1m.html&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:ai-egg-monitor,2026:activity:0869800fc0897402</id>
@@ -48,6 +67,25 @@
 &lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-15T00:42:06+08:00&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-15T00:42:06+08:00&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.leiphone.com/category/transportation/mWTTX6UXKnM09K8z.html&#34;&gt;https://www.leiphone.com/category/transportation/mWTTX6UXKnM09K8z.html&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai-egg-monitor,2026:activity:ac2f5a40ba60f2d8</id>
+    <title>奥迪A6L价格低至26万！较42万指导价降价近16万；苹果首款产品Apple</title>
+    <updated>2026-12-15T00:42:06+08:00</updated>
+    <published>2026-12-15T00:42:06+08:00</published>
+    <link rel="alternate" href="https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html"/>
+    <author><name>资讯·雷锋网</name></author>
+    <category term="资讯·雷锋网"/>
+    <summary type="text">要闻提示 1.三星电子会长李在镕长女入职谷歌，22岁担任数据科学家，曾在高通实习 2.较42万指导价降价近16万！奥迪A6L价格低至26万 3.曝腾讯员工晋升将无需答辩 4.拼多多创始人黄峥拟套现5.81亿元 5.《黑神话：悟空》制作人实测GPT-6.3，直呼“惨绝人寰” 6.90后女子每天仅花3到4小…</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·雷锋网&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：奥迪A6L价格低至26万！较42万指导价降价近16万；苹果首款产品Apple&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：要闻提示 1.三星电子会长李在镕长女入职谷歌，22岁担任数据科学家，曾在高通实习 2.较42万指导价降价近16万！奥迪A6L价格低至26万 3.曝腾讯员工晋升将无需答辩 4.拼多多创始人黄峥拟套现5.81亿元 5.《黑神话：悟空》制作人实测GPT-6.3，直呼“惨绝人寰” 6.90后女子每天仅花3到4小…&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：降价&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-15T00:42:06+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-15T00:42:06+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html&#34;&gt;https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:ai-egg-monitor,2026:activity:9e7db4229835d744</id>

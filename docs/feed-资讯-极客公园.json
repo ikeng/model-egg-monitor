@@ -12,26 +12,26 @@
   ],
   "items": [
     {
+      "id": "tag:ai-egg-monitor,2026:activity:2bea3501610a6dfd",
+      "url": "http://www.geekpark.net/news/375367",
+      "title": "鸿蒙破亿之后：让开发者把生意做下去",
+      "content_html": "<p><strong>厂商</strong>：资讯·极客公园</p>\n<p><strong>标题</strong>：鸿蒙破亿之后：让开发者把生意做下去</p>\n<p><strong>福利摘要</strong>：…上，增长至 2026 年 11 月的 340 万以上。 双十一期间，用户可以通过鸿蒙的系统入口看到某电商平台推荐的商品，借助鸿蒙有礼、鸿券通领取消费权益，再通过该电商平台的元服务直接完成购物。如果领了优惠券却忘了用，用户还可以收到临期提醒。该电商平台也可以通过服务号，为用户提供再次访问的入口。 此次峰会披露，该电商平台的元服务新增用户 1400 万、月活超过 360 万，订单量提升 13%。 对于短剧、…</p>\n<p><strong>需登录</strong>：否</p>\n<p><strong>来源类型</strong>：rss</p>\n<p><strong>命中关键词</strong>：优惠券</p>\n<p><strong>首次发现</strong>：2026-12-15T00:42:06+08:00</p>\n<p><strong>最后更新</strong>：2026-12-15T00:42:06+08:00</p>\n<p><strong>原始链接</strong>：<a href=\"http://www.geekpark.net/news/375367\">http://www.geekpark.net/news/375367</a></p>",
+      "summary": "…上，增长至 2026 年 11 月的 340 万以上。 双十一期间，用户可以通过鸿蒙的系统入口看到某电商平台推荐的商品，借助鸿蒙有礼、鸿券通领取消费权益，再通过该电商平台的元服务直接完成购物。如果领了优惠券却忘了用，用户还可以收到临期提醒。该电商平台也可以通过服务号，为用户提供再次访问的入口。 此次峰会披露，该电商平台的元服务新增用户 1400 万、月活超过 360 万，订单量提升 13%。 对于短剧、…",
+      "date_published": "2026-12-15T00:42:06+08:00",
+      "date_modified": "2026-12-15T00:42:06+08:00",
+      "tags": [
+        "资讯·极客公园",
+        "rss",
+        "优惠券"
+      ]
+    },
+    {
       "id": "tag:ai-egg-monitor,2026:activity:357c3374e9595fd2",
       "url": "http://www.geekpark.net/news/375204",
       "title": "新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」",
       "content_html": "<p><strong>厂商</strong>：资讯·极客公园</p>\n<p><strong>标题</strong>：新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」</p>\n<p><strong>福利摘要</strong>：…1 元多。 12 月 8 日，TapNow 全网同步首发上线了新一代国产视频模型 HappyWan Prime。按照 TapNow 此次推出的限时优惠，每秒视频生成仅需消耗 5 Tapies，叠加年包折扣后，生成一段 15 秒的 480P 视频，成本约为 1.96 元。目前开通 TapNow 会员，还能享受最高 7 天的 0 积分无限畅用权益。 作为新一代旗舰视频模型，HappyWan 将单次原生视频…</p>\n<p><strong>需登录</strong>：否</p>\n<p><strong>来源类型</strong>：rss</p>\n<p><strong>命中关键词</strong>：折扣</p>\n<p><strong>首次发现</strong>：2026-12-11T00:14:07+08:00</p>\n<p><strong>最后更新</strong>：2026-12-15T00:42:06+08:00</p>\n<p><strong>原始链接</strong>：<a href=\"http://www.geekpark.net/news/375204\">http://www.geekpark.net/news/375204</a></p>",
       "summary": "…1 元多。 12 月 8 日，TapNow 全网同步首发上线了新一代国产视频模型 HappyWan Prime。按照 TapNow 此次推出的限时优惠，每秒视频生成仅需消耗 5 Tapies，叠加年包折扣后，生成一段 15 秒的 480P 视频，成本约为 1.96 元。目前开通 TapNow 会员，还能享受最高 7 天的 0 积分无限畅用权益。 作为新一代旗舰视频模型，HappyWan 将单次原生视频…",
       "date_published": "2026-12-11T00:14:07+08:00",
-      "date_modified": "2026-12-15T00:42:06+08:00",
-      "tags": [
-        "资讯·极客公园",
-        "rss",
-        "折扣"
-      ]
-    },
-    {
-      "id": "tag:ai-egg-monitor,2026:activity:e24afadbe9465645",
-      "url": "http://www.geekpark.net/news/375031",
-      "title": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
-      "content_html": "<p><strong>厂商</strong>：资讯·极客公园</p>\n<p><strong>标题</strong>：SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道</p>\n<p><strong>福利摘要</strong>：…通过模型蒸馏推出 V14 Lite 版本适配旧硬件，但 HW3 仍难以运行完整的 FSD V15，也无法满足无监督驾驶的硬件需求。 对于已花费约 6.4 万元购买 FSD 的老车主，马斯克认可通过购车折扣或权益迁移提供补偿的思路，但具体方案和退款政策尚未公布。这意味着部分老车主可能需要更换新车，才能体验完整的新一代 FSD 功能。（来源：TechWeb） 一加推出 OnePlus Pad Go 2r…</p>\n<p><strong>需登录</strong>：否</p>\n<p><strong>来源类型</strong>：rss</p>\n<p><strong>命中关键词</strong>：折扣</p>\n<p><strong>首次发现</strong>：2026-12-08T20:41:07+08:00</p>\n<p><strong>最后更新</strong>：2026-12-15T00:42:06+08:00</p>\n<p><strong>原始链接</strong>：<a href=\"http://www.geekpark.net/news/375031\">http://www.geekpark.net/news/375031</a></p>",
-      "summary": "…通过模型蒸馏推出 V14 Lite 版本适配旧硬件，但 HW3 仍难以运行完整的 FSD V15，也无法满足无监督驾驶的硬件需求。 对于已花费约 6.4 万元购买 FSD 的老车主，马斯克认可通过购车折扣或权益迁移提供补偿的思路，但具体方案和退款政策尚未公布。这意味着部分老车主可能需要更换新车，才能体验完整的新一代 FSD 功能。（来源：TechWeb） 一加推出 OnePlus Pad Go 2r…",
-      "date_published": "2026-12-08T20:41:07+08:00",
       "date_modified": "2026-12-15T00:42:06+08:00",
       "tags": [
         "资讯·极客公园",
@@ -54,17 +54,17 @@
       ]
     },
     {
-      "id": "tag:ai-egg-monitor,2026:activity:2bea3501610a6dfd",
-      "url": "http://www.geekpark.net/news/375367",
-      "title": "鸿蒙破亿之后：让开发者把生意做下去",
-      "content_html": "<p><strong>厂商</strong>：资讯·极客公园</p>\n<p><strong>标题</strong>：鸿蒙破亿之后：让开发者把生意做下去</p>\n<p><strong>福利摘要</strong>：…上，增长至 2026 年 11 月的 340 万以上。 双十一期间，用户可以通过鸿蒙的系统入口看到某电商平台推荐的商品，借助鸿蒙有礼、鸿券通领取消费权益，再通过该电商平台的元服务直接完成购物。如果领了优惠券却忘了用，用户还可以收到临期提醒。该电商平台也可以通过服务号，为用户提供再次访问的入口。 此次峰会披露，该电商平台的元服务新增用户 1400 万、月活超过 360 万，订单量提升 13%。 对于短剧、…</p>\n<p><strong>需登录</strong>：否</p>\n<p><strong>来源类型</strong>：rss</p>\n<p><strong>命中关键词</strong>：优惠券</p>\n<p><strong>首次发现</strong>：2026-12-15T00:42:06+08:00</p>\n<p><strong>最后更新</strong>：2026-12-15T00:42:06+08:00</p>\n<p><strong>原始链接</strong>：<a href=\"http://www.geekpark.net/news/375367\">http://www.geekpark.net/news/375367</a></p>",
-      "summary": "…上，增长至 2026 年 11 月的 340 万以上。 双十一期间，用户可以通过鸿蒙的系统入口看到某电商平台推荐的商品，借助鸿蒙有礼、鸿券通领取消费权益，再通过该电商平台的元服务直接完成购物。如果领了优惠券却忘了用，用户还可以收到临期提醒。该电商平台也可以通过服务号，为用户提供再次访问的入口。 此次峰会披露，该电商平台的元服务新增用户 1400 万、月活超过 360 万，订单量提升 13%。 对于短剧、…",
-      "date_published": "2026-12-15T00:42:06+08:00",
+      "id": "tag:ai-egg-monitor,2026:activity:e24afadbe9465645",
+      "url": "http://www.geekpark.net/news/375031",
+      "title": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
+      "content_html": "<p><strong>厂商</strong>：资讯·极客公园</p>\n<p><strong>标题</strong>：SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道</p>\n<p><strong>福利摘要</strong>：…通过模型蒸馏推出 V14 Lite 版本适配旧硬件，但 HW3 仍难以运行完整的 FSD V15，也无法满足无监督驾驶的硬件需求。 对于已花费约 6.4 万元购买 FSD 的老车主，马斯克认可通过购车折扣或权益迁移提供补偿的思路，但具体方案和退款政策尚未公布。这意味着部分老车主可能需要更换新车，才能体验完整的新一代 FSD 功能。（来源：TechWeb） 一加推出 OnePlus Pad Go 2r…</p>\n<p><strong>需登录</strong>：否</p>\n<p><strong>来源类型</strong>：rss</p>\n<p><strong>命中关键词</strong>：折扣</p>\n<p><strong>首次发现</strong>：2026-12-08T20:41:07+08:00</p>\n<p><strong>最后更新</strong>：2026-12-15T00:42:06+08:00</p>\n<p><strong>原始链接</strong>：<a href=\"http://www.geekpark.net/news/375031\">http://www.geekpark.net/news/375031</a></p>",
+      "summary": "…通过模型蒸馏推出 V14 Lite 版本适配旧硬件，但 HW3 仍难以运行完整的 FSD V15，也无法满足无监督驾驶的硬件需求。 对于已花费约 6.4 万元购买 FSD 的老车主，马斯克认可通过购车折扣或权益迁移提供补偿的思路，但具体方案和退款政策尚未公布。这意味着部分老车主可能需要更换新车，才能体验完整的新一代 FSD 功能。（来源：TechWeb） 一加推出 OnePlus Pad Go 2r…",
+      "date_published": "2026-12-08T20:41:07+08:00",
       "date_modified": "2026-12-15T00:42:06+08:00",
       "tags": [
         "资讯·极客公园",
         "rss",
-        "优惠券"
+        "折扣"
       ]
     },
     {

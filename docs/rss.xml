@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:42:27 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:03:53 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -66,7 +66,7 @@
     <item>
       <title>Compare AI Models: Pricing, Context &amp; Benchmarks</title>
       <link>https://openrouter.ai/models</link>
-      <description>…by google Dec 8, 2026 131K context $1.50 /M input tokens $30 /M output tokens Meta: Muse Ember 1.1 (free) Muse Ember 1.1 (free) Free variant 16.9T tokens Finance (#38) Legal (#16) SEO (#50) Programming (#…</description>
+      <description>…scale. by liquid Dec 15, 2026 $0.02 /M input tokens $0 /M output tokens ScaleDown: Toolcall Fast (free) Toolcall Fast (free) Free variant 659M tokens Toolcall-Fast is the same Constrained Decoding Model…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dc10bd1ef35e32f</guid>
       <pubDate>Sat, 14 Nov 2026 01:27:10 +0800</pubDate>
       <category>OpenRouter</category>
@@ -102,14 +102,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:325373ce89188f63</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Cohere</category>
-    </item>
-    <item>
-      <title>新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」</title>
-      <link>http://www.geekpark.net/news/375204</link>
-      <description>…1 元多。 12 月 8 日，TapNow 全网同步首发上线了新一代国产视频模型 HappyWan Prime。按照 TapNow 此次推出的限时优惠，每秒视频生成仅需消耗 5 Tapies，叠加年包折扣后，生成一段 15 秒的 480P 视频，成本约为 1.96 元。目前开通 TapNow 会员，还能享受最高 7 天的 0 积分无限畅用权益。 作为新一代旗舰视频模型，HappyWan 将单次原生视频…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:357c3374e9595fd2</guid>
-      <pubDate>Fri, 11 Dec 2026 00:14:07 +0800</pubDate>
-      <category>资讯·极客公园</category>
     </item>
     <item>
       <title>01.AI - Make AI work</title>
@@ -170,18 +162,10 @@
     <item>
       <title>Pricing: Pay per second for GPUs and CPUs</title>
       <link>https://modal.com/pricing</link>
-      <description>…GiB / sec *minimum of 128 MiB per container Volumes $ 0.09 0 . 0 9 / GiB / mo *includes 1 TiB / mo free Network Egress $ 0.04 0 . 0 4 / GiB *See plan for included usage / mo Model APIs / 1M tokens Model…</description>
+      <description>…GiB / sec *minimum of 128 MiB per container Volumes $ 0.09 0 . 0 9 / GiB / mo *includes 1 TiB / mo free Network Egress $ 0.04 0 . 0 4 / GiB *See plan for included usage / mo Model APIs Model Prompt Cache…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:573469f2620924c1</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Modal</category>
-    </item>
-    <item>
-      <title>模型价格</title>
-      <link>https://www.volcengine.com/docs/82379/1099320</link>
-      <description>…05 ​ P ≤ 2.61M：0.13 ​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ Doubao-Seedream-5.0-pro ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
-      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
-      <category>火山方舟·豆包</category>
     </item>
     <item>
       <title>Plans &amp; pricing</title>
@@ -290,7 +274,7 @@
     <item>
       <title>Pricing</title>
       <link>https://www.together.ai/pricing</link>
-      <description>…$0.50 (cached) $7.50 Qwen3.7-Plus $0.32 $1.28 GLM-5.2 $1.40 $0.26 (cached) $4.40 Ternary Bonsai 27B Free Kimi K3 $3.00 $0.30 (cached) $15.00 Muse Glimmer 30B $0.35 $0.04 (cached) $1.50 DeepSeek V4.1 Flash…</description>
+      <description>…$0.50 (cached) $7.50 Qwen3.7-Plus $0.32 $1.28 GLM-5.2 $1.40 $0.26 (cached) $4.40 Ternary Bonsai 27B Free Kimi K3 $3.00 $0.30 (cached) $15.00 Muse Glimmer 30B $0.35 $0.04 (cached) $1.50 Qwen3.5 9B $0.17 $0…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:b99574d412655a47</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Together AI</category>
@@ -328,6 +312,94 @@
       <category>OpenAI</category>
     </item>
     <item>
+      <title>Pricing</title>
+      <link>https://replicate.com/pricing</link>
+      <description>…Logo Kling Image 4.0 70% off Replicate glyph Explore Pricing Enterprise Docs Blog Sign in Try for free Menu Explore Pricing Enterprise Docs Blog Sign in Try for free Compare models in the Playground Pri…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:fa59899fb80cc144</guid>
+      <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
+      <category>Replicate</category>
+    </item>
+    <item>
+      <title>How teams across MIXI build software with Codex</title>
+      <link>https://openai.com/business/customer-stories/mixi-codex</link>
+      <description>…and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a34f3ccf4e5618db</guid>
+      <pubDate>Wed, 16 Dec 2026 05:03:33 +0800</pubDate>
+      <category>OpenAI</category>
+    </item>
+    <item>
+      <title>API限时免费！模思智能升级全双工实时交互系统MOSS-Live 1.1</title>
+      <link>https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html</link>
+      <description>…，实时传入音视频并接收语音和文本。开发者还可管理对话记录，为长时间在线的设备配置待机和唤醒条件。 在 API 定价策略上，模思智能宣布， 12 月 14 日至 20 日，开发者可免费调用 MOSS-Live 1.1 API 。 此外，模思智能 MOSS 还计划推出面向开发者的月度 Token Plan ，进一步降低开发者的长期使用成本。（雷峰网） MOSS-Live 官网体验入口：…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:bb306ab9fc3419b6</guid>
+      <pubDate>Wed, 16 Dec 2026 05:03:33 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
+      <title>AI推高存储需求，2027年为何内存紧缺、闪存却可能过剩？</title>
+      <link>https://www.leiphone.com/category/chips/qOp9VxiiRLgzAZ1m.html</link>
+      <description>…智文进一步给出的判断是，2027年一季度NAND晶圆价格将首先承压，二季度价格调整扩展至各条产品线， 全年全产品线平均价格预计下跌15%至20% 。 但整体供需转松，并不意味着所有NAND产品都会同步降价。时创意模组产品事业部总经理陶亮认为，率先松动的多是较老、性能偏低、可用于消费级SSD的NAND颗粒，部分高端消费级SSD使用的颗粒则保持较强价格；而数据中心使用的高性能颗粒价格仍然坚挺。 这种分化也…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:cb5ae0c3e923479f</guid>
+      <pubDate>Wed, 16 Dec 2026 05:03:33 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
+      <title>漫威电影《复仇者联盟 5》今日上映：预售破 3 亿，口碑两极分化</title>
+      <link>https://www.ithome.com/1/042/514.htm</link>
+      <description>…MCU 现在需要的那种雄心勃勃的赌注”。 面对首波影评的争议，回归执导的罗素兄弟表示争议“全在预料之内”，并明确不会因为舆论改动《秘密战争》的剧本方向。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:7273c4372eb58827</guid>
+      <pubDate>Wed, 16 Dec 2026 05:03:33 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>16.98万元起，吉利银河M8正式上市，拿六座SUV的尺寸打大五座市场</title>
+      <link>https://www.leiphone.com/category/transportation/mWTTX6UXKnM09K8z.html</link>
+      <description>…此外，价值12800元的后排双行政座椅套装、价值8000元的臻享影院套装也将限时免费赠送，后者包含17.3英寸二排娱乐屏和柔云仿麂皮顶棚。 在已经拥有银河M9的情况下，吉利为何还要推出一款尺寸相当、价格高度重合的银河M8？ 从产品定义来看，吉利银河正在进一步细分家庭用户的购车需求。…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:0869800fc0897402</guid>
+      <pubDate>Tue, 15 Dec 2026 00:42:06 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
+      <title>鸿蒙破亿之后：让开发者把生意做下去</title>
+      <link>http://www.geekpark.net/news/375367</link>
+      <description>…上，增长至 2026 年 11 月的 340 万以上。 双十一期间，用户可以通过鸿蒙的系统入口看到某电商平台推荐的商品，借助鸿蒙有礼、鸿券通领取消费权益，再通过该电商平台的元服务直接完成购物。如果领了优惠券却忘了用，用户还可以收到临期提醒。该电商平台也可以通过服务号，为用户提供再次访问的入口。 此次峰会披露，该电商平台的元服务新增用户 1400 万、月活超过 360 万，订单量提升 13%。 对于短剧、…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:2bea3501610a6dfd</guid>
+      <pubDate>Tue, 15 Dec 2026 00:42:06 +0800</pubDate>
+      <category>资讯·极客公园</category>
+    </item>
+    <item>
+      <title>新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」</title>
+      <link>http://www.geekpark.net/news/375204</link>
+      <description>…1 元多。 12 月 8 日，TapNow 全网同步首发上线了新一代国产视频模型 HappyWan Prime。按照 TapNow 此次推出的限时优惠，每秒视频生成仅需消耗 5 Tapies，叠加年包折扣后，生成一段 15 秒的 480P 视频，成本约为 1.96 元。目前开通 TapNow 会员，还能享受最高 7 天的 0 积分无限畅用权益。 作为新一代旗舰视频模型，HappyWan 将单次原生视频…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:357c3374e9595fd2</guid>
+      <pubDate>Fri, 11 Dec 2026 00:14:07 +0800</pubDate>
+      <category>资讯·极客公园</category>
+    </item>
+    <item>
+      <title>模型价格</title>
+      <link>https://www.volcengine.com/docs/82379/1099320</link>
+      <description>…05 ​ P ≤ 2.61M：0.13 ​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ Doubao-Seedream-5.0-pro ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
+      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
+      <category>火山方舟·豆包</category>
+    </item>
+    <item>
+      <title>GPT-6.3 冲击波，又让这几个行业开始震颤了</title>
+      <link>http://www.geekpark.net/news/375371</link>
+      <description>…价格维持不变。表面上看，GPT-6.3 Astra 的 API 定价维持了上一代 GPT-6.2 Astra 的标准，每百万 token 输入 8 美元、缓存输入 0.40 美元、输出 40 美元，与降价后的 Claude Fable 5.2 单价分毫不差。ChatGPT Plus、Pro 和 Business 用户的可用额度直接提到了上一代的 3 倍，API 速度还快了 25%。 GPT-6.3 A…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a57cb7d8712040a5</guid>
+      <pubDate>Tue, 15 Dec 2026 00:42:06 +0800</pubDate>
+      <category>资讯·极客公园</category>
+    </item>
+    <item>
+      <title>奥迪A6L价格低至26万！较42万指导价降价近16万；苹果首款产品Apple</title>
+      <link>https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html</link>
+      <description>要闻提示 1.三星电子会长李在镕长女入职谷歌，22岁担任数据科学家，曾在高通实习 2.较42万指导价降价近16万！奥迪A6L价格低至26万 3.曝腾讯员工晋升将无需答辩 4.拼多多创始人黄峥拟套现5.81亿元 5.《黑神话：悟空》制作人实测GPT-6.3，直呼“惨绝人寰” 6.90后女子每天仅花3到4小…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:ac2f5a40ba60f2d8</guid>
+      <pubDate>Tue, 15 Dec 2026 00:42:06 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
       <title>Momentic builds software tests that adapt as products change</title>
       <link>https://openai.com/business/customer-stories/momentic</link>
       <description>…2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.</description>
@@ -341,46 +413,6 @@
       <description>…通过模型蒸馏推出 V14 Lite 版本适配旧硬件，但 HW3 仍难以运行完整的 FSD V15，也无法满足无监督驾驶的硬件需求。 对于已花费约 6.4 万元购买 FSD 的老车主，马斯克认可通过购车折扣或权益迁移提供补偿的思路，但具体方案和退款政策尚未公布。这意味着部分老车主可能需要更换新车，才能体验完整的新一代 FSD 功能。（来源：TechWeb） 一加推出 OnePlus Pad Go 2r…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e24afadbe9465645</guid>
       <pubDate>Tue, 08 Dec 2026 20:41:07 +0800</pubDate>
-      <category>资讯·极客公园</category>
-    </item>
-    <item>
-      <title>Pricing</title>
-      <link>https://replicate.com/pricing</link>
-      <description>…Logo Kling Image 4.0 70% off Replicate glyph Explore Pricing Enterprise Docs Blog Sign in Try for free Menu Explore Pricing Enterprise Docs Blog Sign in Try for free Compare models in the Playground Pri…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:fa59899fb80cc144</guid>
-      <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
-      <category>Replicate</category>
-    </item>
-    <item>
-      <title>奥迪A6L价格低至26万！较42万指导价降价近16万；苹果首款产品Apple</title>
-      <link>https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html</link>
-      <description>要闻提示 1.三星电子会长李在镕长女入职谷歌，22岁担任数据科学家，曾在高通实习 2.较42万指导价降价近16万！奥迪A6L价格低至26万 3.曝腾讯员工晋升将无需答辩 4.拼多多创始人黄峥拟套现5.81亿元 5.《黑神话：悟空》制作人实测GPT-6.3，直呼“惨绝人寰” 6.90后女子每天仅花3到4小…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:ac2f5a40ba60f2d8</guid>
-      <pubDate>Tue, 15 Dec 2026 00:42:06 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>16.98万元起，吉利银河M8正式上市，拿六座SUV的尺寸打大五座市场</title>
-      <link>https://www.leiphone.com/category/transportation/mWTTX6UXKnM09K8z.html</link>
-      <description>…此外，价值12800元的后排双行政座椅套装、价值8000元的臻享影院套装也将限时免费赠送，后者包含17.3英寸二排娱乐屏和柔云仿麂皮顶棚。 在已经拥有银河M9的情况下，吉利为何还要推出一款尺寸相当、价格高度重合的银河M8？ 从产品定义来看，吉利银河正在进一步细分家庭用户的购车需求。…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:0869800fc0897402</guid>
-      <pubDate>Tue, 15 Dec 2026 00:42:06 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>GPT-6.3 冲击波，又让这几个行业开始震颤了</title>
-      <link>http://www.geekpark.net/news/375371</link>
-      <description>…价格维持不变。表面上看，GPT-6.3 Astra 的 API 定价维持了上一代 GPT-6.2 Astra 的标准，每百万 token 输入 8 美元、缓存输入 0.40 美元、输出 40 美元，与降价后的 Claude Fable 5.2 单价分毫不差。ChatGPT Plus、Pro 和 Business 用户的可用额度直接提到了上一代的 3 倍，API 速度还快了 25%。 GPT-6.3 A…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a57cb7d8712040a5</guid>
-      <pubDate>Tue, 15 Dec 2026 00:42:06 +0800</pubDate>
-      <category>资讯·极客公园</category>
-    </item>
-    <item>
-      <title>鸿蒙破亿之后：让开发者把生意做下去</title>
-      <link>http://www.geekpark.net/news/375367</link>
-      <description>…上，增长至 2026 年 11 月的 340 万以上。 双十一期间，用户可以通过鸿蒙的系统入口看到某电商平台推荐的商品，借助鸿蒙有礼、鸿券通领取消费权益，再通过该电商平台的元服务直接完成购物。如果领了优惠券却忘了用，用户还可以收到临期提醒。该电商平台也可以通过服务号，为用户提供再次访问的入口。 此次峰会披露，该电商平台的元服务新增用户 1400 万、月活超过 360 万，订单量提升 13%。 对于短剧、…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:2bea3501610a6dfd</guid>
-      <pubDate>Tue, 15 Dec 2026 00:42:06 +0800</pubDate>
       <category>资讯·极客公园</category>
     </item>
     <item>
@@ -774,38 +806,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:2b7b151d7558841a</guid>
       <pubDate>Sat, 28 Nov 2026 17:40:28 +0800</pubDate>
       <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>美团：预计到今年年底，妙手酒店版·既白将覆盖近40万商家</title>
-      <link>https://www.leiphone.com/category/industrynews/V8W9L3t0BkCtFZPu.html</link>
-      <description>…酒店数据显示，国庆后，既白价格建议周查询量环比增长30%，经营诊断周查询量增长40%，市场热点信息周查询量增长53%。 对于酒店经营者来说，淡季的难点不只是订单减少，更在于判断变化背后的原因：周边酒店降价，是市场需求普遍走弱，还是个别门店促销？自家订单减少，是价格不合适，还是消费者浏览后没有下单？经营后台并不缺少数据，难的是将门店表现与周边市场结合起来，找到下一步调整方向。 内蒙古格雅酒店高铁站店负责…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:b573be5465312faa</guid>
-      <pubDate>Fri, 27 Nov 2026 18:23:47 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>支付宝车载助手 3.0 与 80 多家车企达成定点合作，含比亚迪、理想、奇瑞等</title>
-      <link>https://www.ithome.com/1/033/625.htm</link>
-      <description>…官方举例称，车辆发现油量不足时会主动推荐附近加油站并联动导航；加完油后，车辆识别油枪订单，车主全程不用下车，说句话即可完成支付。想喝咖啡时，车机可结合用户偏好主动询问“还是大杯加冰拿铁吗”，下单时用上优惠券，到达目的地时外卖已送达。 安全方面，车载助手 3.0 上线 声纹核身支付 ，用户授权后，语音即可完成身份核验与支付确认。官方称，蚂蚁集团 APASS 可信授权能力会对服务账号和授权凭证进行独立加密保…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c09c64e865894c92</guid>
-      <pubDate>Fri, 27 Nov 2026 18:23:47 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>电商 Temu 承诺遵守欧盟消费者保护规则：彻底移除强制客户玩游戏要求</title>
-      <link>https://www.ithome.com/1/033/610.htm</link>
-      <description>…昨日公告，电商平台 Temu 承诺遵守欧盟消费者保护规则，不再实施一系列误导消费者或不当影响消费者购买决策的商业行为。 IT之家注意到，除相对常规的强化客服支持、便利支付处理器、保障评价可靠、显示实际折扣外，Temu 还已从其所有欧盟和欧洲经济区版本的网站、应用程序和广告中 彻底移除强制游戏化功能 ，这意味着 不会再出现消费者必须先游玩转盘等游戏才能访问市场的情况 。 此外，Temu 的环境捐赠计划中…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:d6629d37786c9d9b</guid>
-      <pubDate>Fri, 27 Nov 2026 18:23:47 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>AI，没有抛弃小城商家</title>
-      <link>http://www.geekpark.net/news/374101</link>
-      <description>…在是 AI 直接帮我拉数据、做分析，并给出调整建议，我也越来越懂该怎么做好这门生意了。」 从沿海旅游小城日照往北走，在内陆四线城市的内蒙古赤峰，入行接近二十年的酒店老板彭彭面临的是另一种焦虑：大家都在降价，自己要不要跟？ 他的酒店没有专职收益管理人员，房价怎么定，活动怎么做，房态怎么调，要靠自己盯。今年七八月迎来了内蒙古的旅游旺季，周边的不少酒店开始降价抢客。跟着降，担心损失收入；不降，又怕客人去了别…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:3ac0b32d689ddafa</guid>
-      <pubDate>Tue, 17 Nov 2026 17:58:35 +0800</pubDate>
-      <category>资讯·极客公园</category>
     </item>
   </channel>
 </rss>
