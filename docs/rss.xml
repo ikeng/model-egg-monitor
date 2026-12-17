@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:58:12 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:12:54 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -58,7 +58,7 @@
     <item>
       <title>Compare AI Models: Pricing, Context &amp; Benchmarks</title>
       <link>https://openrouter.ai/models</link>
-      <description>…policy . by typesafe Dec 16, 2026 $0.021 /M input tokens $0 /M output tokens LangChain: raven-1 (free) raven-1 (free) Free variant 2.72B tokens raven-1 is LangChain&#39;s trajectory model. It takes an agen…</description>
+      <description>…policy . by typesafe Dec 16, 2026 $0.021 /M input tokens $0 /M output tokens LangChain: raven-1 (free) raven-1 (free) Free variant 4.51B tokens raven-1 is LangChain&#39;s trajectory model. It takes an agen…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dc10bd1ef35e32f</guid>
       <pubDate>Sat, 14 Nov 2026 01:27:10 +0800</pubDate>
       <category>OpenRouter</category>
@@ -328,11 +328,27 @@
       <category>Replicate</category>
     </item>
     <item>
-      <title>6.0 持平《牛来》：漫威《复仇者联盟 5：毁灭之日》豆瓣评分再跌，拿下系列最低</title>
-      <link>https://www.ithome.com/1/043/496.htm</link>
-      <description>…电影《牛来》处于同一分数线。 值得一提的是， 这也是漫威《复仇者联盟》系列电影的最低分 。在此之前，《复仇者联盟 2：奥创纪元》以 7.5 为系列最低。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dd0a431035a77ad</guid>
-      <pubDate>Thu, 17 Dec 2026 15:57:51 +0800</pubDate>
+      <title>Epic 游戏商城 2026 圣诞 15 连送第二弹：《沙石镇时光》24 小时内免费领，Steam 国区 98 元</title>
+      <link>https://www.ithome.com/1/043/780.htm</link>
+      <description>…12 月 17 日消息，Epic 游戏商城 2026 年圣诞假日特惠免费游戏活动正式开启，第二款神秘游戏现已揭晓，为《 沙石镇时光 》，24 小时（IT之家注：12 月 18 日 0 时至 24 时）免费领取。 《沙石镇时光》由 Pathea Games 开发，是《波西亚时光》的正统续作，Steam 国区原价 98 元，支持简体中文。 玩家在游戏中扮演新工坊主，在荒漠小镇中收集资源、建造机器、种植养殖，并…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:7cfbcf2c9bdd5363</guid>
+      <pubDate>Fri, 18 Dec 2026 00:12:10 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>豆瓣评分跌破 6.0 后，漫威《复仇者联盟 5》最新预测票房降至 12.29 亿</title>
+      <link>https://www.ithome.com/1/043/777.htm</link>
+      <description>…5》最新预测票房已降至 12.29 亿 。 作为参考，在 12 月 15 日《复仇者联盟 5》上映前夕， 灯塔专业版预测本片票房将达 24.08 亿 。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:3893558bebaab5b5</guid>
+      <pubDate>Fri, 18 Dec 2026 00:12:10 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>Epic 喜加一：心理恐怖游戏《亡灵信使》免费领取</title>
+      <link>https://www.ithome.com/1/043/750.htm</link>
+      <description>IT之家 12 月 17 日消息，第一人称心理恐怖游戏《亡灵信使》（Courier of the Dead）现已在 Epic 开启限时免费领活动， 本次活动持续至 2027 年 1 月 4 日 。（链接： https://store.epicgames.com/p/courier-of-the-dead-a4dcd9 ） IT之家了解到，本次活动由发行商 Yela Studios 提供。剧情方面，…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a9992fe9a4dcd66d</guid>
+      <pubDate>Fri, 18 Dec 2026 00:12:10 +0800</pubDate>
       <category>资讯·IT之家</category>
     </item>
     <item>
@@ -340,6 +356,14 @@
       <link>https://www.ithome.com/1/043/461.htm</link>
       <description>IT之家 12 月 17 日消息，日本企业 BUFFALO（巴法络）当地时间昨日宣布 下调 30 款移动固态硬盘的价格 ，其中 18 款建议零售价产品降价 0.9~58.4%、12 款公开价格产品降价 7.0~60.1%。 IT之家注意到，BUFFALO 今年早些时候多次上调了移动固态硬盘的价格 ：1 月 20 日对 53 款产品涨价 24.3~171…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:0dfbd76ab5ddd480</guid>
+      <pubDate>Thu, 17 Dec 2026 15:57:51 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>6.0 持平《牛来》：漫威《复仇者联盟 5：毁灭之日》豆瓣评分再跌，拿下系列最低</title>
+      <link>https://www.ithome.com/1/043/496.htm</link>
+      <description>…电影《牛来》处于同一分数线。 值得一提的是， 这也是漫威《复仇者联盟》系列电影的最低分 。在此之前，《复仇者联盟 2：奥创纪元》以 7.5 为系列最低。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dd0a431035a77ad</guid>
       <pubDate>Thu, 17 Dec 2026 15:57:51 +0800</pubDate>
       <category>资讯·IT之家</category>
     </item>
@@ -782,30 +806,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:9c9864f07d93d5e0</guid>
       <pubDate>Mon, 30 Nov 2026 18:53:30 +0800</pubDate>
       <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办</title>
-      <link>https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html</link>
-      <description>…进制造学院副教授夏崇坤分享了团队利用 VLA 模型探索腹腔镜自主控镜的研究。 这项研究源于一次手术观摩。团队发现，腹腔镜手术中的扶镜工作高度依赖医生之间的默契配合。如果助手经验不足，控镜头效果就会大打折扣，影响主刀医生视野和手术效率。 夏崇坤 能否让机器人来承担控镜任务？ 难点在于真实手术环境远比实验室复杂。烟雾、出血和组织遮挡时有发生，镜头运动还受到人体内部空间和固定支点的限制。 团队尝试利用约 2…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c7ec47db39ebb415</guid>
-      <pubDate>Mon, 30 Nov 2026 18:53:30 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>Cursor · Pricing</title>
-      <link>https://cursor.com/pricing</link>
-      <description>Pricing Individual Teams Free $0 /month Get started Get started with: Limited AI usage AI Features Limited agent requests Limited…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c90cd6038f5c59f9</guid>
-      <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
-      <category>Cursor</category>
-    </item>
-    <item>
-      <title>乐乐茶总算醒了</title>
-      <link>https://www.tmtpost.com/8222766.html</link>
-      <description>乐乐茶大降价，总算是醒了。</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:dbc6232c339b33ea</guid>
-      <pubDate>Mon, 30 Nov 2026 18:53:30 +0800</pubDate>
-      <category>资讯·钛媒体</category>
     </item>
   </channel>
 </rss>
