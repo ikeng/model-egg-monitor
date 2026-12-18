@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:12:54 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:37:35 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -58,7 +58,7 @@
     <item>
       <title>Compare AI Models: Pricing, Context &amp; Benchmarks</title>
       <link>https://openrouter.ai/models</link>
-      <description>…policy . by typesafe Dec 16, 2026 $0.021 /M input tokens $0 /M output tokens LangChain: raven-1 (free) raven-1 (free) Free variant 4.51B tokens raven-1 is LangChain&#39;s trajectory model. It takes an agen…</description>
+      <description>…policy . by typesafe Dec 16, 2026 $0.021 /M input tokens $0 /M output tokens LangChain: raven-1 (free) raven-1 (free) Free variant 9.21B tokens raven-1 is LangChain&#39;s trajectory model. It takes an agen…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dc10bd1ef35e32f</guid>
       <pubDate>Sat, 14 Nov 2026 01:27:10 +0800</pubDate>
       <category>OpenRouter</category>
@@ -328,11 +328,27 @@
       <category>Replicate</category>
     </item>
     <item>
-      <title>Epic 游戏商城 2026 圣诞 15 连送第二弹：《沙石镇时光》24 小时内免费领，Steam 国区 98 元</title>
-      <link>https://www.ithome.com/1/043/780.htm</link>
-      <description>…12 月 17 日消息，Epic 游戏商城 2026 年圣诞假日特惠免费游戏活动正式开启，第二款神秘游戏现已揭晓，为《 沙石镇时光 》，24 小时（IT之家注：12 月 18 日 0 时至 24 时）免费领取。 《沙石镇时光》由 Pathea Games 开发，是《波西亚时光》的正统续作，Steam 国区原价 98 元，支持简体中文。 玩家在游戏中扮演新工坊主，在荒漠小镇中收集资源、建造机器、种植养殖，并…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:7cfbcf2c9bdd5363</guid>
-      <pubDate>Fri, 18 Dec 2026 00:12:10 +0800</pubDate>
+      <title>Adding segmentation and text</title>
+      <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+      <description></description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:f202a67965ce0f52</guid>
+      <pubDate>Fri, 18 Dec 2026 15:37:08 +0800</pubDate>
+      <category>Hugging Face</category>
+    </item>
+    <item>
+      <title>美国六家连锁加油站面临集体诉讼：涉嫌共用 AI 软件操纵油价，令消费者多掏钱</title>
+      <link>https://www.ithome.com/1/044/011.htm</link>
+      <description>…司 Kalibrate 一同被列为被告。 据诉状披露，Kalibrate 旗下 AI 定价软件 Kalibrate Fuel Pricing 涉嫌 利用零售商的敏感数据协调各家油价 ，削弱了加油站之间降价竞争的动力。软件给出的价格可以 直接同步到加油机和油价牌上 ，商家无需再跟踪竞争对手的油价并调整自家售价。 原告估计，消费者 每升汽油平均多付约 1.06 美分 （IT之家注：现汇率约合 0.071…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1e935a3019b6627b</guid>
+      <pubDate>Fri, 18 Dec 2026 15:37:08 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>摩根大通 CEO 戴蒙：力争明年年中前做好应对量子计算的准备</title>
+      <link>https://www.ithome.com/1/043/993.htm</link>
+      <description>…术贯穿银行基础设施的各个环节，因此软件和硬件都要随之调整。 摩根大通研究量子计算、为应对量子计算做准备已有数年。CFO 杰里米 · 巴纳姆上周在高盛金融服务大会上强调，摩根大通在网络安全防范方面绝不打折扣。 在他看来，即便没有量子计算机，一些强度较低的加密算法也可能被破解，AI 的进步又让人们对加密技术的安全性产生了新的疑问。 转向后量子密码技术难免会占用部分原本可以投入新产品和服务研发的资源，但摩根…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:ddbf313dee2e3d34</guid>
+      <pubDate>Fri, 18 Dec 2026 15:37:08 +0800</pubDate>
       <category>资讯·IT之家</category>
     </item>
     <item>
@@ -340,6 +356,14 @@
       <link>https://www.ithome.com/1/043/777.htm</link>
       <description>…5》最新预测票房已降至 12.29 亿 。 作为参考，在 12 月 15 日《复仇者联盟 5》上映前夕， 灯塔专业版预测本片票房将达 24.08 亿 。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:3893558bebaab5b5</guid>
+      <pubDate>Fri, 18 Dec 2026 00:12:10 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>Epic 游戏商城 2026 圣诞 15 连送第二弹：《沙石镇时光》24 小时内免费领，Steam 国区 98 元</title>
+      <link>https://www.ithome.com/1/043/780.htm</link>
+      <description>…12 月 17 日消息，Epic 游戏商城 2026 年圣诞假日特惠免费游戏活动正式开启，第二款神秘游戏现已揭晓，为《 沙石镇时光 》，24 小时（IT之家注：12 月 18 日 0 时至 24 时）免费领取。 《沙石镇时光》由 Pathea Games 开发，是《波西亚时光》的正统续作，Steam 国区原价 98 元，支持简体中文。 玩家在游戏中扮演新工坊主，在荒漠小镇中收集资源、建造机器、种植养殖，并…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:7cfbcf2c9bdd5363</guid>
       <pubDate>Fri, 18 Dec 2026 00:12:10 +0800</pubDate>
       <category>资讯·IT之家</category>
     </item>
@@ -782,30 +806,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:0689d31fc9e58be0</guid>
       <pubDate>Tue, 03 Nov 2026 03:55:35 +0800</pubDate>
       <category>通义千问</category>
-    </item>
-    <item>
-      <title>Broadening access to AI for scientists</title>
-      <link>https://openai.com/index/expanding-chatgpt-for-academic-researchers</link>
-      <description>We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:433dd6367611f15a</guid>
-      <pubDate>Tue, 17 Nov 2026 03:57:18 +0800</pubDate>
-      <category>OpenAI</category>
-    </item>
-    <item>
-      <title>Kimi 向科学家提供最高 2 万美元 API 免费额度</title>
-      <link>https://www.solidot.org/story?sid=86015</link>
-      <description>Kimi 大模型开发商月之暗面宣布了 Kimi for Science 项目，欢迎自然科学、工程学及相关交叉学科领域的研究人员加入。月之暗面表示，“科学始终源于人类的好奇心、严谨的探索精神，以及对未知世界的不懈追求。一个有价值的科学假设，往往需要经过大量的文献调研、数据分析和反复验证。而一次意料之外的发现，也可能成为下一项重大突破的起点。然而受限于时间、算力与人力资源，许多值得深入探索的想法，始终…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:77b2ae8f7f924710</guid>
-      <pubDate>Sat, 28 Nov 2026 17:40:28 +0800</pubDate>
-      <category>资讯·Solidot</category>
-    </item>
-    <item>
-      <title>字节跳动旗下 AI 个人开发助理“TRAE 宝”2.0 版本发布：手机交办、云端电脑执行</title>
-      <link>https://www.ithome.com/1/034/569.htm</link>
-      <description>…自动化任务可在设置中开启“通过 TRAE 宝通知”，让执行结果回传；通过 TRAE 宝新建的自动化任务默认将结果回传，由同一助理向用户报告，用户可在该段对话中继续补充检查项或安排下一步。 官方同时公布限时免费安排：11 月 30 日 0 点至 12 月 2 日 0 点，会员可限时免费体验 TRAE 宝，限免上限为 500 轮对话 。 IT之家注意到，目前，TRAE 宝 2.0 版本正在灰度中，本次升级功能…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:9c9864f07d93d5e0</guid>
-      <pubDate>Mon, 30 Nov 2026 18:53:30 +0800</pubDate>
-      <category>资讯·IT之家</category>
     </item>
   </channel>
 </rss>

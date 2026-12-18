@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://ikeng.github.io/model-egg-monitor/atom-资讯-it之家.xml</id>
   <title>赛博鸡蛋 · 资讯·IT之家</title>
-  <updated>2026-12-18T00:12:54+08:00</updated>
+  <updated>2026-12-18T15:37:35+08:00</updated>
   <subtitle>大模型厂商活动监控</subtitle>
   <link rel="self" href="https://ikeng.github.io/model-egg-monitor/atom-资讯-it之家.xml"/>
   <link rel="alternate" href="https://ikeng.github.io/model-egg-monitor/"/>
@@ -12,23 +12,42 @@
     <name>ai-egg-monitor</name>
   </author>
   <entry>
-    <id>tag:ai-egg-monitor,2026:activity:7cfbcf2c9bdd5363</id>
-    <title>Epic 游戏商城 2026 圣诞 15 连送第二弹：《沙石镇时光》24 小时内免费领，Steam 国区 98 元</title>
-    <updated>2026-12-18T00:12:10+08:00</updated>
-    <published>2026-12-18T00:12:10+08:00</published>
-    <link rel="alternate" href="https://www.ithome.com/1/043/780.htm"/>
+    <id>tag:ai-egg-monitor,2026:activity:1e935a3019b6627b</id>
+    <title>美国六家连锁加油站面临集体诉讼：涉嫌共用 AI 软件操纵油价，令消费者多掏钱</title>
+    <updated>2026-12-18T15:37:08+08:00</updated>
+    <published>2026-12-18T15:37:08+08:00</published>
+    <link rel="alternate" href="https://www.ithome.com/1/044/011.htm"/>
     <author><name>资讯·IT之家</name></author>
     <category term="资讯·IT之家"/>
-    <summary type="text">…12 月 17 日消息，Epic 游戏商城 2026 年圣诞假日特惠免费游戏活动正式开启，第二款神秘游戏现已揭晓，为《 沙石镇时光 》，24 小时（IT之家注：12 月 18 日 0 时至 24 时）免费领取。 《沙石镇时光》由 Pathea Games 开发，是《波西亚时光》的正统续作，Steam 国区原价 98 元，支持简体中文。 玩家在游戏中扮演新工坊主，在荒漠小镇中收集资源、建造机器、种植养殖，并…</summary>
+    <summary type="text">…司 Kalibrate 一同被列为被告。 据诉状披露，Kalibrate 旗下 AI 定价软件 Kalibrate Fuel Pricing 涉嫌 利用零售商的敏感数据协调各家油价 ，削弱了加油站之间降价竞争的动力。软件给出的价格可以 直接同步到加油机和油价牌上 ，商家无需再跟踪竞争对手的油价并调整自家售价。 原告估计，消费者 每升汽油平均多付约 1.06 美分 （IT之家注：现汇率约合 0.071…</summary>
     <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：Epic 游戏商城 2026 圣诞 15 连送第二弹：《沙石镇时光》24 小时内免费领，Steam 国区 98 元&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…12 月 17 日消息，Epic 游戏商城 2026 年圣诞假日特惠免费游戏活动正式开启，第二款神秘游戏现已揭晓，为《 沙石镇时光 》，24 小时（IT之家注：12 月 18 日 0 时至 24 时）免费领取。 《沙石镇时光》由 Pathea Games 开发，是《波西亚时光》的正统续作，Steam 国区原价 98 元，支持简体中文。 玩家在游戏中扮演新工坊主，在荒漠小镇中收集资源、建造机器、种植养殖，并…&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：美国六家连锁加油站面临集体诉讼：涉嫌共用 AI 软件操纵油价，令消费者多掏钱&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…司 Kalibrate 一同被列为被告。 据诉状披露，Kalibrate 旗下 AI 定价软件 Kalibrate Fuel Pricing 涉嫌 利用零售商的敏感数据协调各家油价 ，削弱了加油站之间降价竞争的动力。软件给出的价格可以 直接同步到加油机和油价牌上 ，商家无需再跟踪竞争对手的油价并调整自家售价。 原告估计，消费者 每升汽油平均多付约 1.06 美分 （IT之家注：现汇率约合 0.071…&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：免费领取&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-18T00:12:10+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-18T00:12:10+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/043/780.htm&#34;&gt;https://www.ithome.com/1/043/780.htm&lt;/a&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：降价&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-18T15:37:08+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-18T15:37:08+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/044/011.htm&#34;&gt;https://www.ithome.com/1/044/011.htm&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai-egg-monitor,2026:activity:ddbf313dee2e3d34</id>
+    <title>摩根大通 CEO 戴蒙：力争明年年中前做好应对量子计算的准备</title>
+    <updated>2026-12-18T15:37:08+08:00</updated>
+    <published>2026-12-18T15:37:08+08:00</published>
+    <link rel="alternate" href="https://www.ithome.com/1/043/993.htm"/>
+    <author><name>资讯·IT之家</name></author>
+    <category term="资讯·IT之家"/>
+    <summary type="text">…术贯穿银行基础设施的各个环节，因此软件和硬件都要随之调整。 摩根大通研究量子计算、为应对量子计算做准备已有数年。CFO 杰里米 · 巴纳姆上周在高盛金融服务大会上强调，摩根大通在网络安全防范方面绝不打折扣。 在他看来，即便没有量子计算机，一些强度较低的加密算法也可能被破解，AI 的进步又让人们对加密技术的安全性产生了新的疑问。 转向后量子密码技术难免会占用部分原本可以投入新产品和服务研发的资源，但摩根…</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：摩根大通 CEO 戴蒙：力争明年年中前做好应对量子计算的准备&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…术贯穿银行基础设施的各个环节，因此软件和硬件都要随之调整。 摩根大通研究量子计算、为应对量子计算做准备已有数年。CFO 杰里米 · 巴纳姆上周在高盛金融服务大会上强调，摩根大通在网络安全防范方面绝不打折扣。 在他看来，即便没有量子计算机，一些强度较低的加密算法也可能被破解，AI 的进步又让人们对加密技术的安全性产生了新的疑问。 转向后量子密码技术难免会占用部分原本可以投入新产品和服务研发的资源，但摩根…&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：折扣&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-18T15:37:08+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-18T15:37:08+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/043/993.htm&#34;&gt;https://www.ithome.com/1/043/993.htm&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:ai-egg-monitor,2026:activity:3893558bebaab5b5</id>
@@ -48,6 +67,25 @@
 &lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-18T00:12:10+08:00&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-18T00:12:10+08:00&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/043/777.htm&#34;&gt;https://www.ithome.com/1/043/777.htm&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai-egg-monitor,2026:activity:7cfbcf2c9bdd5363</id>
+    <title>Epic 游戏商城 2026 圣诞 15 连送第二弹：《沙石镇时光》24 小时内免费领，Steam 国区 98 元</title>
+    <updated>2026-12-18T00:12:10+08:00</updated>
+    <published>2026-12-18T00:12:10+08:00</published>
+    <link rel="alternate" href="https://www.ithome.com/1/043/780.htm"/>
+    <author><name>资讯·IT之家</name></author>
+    <category term="资讯·IT之家"/>
+    <summary type="text">…12 月 17 日消息，Epic 游戏商城 2026 年圣诞假日特惠免费游戏活动正式开启，第二款神秘游戏现已揭晓，为《 沙石镇时光 》，24 小时（IT之家注：12 月 18 日 0 时至 24 时）免费领取。 《沙石镇时光》由 Pathea Games 开发，是《波西亚时光》的正统续作，Steam 国区原价 98 元，支持简体中文。 玩家在游戏中扮演新工坊主，在荒漠小镇中收集资源、建造机器、种植养殖，并…</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：Epic 游戏商城 2026 圣诞 15 连送第二弹：《沙石镇时光》24 小时内免费领，Steam 国区 98 元&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…12 月 17 日消息，Epic 游戏商城 2026 年圣诞假日特惠免费游戏活动正式开启，第二款神秘游戏现已揭晓，为《 沙石镇时光 》，24 小时（IT之家注：12 月 18 日 0 时至 24 时）免费领取。 《沙石镇时光》由 Pathea Games 开发，是《波西亚时光》的正统续作，Steam 国区原价 98 元，支持简体中文。 玩家在游戏中扮演新工坊主，在荒漠小镇中收集资源、建造机器、种植养殖，并…&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：免费领取&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-18T00:12:10+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-18T00:12:10+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/043/780.htm&#34;&gt;https://www.ithome.com/1/043/780.htm&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:ai-egg-monitor,2026:activity:a9992fe9a4dcd66d</id>
@@ -1872,43 +1910,5 @@
 &lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-10-27T15:09:37+08:00&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-10-27T15:09:37+08:00&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/018/384.htm&#34;&gt;https://www.ithome.com/1/018/384.htm&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:ai-egg-monitor,2026:activity:db04d2505b80a820</id>
-    <title>Epic 喜加一：狼人杀推理游戏《MAFIA HOTEL》免费领</title>
-    <updated>2026-10-26T15:17:24+08:00</updated>
-    <published>2026-10-26T15:17:24+08:00</published>
-    <link rel="alternate" href="https://www.ithome.com/1/017/899.htm"/>
-    <author><name>资讯·IT之家</name></author>
-    <category term="资讯·IT之家"/>
-    <summary type="text">IT之家 10 月 26 日消息，由独立开发商 ALMNHALI 开发并发行的狼人杀推理游戏《MAFIA HOTEL》即日起在 Epic Games Store 开放限时免费领取“喜加一”活动， 本作在 Epic 国区定价为 6 元，玩家可以在北京时间 11 月 2 日 01:02 前免费领取 。 需要注意的是，本次限免并非 Epic 官方活动，而是由开发团队自行发起的特别促…</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：Epic 喜加一：狼人杀推理游戏《MAFIA HOTEL》免费领&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：IT之家 10 月 26 日消息，由独立开发商 ALMNHALI 开发并发行的狼人杀推理游戏《MAFIA HOTEL》即日起在 Epic Games Store 开放限时免费领取“喜加一”活动， 本作在 Epic 国区定价为 6 元，玩家可以在北京时间 11 月 2 日 01:02 前免费领取 。 需要注意的是，本次限免并非 Epic 官方活动，而是由开发团队自行发起的特别促…&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：免费领取&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-10-26T15:17:24+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-10-26T15:17:24+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/017/899.htm&#34;&gt;https://www.ithome.com/1/017/899.htm&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:ai-egg-monitor,2026:activity:4c79b8c23e1b6292</id>
-    <title>《流浪地球 3（上）》电影全新物料即将发布，2027 年春节档上映</title>
-    <updated>2026-10-25T22:02:54+08:00</updated>
-    <published>2026-10-25T22:02:54+08:00</published>
-    <link rel="alternate" href="https://www.ithome.com/1/017/693.htm"/>
-    <author><name>资讯·IT之家</name></author>
-    <category term="资讯·IT之家"/>
-    <summary type="text">…新的家园。然而宇宙之路危机四伏，为了拯救地球，为了人类能在漫长的 2500 年后抵达新家园，最终，流浪地球时代的年轻人挺身而出，展开争分夺秒的生死之战。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：《流浪地球 3（上）》电影全新物料即将发布，2027 年春节档上映&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…新的家园。然而宇宙之路危机四伏，为了拯救地球，为了人类能在漫长的 2500 年后抵达新家园，最终，流浪地球时代的年轻人挺身而出，展开争分夺秒的生死之战。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：折扣&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-10-25T22:02:54+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-10-25T22:02:54+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/017/693.htm&#34;&gt;https://www.ithome.com/1/017/693.htm&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
