@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:28:28 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:30:35 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -58,7 +58,7 @@
     <item>
       <title>Compare AI Models: Pricing, Context &amp; Benchmarks</title>
       <link>https://openrouter.ai/models</link>
-      <description>…0 Decisions 0 Embeddings 0 Rerank 0 Transcription 0 Audio 0 More Prime Intellect: INTELLECT-4 (free) INTELLECT-4 (free) Free variant 90.4B tokens INTELLECT-4 is a 284B-parameter Mixture-of-Experts mo…</description>
+      <description>…0 Decisions 0 Embeddings 0 Rerank 0 Transcription 0 Audio 0 More Prime Intellect: INTELLECT-4 (free) INTELLECT-4 (free) Free variant 97.4B tokens INTELLECT-4 is a 284B-parameter Mixture-of-Experts mo…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dc10bd1ef35e32f</guid>
       <pubDate>Sat, 14 Nov 2026 01:27:10 +0800</pubDate>
       <category>OpenRouter</category>
@@ -94,14 +94,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:325373ce89188f63</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Cohere</category>
-    </item>
-    <item>
-      <title>60万保时捷报价13万无人买！网友：这些豪车买得起养不起；新国标充电宝卖到四百多元，涨价60元到100元；曝黄仁勋承认与更多女性发生关系</title>
-      <link>https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html</link>
-      <description>…未披露这辆保时捷的详细车况、车龄等信息。 12月16日，媒体找到平台上一个成都销售保时捷的4S店直播间，直播间显示“保时捷全系列购车低至40万+，额外补贴叠加至高60000”。针对媒体“保时捷哪款车型降价幅度最大”的问题，4S店工作人员回应称：“帕拉梅拉车型降价幅度最大，目前报价能在豪车税101.7万起征点以下，而且降价没有减多少配置，基本附加配置20多万包含在内了。” 目前保时捷在中国市场销售持续承…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:32601a5ab6060135</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:53 +0800</pubDate>
-      <category>资讯·雷锋网</category>
     </item>
     <item>
       <title>01.AI - Make AI work</title>
@@ -312,6 +304,14 @@
       <category>OpenRouter</category>
     </item>
     <item>
+      <title>大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」</title>
+      <link>https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html</link>
+      <description>…语义相近的指令，30–60 秒档是 21%，1–2.5 分钟档是 3%，只有最长的一档是全新的。换句话说，6 分 53 秒所依赖的长任务确实是硬碰硬的新题，但撑起那条增长曲线左半段的短任务，成色要打个折扣。 第五，也是最关键的一点：π₁ 只通过 API beta 提供，不开放权重。 一份无法复现、无法验证的路线宣言，还需要时间验证和更多的复现。 04 VLA 的中间层危机 π₁ 发布的时间点颇为微妙。…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:d87c65eedc95a3f4</guid>
+      <pubDate>Sun, 20 Dec 2026 15:28:05 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
       <title>面壁智能</title>
       <link>https://modelbest.cn/</link>
       <description>…为每位开发者用户节省年费 264 美元（ElevenLabs 年费，接近 1800 元人民币）！ MiniCPM‑V 4.6 开源即爆火！登顶 Hugging Face Trending Top 2，免费 API 开放 5月11日，面壁智能联合清华大学、OpenBMB一同发布并开源了MiniCPM-V 4.6，一经开源便点燃了全球开发者的热情！开源后迅速登顶Hugging Face的趋势榜单Top 2…</description>
@@ -352,11 +352,19 @@
       <category>Replicate</category>
     </item>
     <item>
-      <title>大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」</title>
-      <link>https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html</link>
-      <description>…语义相近的指令，30–60 秒档是 21%，1–2.5 分钟档是 3%，只有最长的一档是全新的。换句话说，6 分 53 秒所依赖的长任务确实是硬碰硬的新题，但撑起那条增长曲线左半段的短任务，成色要打个折扣。 第五，也是最关键的一点：π₁ 只通过 API beta 提供，不开放权重。 一份无法复现、无法验证的路线宣言，还需要时间验证和更多的复现。 04 VLA 的中间层危机 π₁ 发布的时间点颇为微妙。…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:d87c65eedc95a3f4</guid>
-      <pubDate>Sun, 20 Dec 2026 15:28:05 +0800</pubDate>
+      <title>《复仇者联盟 5》北美首日票房 1.8 亿美元创纪录，超越《蜘蛛侠：崭新之日》</title>
+      <link>https://www.ithome.com/1/044/827.htm</link>
+      <description>…径。 IT之家查询获悉，《复仇者联盟 5》由罗素兄弟执导，小罗伯特・唐尼饰演毁灭博士，是 2019 年《复仇者联盟 4：终局之战》之后首部复联系列电影。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:512c11289df26a36</guid>
+      <pubDate>Sun, 20 Dec 2026 23:29:33 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>60万保时捷报价13万无人买！网友：这些豪车买得起养不起；新国标充电宝卖到四百多元，涨价60元到100元；曝黄仁勋承认与更多女性发生关系</title>
+      <link>https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html</link>
+      <description>…未披露这辆保时捷的详细车况、车龄等信息。 12月16日，媒体找到平台上一个成都销售保时捷的4S店直播间，直播间显示“保时捷全系列购车低至40万+，额外补贴叠加至高60000”。针对媒体“保时捷哪款车型降价幅度最大”的问题，4S店工作人员回应称：“帕拉梅拉车型降价幅度最大，目前报价能在豪车税101.7万起征点以下，而且降价没有减多少配置，基本附加配置20多万包含在内了。” 目前保时捷在中国市场销售持续承…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:32601a5ab6060135</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:53 +0800</pubDate>
       <category>资讯·雷锋网</category>
     </item>
     <item>
@@ -798,14 +806,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:84a8da8e08db0d08</guid>
       <pubDate>Wed, 02 Dec 2026 02:26:16 +0800</pubDate>
       <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>小米 YU7 全新配色「靛石绿」实车亮相广州车展，12 月选装限时免费</title>
-      <link>https://www.ithome.com/1/036/010.htm</link>
-      <description>…全新颜色「靛石绿」实车已到广州车展小米汽车展台现场 。小米官方还放出了新配色实车现场照。 ▲ 图源：小米汽车官方微博（后同） 值得一提的是，小米 YU7「靛石绿」车漆价值 7000 元，12 月限时免费。</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:98e928bd40ecf820</guid>
-      <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
-      <category>资讯·IT之家</category>
     </item>
   </channel>
 </rss>
