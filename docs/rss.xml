@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:15:39 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:38:26 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -58,7 +58,7 @@
     <item>
       <title>Compare AI Models: Pricing, Context &amp; Benchmarks</title>
       <link>https://openrouter.ai/models</link>
-      <description>…0 Decisions 0 Embeddings 0 Rerank 0 Transcription 0 Audio 0 More Prime Intellect: INTELLECT-4 (free) INTELLECT-4 (free) Free variant 121B tokens INTELLECT-4 is a 284B-parameter Mixture-of-Experts mod…</description>
+      <description>…real neurons, TBC mischief 2 is a faster, more affordable variant of MiniMax H3 that gives you the freedom to try every shot, explore every idea and change your mind as often as you like. by tbc Dec 21,…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dc10bd1ef35e32f</guid>
       <pubDate>Sat, 14 Nov 2026 01:27:10 +0800</pubDate>
       <category>OpenRouter</category>
@@ -202,7 +202,7 @@
     <item>
       <title>Try NVIDIA NIM APIs</title>
       <link>https://build.nvidia.com/explore/discover</link>
-      <description>…Climate &amp; Weather Safety &amp; Moderation Industries Automotive Financial Services Healthcare Industrial Robotics Start Building with your DGX Spark Explore step-by-step playbooks, including setting up Ne…</description>
+      <description>…by the community, optimized and accelerated by NVIDIA&#39;s enterprise-ready inference runtime. NVIDIA Free Endpoint nemotron-3.5-super-vl-120b-a12b Nemotron 3.5 Super early-access reasoning model for agenti…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:8a143abe5f3a9d8b</guid>
       <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
       <category>NVIDIA NIM</category>
@@ -296,14 +296,6 @@
       <category>OpenRouter</category>
     </item>
     <item>
-      <title>大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」</title>
-      <link>https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html</link>
-      <description>…语义相近的指令，30–60 秒档是 21%，1–2.5 分钟档是 3%，只有最长的一档是全新的。换句话说，6 分 53 秒所依赖的长任务确实是硬碰硬的新题，但撑起那条增长曲线左半段的短任务，成色要打个折扣。 第五，也是最关键的一点：π₁ 只通过 API beta 提供，不开放权重。 一份无法复现、无法验证的路线宣言，还需要时间验证和更多的复现。 04 VLA 的中间层危机 π₁ 发布的时间点颇为微妙。…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:d87c65eedc95a3f4</guid>
-      <pubDate>Sun, 20 Dec 2026 15:28:05 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
       <title>面壁智能</title>
       <link>https://modelbest.cn/</link>
       <description>…为每位开发者用户节省年费 264 美元（ElevenLabs 年费，接近 1800 元人民币）！ MiniCPM‑V 4.6 开源即爆火！登顶 Hugging Face Trending Top 2，免费 API 开放 5月11日，面壁智能联合清华大学、OpenBMB一同发布并开源了MiniCPM-V 4.6，一经开源便点燃了全球开发者的热情！开源后迅速登顶Hugging Face的趋势榜单Top 2…</description>
@@ -344,12 +336,20 @@
       <category>Replicate</category>
     </item>
     <item>
-      <title>限时 0 元开卡：武汉通互联互通版交通卡陆续上线小米等安卓手机</title>
-      <link>https://www.ithome.com/1/045/049.htm</link>
-      <description>…元开卡”活动（名额总计 30000 个），截至 2026 年 12 月 23 日，每日 10:00 在各手机品牌钱包 App 限量投放。活动期间华为手机还可通过支付宝开卡，同享“0 元开卡”优惠，还可免费领取专属樱花 IP 卡面及最高 5 笔乘车优惠券。</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:9a224d47feb33e23</guid>
-      <pubDate>Mon, 21 Dec 2026 16:15:11 +0800</pubDate>
+      <title>Epic 喜加一：《我地麻》游戏免费领取</title>
+      <link>https://www.ithome.com/1/045/416.htm</link>
+      <description>IT之家 12 月 22 日消息，Epic 今日送出的游戏是《Demonic Mahjong（我在地府打麻将、我地麻）》， 限免截至 12 月 23 日 0:00 。 领取链接： 《我在地府打麻将》 IT之家附《我在地府打麻将》游戏简介： 《我地麻》是一款以麻将为灵感并结合了麻将基础玩法的卡牌构筑肉鸽游戏，在这个大家都疯狂沉迷打麻将的地府，上至阎罗、下至女鬼，个个都是搓麻高手，当然，这里的麻将与阳…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:dd78ef4bf42bf810</guid>
+      <pubDate>Tue, 22 Dec 2026 03:38:00 +0800</pubDate>
       <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>逾 74 万唐吉诃德客户信息泄漏</title>
+      <link>https://www.solidot.org/story?sid=86219</link>
+      <description>运营折扣店唐吉诃德等的日本泛太平洋国际控股公司（PPIH）宣布，超过 74.8万 条顾客信息外泄。原因是集团电子货币“majica”的服务器遭到非法访问。泄露的信息中，规模较大的是电话号码，约有 57 万条。…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:9b28fd24538270f5</guid>
+      <pubDate>Tue, 22 Dec 2026 03:38:00 +0800</pubDate>
+      <category>资讯·Solidot</category>
     </item>
     <item>
       <title>打通比价 / 下单 / 履约全流程：美团推出全新“小美”App，同步上线“AI 钱包”功能</title>
@@ -358,6 +358,22 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:47058888184cbc8b</guid>
       <pubDate>Mon, 21 Dec 2026 16:15:11 +0800</pubDate>
       <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>限时 0 元开卡：武汉通互联互通版交通卡陆续上线小米等安卓手机</title>
+      <link>https://www.ithome.com/1/045/049.htm</link>
+      <description>…元开卡”活动（名额总计 30000 个），截至 2026 年 12 月 23 日，每日 10:00 在各手机品牌钱包 App 限量投放。活动期间华为手机还可通过支付宝开卡，同享“0 元开卡”优惠，还可免费领取专属樱花 IP 卡面及最高 5 笔乘车优惠券。</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:9a224d47feb33e23</guid>
+      <pubDate>Mon, 21 Dec 2026 16:15:11 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」</title>
+      <link>https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html</link>
+      <description>…语义相近的指令，30–60 秒档是 21%，1–2.5 分钟档是 3%，只有最长的一档是全新的。换句话说，6 分 53 秒所依赖的长任务确实是硬碰硬的新题，但撑起那条增长曲线左半段的短任务，成色要打个折扣。 第五，也是最关键的一点：π₁ 只通过 API beta 提供，不开放权重。 一份无法复现、无法验证的路线宣言，还需要时间验证和更多的复现。 04 VLA 的中间层危机 π₁ 发布的时间点颇为微妙。…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:d87c65eedc95a3f4</guid>
+      <pubDate>Sun, 20 Dec 2026 15:28:05 +0800</pubDate>
+      <category>资讯·雷锋网</category>
     </item>
     <item>
       <title>《复仇者联盟 5》北美首日票房 1.8 亿美元创纪录，超越《蜘蛛侠：崭新之日》</title>
@@ -788,22 +804,6 @@
       <link>https://www.leiphone.com/category/transportation/TDiKNwXL1iqY92W3.html</link>
       <description>…和内部经营改革。他回顾称，公司在2025年第四季度实现盈利，2026年第一、第二季度经营利润转正。现场同时谈到了季度盈利和经营利润两个口径，李斌未给出2026年全年利润指引。 谈到行业竞争，李斌强调，降价可能在短期内提高销量，但经营收益未必同步增加。他以碳酸锂、铜和存储芯片为例：当需求集中涌向同一类零部件，采购量变大也可能遇到价格上涨。尤其是存储芯片，车企现在要和其他AI应用争夺供应。李斌举例称，ES…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:8c7f574186785731</guid>
-      <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>速卖通YouTube合作后首个黑五，5万博主在视频里挂上速卖通链接</title>
-      <link>https://www.leiphone.com/category/industrynews/BEeVM2flxV7AhyWb.html</link>
-      <description>…五迎来高峰。平台数据显示，11月27日黑五当天，联盟GMV相比日常实现6倍爆发。 美国知名导购网站Slickdeals在首页为速卖通设置了固定推广位，消费者查优惠时，可以点链接进入速卖通购买。巴西头部折扣平台联合3D打印机Anycubic、游戏手柄GameSir等中国品牌开展专场直播，向当地消费者介绍商品和促销优惠。 速卖通持续为中国品牌拓展海外推广渠道。2025年，速卖通推出Brand+，为中国品牌…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a2a499abe7c5d5cf</guid>
-      <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验</title>
-      <link>https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html</link>
-      <description>…并通过 SGS 静态、动态与 120 分钟长时间佩戴评估，获得了SGS的Premium Performance Mark。 PICO Space Pro不仅带来了极致轻量化和舒适的体验，性能也同样不打折扣。传统一体式 MR 设备受限于头戴端的体积、散热与重量约束，算力释放始终存在天花板。PICO Space Pro 采用创新的双芯分体架构，在性能与重量间找到了平衡。 PICO Space Pro 采用…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e845e37b8a2b92cb</guid>
       <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
       <category>资讯·雷锋网</category>
     </item>
