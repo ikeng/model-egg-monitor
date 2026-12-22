@@ -1,5 +1,17 @@
 {
   "activities": {
+    "tag:ai-egg-monitor,2026:activity:0007aa4f0d3f318c": {
+      "first_seen": "2026-12-22T16:19:47+08:00",
+      "guid": "tag:ai-egg-monitor,2026:activity:0007aa4f0d3f318c",
+      "link": "https://www.ithome.com/1/045/706.htm",
+      "matched_keyword": "免费领取",
+      "needs_login": false,
+      "source_type": "rss",
+      "summary": "…餐，你将获得价值 10 美元 （IT之家注：现汇率约合 67.1 元人民币） 的用量抵用金。 Claude Code 还额外推出“假日来信”小礼品，Pro、Max、Ultra 或 Team 订阅用户可免费领取一套贴纸，相关服务由第三方公司 Brilliant 提供，截至 2027 年 1 月 3 日，数量有限，送完即止。",
+      "title": "Claude 假期限时活动：额度翻倍、老用户重置卡 +1",
+      "updated": "2026-12-22T16:19:47+08:00",
+      "vendor": "资讯·IT之家"
+    },
     "tag:ai-egg-monitor,2026:activity:00165271027eb922": {
       "first_seen": "2026-10-08T18:27:38+08:00",
       "guid": "tag:ai-egg-monitor,2026:activity:00165271027eb922",
@@ -9,7 +21,7 @@
       "source_type": "html",
       "summary": "…00 ¥ 6.00 - GLM-4-32B-0414 THUDM/GLM-4-32B-0414 ¥ 1.89 ¥ 1.89 - GLM-Z1-9B-0414 THUDM/GLM-Z1-9B-0414 免费 - 展开更多 1 个模型 Kimi Kimi-K2.7-Code moonshotai/Kimi-K2.7-Code ¥ 6.50 ¥ 27.00 ¥ 1.30 Kimi-K2.6 (Pro) Pr…",
       "title": "大模型 API 价格方案",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "硅基流动 SiliconFlow"
     },
     "tag:ai-egg-monitor,2026:activity:00a2c75e9abfa9da": {
@@ -69,7 +81,7 @@
       "source_type": "html",
       "summary": "…Wai Tong Chung, Dan Waters, Avner May, Ben Athiwaratkun Read More Kernels Chipmunk: Training-Free Acceleration of Diffusion Transformers with Dynamic Column-Sparse Deltas Austin Silveria, Soham Gov…",
       "title": "Blog",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Together AI"
     },
     "tag:ai-egg-monitor,2026:activity:09cec74616d2634c": {
@@ -81,7 +93,7 @@
       "source_type": "html",
       "summary": "…whether you're using Copilot as an individual or as part of an organization or enterprise. Copilot Free : Start using Copilot Free . This plan includes limited access to a selection of Copilot features a…",
       "title": "Plans for GitHub Copilot",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "GitHub Copilot"
     },
     "tag:ai-egg-monitor,2026:activity:0a02cf04f0132a7a": {
@@ -105,7 +117,7 @@
       "source_type": "rss",
       "summary": "",
       "title": "Keyrings and TextOrca: a diversity",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Mistral"
     },
     "tag:ai-egg-monitor,2026:activity:0b5f8a2b90e99e4c": {
@@ -273,7 +285,7 @@
       "source_type": "html",
       "summary": "…December 3, 2026 By Mistral Research Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding December 2, 2026 By Mistral En…",
       "title": "Latest news",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Mistral"
     },
     "tag:ai-egg-monitor,2026:activity:18ed0520f819bd25": {
@@ -336,6 +348,18 @@
       "updated": "2026-10-14T22:49:18+08:00",
       "vendor": "资讯·极客公园"
     },
+    "tag:ai-egg-monitor,2026:activity:1cc0eb707d978969": {
+      "first_seen": "2026-12-22T16:19:47+08:00",
+      "guid": "tag:ai-egg-monitor,2026:activity:1cc0eb707d978969",
+      "link": "https://www.qbitai.com/2026/12/518770.html",
+      "matched_keyword": "降价",
+      "needs_login": false,
+      "source_type": "rss",
+      "summary": "宝马紧急回应",
+      "title": "5系报价跌破23万？！宝马降价降出热搜了",
+      "updated": "2026-12-22T16:19:47+08:00",
+      "vendor": "资讯·量子位"
+    },
     "tag:ai-egg-monitor,2026:activity:1d3f6027b51f1841": {
       "first_seen": "2026-10-08T18:11:17+08:00",
       "guid": "tag:ai-egg-monitor,2026:activity:1d3f6027b51f1841",
@@ -357,7 +381,7 @@
       "source_type": "html",
       "summary": "…real neurons, TBC mischief 2 is a faster, more affordable variant of MiniMax H3 that gives you the freedom to try every shot, explore every idea and change your mind as often as you like. by tbc Dec 21,…",
       "title": "Compare AI Models: Pricing, Context & Benchmarks",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "OpenRouter"
     },
     "tag:ai-egg-monitor,2026:activity:1dd0a431035a77ad": {
@@ -393,7 +417,7 @@
       "source_type": "html",
       "summary": "…Export to various formats (PNG, SVG, JSON) - Customizable drawing tools (rectangle, circle, arrows, freehand) - Dark mode support - Localization - Library of shapes and components - Arrow bindings and lab…",
       "title": "Claude Code by Anthropic",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Anthropic"
     },
     "tag:ai-egg-monitor,2026:activity:1ef47109f00e9eb8": {
@@ -453,7 +477,7 @@
       "source_type": "html",
       "summary": "…hour per month Name CPU Memory Accelerator VRAM Hourly price Monthly price CPU Basic 2 vCPU 16 GB - FREE CPU Upgrade 8 vCPU 32 GB - $0.03 $22 ZeroGPU dynamic Nvidia RTX Pro 6000 Blackwell up to 96 GB FREE…",
       "title": "Pricing",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Hugging Face"
     },
     "tag:ai-egg-monitor,2026:activity:2237522a5325cac0": {
@@ -525,7 +549,7 @@
       "source_type": "html",
       "summary": "…复杂的查询 为处理超长文本和记忆型任务设计 1M 4K GLM-4-FlashX-250414 Flash 增强高速版本 推理速度快，适合高并发调用场景 128K 16K GLM-4.7-Flash 免费文本模型 延续 GLM-4.7 基座的通用能力 200K 128K GLM-4.6V-Flash 免费模型，支持视觉推理 128K 32K GLM-4.5-Flash 免费文本模型 支持最长 128K…",
       "title": "模型概览",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "智谱 GLM"
     },
     "tag:ai-egg-monitor,2026:activity:2539a41342689930": {
@@ -635,6 +659,18 @@
       "title": "1696 元：马歇尔 STANMORE III 蓝牙音箱京东亚马逊再降价",
       "updated": "2026-11-28T17:40:28+08:00",
       "vendor": "资讯·IT之家"
+    },
+    "tag:ai-egg-monitor,2026:activity:2b7d924859ef68d5": {
+      "first_seen": "2026-12-22T16:19:47+08:00",
+      "guid": "tag:ai-egg-monitor,2026:activity:2b7d924859ef68d5",
+      "link": "https://www.oschina.net/news/504445",
+      "matched_keyword": "免费额度",
+      "needs_login": false,
+      "source_type": "rss",
+      "summary": "12 月 21 日晚，《晚点 LatePost》放出独家消息：DeepSeek 即将在网页端和 App 端推出付费功能。报道里最值得关注的是它不打算做订阅制——网页和 App 默认免费，用户把免费额度用完之后自己打开付费开关，按量计费，单价参照现有的 API 价目表，付费用户后续还会有其他权益。 这是 DeepSeek 成立以来第一次向网页和 Ap...",
+      "title": "DeepSeek 将在网页和 App 端推出付费功能，但不是订阅制",
+      "updated": "2026-12-22T16:19:47+08:00",
+      "vendor": "资讯·开源中国"
     },
     "tag:ai-egg-monitor,2026:activity:2bea3501610a6dfd": {
       "first_seen": "2026-12-15T00:42:06+08:00",
@@ -765,7 +801,7 @@
       "source_type": "html",
       "summary": "…- v1 API: https://docs.cohere.com/v1/llms.txt Cohere offers three kinds of API keys: Trial keys are free but limited in usage. Production keys are paid and much less limited in usage. Evaluation keys are…",
       "title": "Different Types of API Keys and Rate Limits",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Cohere"
     },
     "tag:ai-egg-monitor,2026:activity:32601a5ab6060135": {
@@ -933,7 +969,7 @@
       "source_type": "html",
       "summary": "…to Advancing the AI Transformation of Industries Read more → 01.AI and Neijiang Launch an Industrial AI Hub in Sichuan to Advance Regional AI Transformation Read more → Kazakhstan Decree Draws on Kai-…",
       "title": "01.AI - Make AI work",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "零一万物 01.AI"
     },
     "tag:ai-egg-monitor,2026:activity:3cd4095b8ed19da0": {
@@ -981,7 +1017,7 @@
       "source_type": "html",
       "summary": "全新 Qoder 发布 你的智能体工作台 含 2,000 Credits ¥ 29 .9 /首月 ￥59/月 立即购买",
       "title": "智享 AI · 特惠活动",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "通义千问"
     },
     "tag:ai-egg-monitor,2026:activity:3f41d9118eb4ec42": {
@@ -1017,7 +1053,7 @@
       "source_type": "html",
       "summary": "…responses. On DeepSeek V4.1 Flash 1214, Flex halves the input price and makes cached input free. Output stays at the Standard price. Highlighted Serverless rates: Standard and Priority USD per 1M…",
       "title": "Pricing",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Fireworks AI"
     },
     "tag:ai-egg-monitor,2026:activity:42cc5f6946b87e22": {
@@ -1113,7 +1149,7 @@
       "source_type": "html",
       "summary": "…fetched URLs from succeeded Page runs) × $0.001. Failed and skipped Search and Page runs are free. A succeeded Search run is billed once, even if it performs multiple searches or returns no finding…",
       "title": "Pricing",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Perplexity"
     },
     "tag:ai-egg-monitor,2026:activity:47058888184cbc8b": {
@@ -1293,7 +1329,7 @@
       "source_type": "html",
       "summary": "…面部表情、物理表现与指令遵循全面升级 • 1080p 6s • 768p 6s, 10s 24 fps MiniMax Hailuo 2.3 Fast • 图生视频 • 物理表现与指令遵循俱佳，更快更优惠 • 1080p 6s • 768p 6s, 10s 24 fps MiniMax Hailuo 02 • 文生视频与图生视频 • 1080p 原生，SOTA 指令遵循，极致物理表现 • 1080p…",
       "title": "概览 - MiniMax 开放平台文档中心",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "MiniMax"
     },
     "tag:ai-egg-monitor,2026:activity:4dd3090d78a363f0": {
@@ -1317,7 +1353,7 @@
       "source_type": "html",
       "summary": "…Dedicated GPU clusters with guaranteed availability, custom configurations, SLA-backed uptime, and discounted rates for enterprises scaling to 10,000+ GPUs. Talk to an engineer GPU 1mo 3mo 6mo 12mo 12mo+ H20…",
       "title": "GPU Cloud Pricing",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "RunPod"
     },
     "tag:ai-egg-monitor,2026:activity:5126aacf495e0205": {
@@ -1329,7 +1365,7 @@
       "source_type": "html",
       "summary": "Free $ 0 /month Get started Limited AI usage AI features Limited Chat requests Limited Grok Build agent…",
       "title": "Pricing | Grok",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Cursor"
     },
     "tag:ai-egg-monitor,2026:activity:512c11289df26a36": {
@@ -1485,7 +1521,7 @@
       "source_type": "html",
       "summary": "…GiB / sec *minimum of 128 MiB per container Volumes $ 0.09 0 . 0 9 / GiB / mo *includes 1 TiB / mo free Network Egress $ 0.04 0 . 0 4 / GiB *See plan for included usage / mo Model APIs Model Prompt Cache…",
       "title": "Pricing: Pay per second for GPUs and CPUs",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Modal"
     },
     "tag:ai-egg-monitor,2026:activity:5737732c967f40f2": {
@@ -1545,7 +1581,7 @@
       "source_type": "html",
       "summary": "…05 ​ P ≤ 2.61M：0.13 ​ 2.61M < P ≤ 4.63M：0.23 ​ 4.63M < P ≤ 8.30M：0.52 ​ Doubao-Seedream-5.0-pro ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P > 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P > 2.61M：0.…",
       "title": "模型价格",
-      "updated": "2026-12-20T23:29:33+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "火山方舟·豆包"
     },
     "tag:ai-egg-monitor,2026:activity:5adf337bd9597b20": {
@@ -1571,6 +1607,18 @@
       "title": "Making Amazon Quick enterprise",
       "updated": "2026-10-12T16:24:02+08:00",
       "vendor": "AWS Bedrock"
+    },
+    "tag:ai-egg-monitor,2026:activity:5d6c2ae6475f02e0": {
+      "first_seen": "2026-12-22T16:19:47+08:00",
+      "guid": "tag:ai-egg-monitor,2026:activity:5d6c2ae6475f02e0",
+      "link": "https://www.leiphone.com/category/yanxishe/2gjWqMsPKRsOK7C4.html",
+      "matched_keyword": "折扣",
+      "needs_login": false,
+      "source_type": "rss",
+      "summary": "…。 但在真实校园的落地里，他们发现了不少问题。调研显示，72% 的受访老师表示，AI 用到教学之中后，师生间的交流变少了。更隐蔽的问题藏在教学细节里，AI 看似高效地帮学生解出了题目，实际上两头都打了折扣。 “老师特意留给学生推导的关键步骤，被 AI 直接给出了完整答案，教学的本意就跑偏了。学生卡在哪一步、试过哪些方法、最后靠什么做出来的，这些能帮老师判断学情的关键信息，也全都没了。” 李牧青不禁思考…",
+      "title": "启鸣达人联席CEO李牧青：AI能给出标准答案，却未必是好的教育交互丨GAIR 2026",
+      "updated": "2026-12-22T16:19:47+08:00",
+      "vendor": "资讯·雷锋网"
     },
     "tag:ai-egg-monitor,2026:activity:5dbb42dffb691c95": {
       "first_seen": "2026-11-13T01:49:33+08:00",
@@ -1629,7 +1677,7 @@
       "source_type": "html",
       "summary": "Pricing Individual Team & Enterprise API Free Try Claude $0 Free for everyone Try Claude Limited usage every 5 hours and every week * Chat on web…",
       "title": "Plans & pricing",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Anthropic"
     },
     "tag:ai-egg-monitor,2026:activity:6036ae7091e69ce3": {
@@ -1641,7 +1689,7 @@
       "source_type": "html",
       "summary": "…Cloudflare, is now available on Ollama. Run it locally or on Ollama's cloud. Reflection's Beam is freely available on Ollama for a limited time October 16, 2026 Reflection's first open-weight model is n…",
       "title": "Blog",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Ollama"
     },
     "tag:ai-egg-monitor,2026:activity:626181b6556ece9b": {
@@ -1881,7 +1929,7 @@
       "source_type": "html",
       "summary": "…Teams Access to Devin Bots Share and collaborate with multiplayer sessions 2 concurrent sessions in Free mode per user SAML/OIDC SSO Cost controls with 3 usage tiers Centralized billing Slack channel supp…",
       "title": "Plans and Pricing | Devin",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Windsurf"
     },
     "tag:ai-egg-monitor,2026:activity:74b59133ae9afdfe": {
@@ -1943,6 +1991,18 @@
       "title": "Kimi 向科学家提供最高 2 万美元 API 免费额度",
       "updated": "2026-11-30T18:53:30+08:00",
       "vendor": "资讯·Solidot"
+    },
+    "tag:ai-egg-monitor,2026:activity:7846d4373aeab992": {
+      "first_seen": "2026-12-22T16:19:47+08:00",
+      "guid": "tag:ai-egg-monitor,2026:activity:7846d4373aeab992",
+      "link": "https://www.baseten.co/pricing/",
+      "matched_keyword": "discount",
+      "needs_login": false,
+      "source_type": "html",
+      "summary": "…at scale? Work with us on capacity, custom pricing, regions, and support for your workloads. Volume discounts Reserved and priority compute Capacity planning and custom terms Talk to us Pricing Model APIs Ded…",
+      "title": "The platform for inference, training, and execution",
+      "updated": "2026-12-22T16:19:47+08:00",
+      "vendor": "Baseten"
     },
     "tag:ai-egg-monitor,2026:activity:79011273563fd247": {
       "first_seen": "2026-12-04T10:45:03+08:00",
@@ -2229,19 +2289,19 @@
       "source_type": "html",
       "summary": "…Luxembourg Malta Netherlands Poland Portugal Romania Slovakia Slovenia Spain Sweden United Kingdom Free Your personal AI agent for everyday tasks. Test out Vibe’s capabilities. Access on web and mobile.…",
       "title": "Mistral Pricing",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Mistral"
     },
     "tag:ai-egg-monitor,2026:activity:8a143abe5f3a9d8b": {
       "first_seen": "2026-10-08T18:11:17+08:00",
       "guid": "tag:ai-egg-monitor,2026:activity:8a143abe5f3a9d8b",
       "link": "https://build.nvidia.com/explore/discover",
-      "matched_keyword": "free",
+      "matched_keyword": "trial",
       "needs_login": false,
       "source_type": "html",
-      "summary": "…by the community, optimized and accelerated by NVIDIA's enterprise-ready inference runtime. NVIDIA Free Endpoint nemotron-3.5-super-vl-120b-a12b Nemotron 3.5 Super early-access reasoning model for agenti…",
+      "summary": "…Climate & Weather Safety & Moderation Industries Automotive Financial Services Healthcare Industrial Robotics Start Building with your DGX Spark Explore step-by-step playbooks, including setting up Ne…",
       "title": "Try NVIDIA NIM APIs",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "NVIDIA NIM"
     },
     "tag:ai-egg-monitor,2026:activity:8a3789887754f416": {
@@ -2337,7 +2397,7 @@
       "source_type": "html",
       "summary": "…and is billed through your plan there. It is not available on the public Grok API, and Grok Build's free tier does not include it. Prompt tokens Input Cached input Output < 200k $4.00 / 1M $1.00 / 1M $12.…",
       "title": "API Pricing",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "xAI Grok"
     },
     "tag:ai-egg-monitor,2026:activity:901a0238012a2303": {
@@ -2445,7 +2505,7 @@
       "source_type": "html",
       "summary": "…intelligent products across coding, research, voice, automation, and more agentic use cases.​ demo free trial Unmatched Speed in Action Watch Cerebras deliver top quality answers in a fraction of the tim…",
       "title": "Fastest AI Inference Cloud and API",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Cerebras"
     },
     "tag:ai-egg-monitor,2026:activity:9644a871df752bbe": {
@@ -2529,7 +2589,7 @@
       "source_type": "rss",
       "summary": "运营折扣店唐吉诃德等的日本泛太平洋国际控股公司（PPIH）宣布，超过 74.8万 条顾客信息外泄。原因是集团电子货币“majica”的服务器遭到非法访问。泄露的信息中，规模较大的是电话号码，约有 57 万条。…",
       "title": "逾 74 万唐吉诃德客户信息泄漏",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "资讯·Solidot"
     },
     "tag:ai-egg-monitor,2026:activity:9b913a71822b9e88": {
@@ -2637,7 +2697,7 @@
       "source_type": "rss",
       "summary": "…20x faster warm reads, one origin fetch per cluster, no application changes, and it's included free.",
       "title": "Introducing Together Storage Accelerator: fast, free data caching for your GPU cluster",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Together AI"
     },
     "tag:ai-egg-monitor,2026:activity:a233f4c1c0c58afb": {
@@ -2673,7 +2733,7 @@
       "source_type": "html",
       "summary": "首页 大模型服务平台百炼 模型 模型计费 新人免费额度 更新时间： 复制 MD 格式 产品详情 我的收藏 当您首次开通阿里云百炼时，平台会自动为您发放各模型的新人专属免费额度。 说明 仅华北 2（北京）地域模型享有免费额度，其他地域无免费额度。 开通…",
       "title": "新人免费额度获取及用完即停开关规则",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "通义千问"
     },
     "tag:ai-egg-monitor,2026:activity:a2dbc08f09b87811": {
@@ -2697,7 +2757,7 @@
       "source_type": "html",
       "summary": "…use. ** Available by agreement. *** Add a valid payment method to receive a one-time $5 promotional credit. The credit expires 30 days after activation. You will not be charged or automatically enrolled in…",
       "title": "Cerebras Inference Pricing",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Cerebras"
     },
     "tag:ai-egg-monitor,2026:activity:a34f3ccf4e5618db": {
@@ -2709,7 +2769,7 @@
       "source_type": "rss",
       "summary": "…and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "title": "How teams across MIXI build software with Codex",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "OpenAI"
     },
     "tag:ai-egg-monitor,2026:activity:a4e830786a1e49dd": {
@@ -2913,7 +2973,7 @@
       "source_type": "html",
       "summary": "…General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API. Partnerships Oct 27, 2026 Oct 27,…",
       "title": "Newsroom \\ Anthropic",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Anthropic"
     },
     "tag:ai-egg-monitor,2026:activity:b2039cbefbfaf4c9": {
@@ -3033,7 +3093,7 @@
       "source_type": "rss",
       "summary": "Mistral opens a Munich hub for Physics AI and Industrial AI research, partnering with German industry.",
       "title": "Hallo, Deutschland!",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Mistral"
     },
     "tag:ai-egg-monitor,2026:activity:b7d1538f8bf91b7f": {
@@ -3057,7 +3117,7 @@
       "source_type": "html",
       "summary": "…Ripple-65B Preview $0.20 $0.02 (cached) $0.60 GLM-5.2 $1.40 $0.26 (cached) $4.40 Ternary Bonsai 27B Free Kimi K3 $3.00 $0.30 (cached) $15.00 Muse Glimmer 30B $0.35 $0.04 (cached) $1.50 Qwen3.5 9B $0.17 $0…",
       "title": "Pricing",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Together AI"
     },
     "tag:ai-egg-monitor,2026:activity:ba1d5ad8322797a4": {
@@ -3071,6 +3131,18 @@
       "title": "微软移除了 PC 到 PC 的迁移功能",
       "updated": "2026-11-10T17:02:36+08:00",
       "vendor": "资讯·Solidot"
+    },
+    "tag:ai-egg-monitor,2026:activity:bae23a2106485b12": {
+      "first_seen": "2026-12-22T16:19:47+08:00",
+      "guid": "tag:ai-egg-monitor,2026:activity:bae23a2106485b12",
+      "link": "https://openrouter.ai/docs/faq",
+      "matched_keyword": "free",
+      "needs_login": false,
+      "source_type": "html",
+      "summary": "…Frequently Asked Questions Copy page Copy page Answers on OpenRouter credits, pricing and fees, free model rate limits, payment methods including crypto, refunds, data privacy and account deletion. Co…",
+      "title": "OpenRouter FAQ: Credits, Pricing, Fees & Free Model Limits",
+      "updated": "2026-12-22T16:19:47+08:00",
+      "vendor": "OpenRouter"
     },
     "tag:ai-egg-monitor,2026:activity:bb306ab9fc3419b6": {
       "first_seen": "2026-12-16T05:03:33+08:00",
@@ -3167,6 +3239,18 @@
       "title": "轻信短视频“英伟达 RTX 5080 显卡降价近万元”虚假消息，杭州一居民被骗 1.58 万元",
       "updated": "2026-11-16T16:52:45+08:00",
       "vendor": "资讯·IT之家"
+    },
+    "tag:ai-egg-monitor,2026:activity:c0486cafdd309dbb": {
+      "first_seen": "2026-12-22T16:19:47+08:00",
+      "guid": "tag:ai-egg-monitor,2026:activity:c0486cafdd309dbb",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "matched_keyword": "free tier",
+      "needs_login": false,
+      "source_type": "rss",
+      "summary": "…time with Sonnet 5.6 yet, but it's worth noting that Anthropic have rolled that model out as the free tier for their consumer-facing Claude product. I believe that means that Sonnet 5.6 now represents the f…",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "updated": "2026-12-22T16:19:47+08:00",
+      "vendor": "资讯·Simon Willison"
     },
     "tag:ai-egg-monitor,2026:activity:c09c64e865894c92": {
       "first_seen": "2026-11-27T18:23:47+08:00",
@@ -3369,7 +3453,7 @@
       "source_type": "html",
       "summary": "…响计费的因素：若模型支持 Batch 调用 ，其输入和输出 Token 单价均按实时推理价格的 50%计费；若模型支持 上下文缓存 ，仅输入 Token 享有折扣。两者不能同时生效。 说明 下表所列的免费额度仅适用于华北 2（北京）地域。 华北 2（北京） 模型 ID（Model ID） 模式 单次请求的输入 Token 数 输入单价（每百万 Token） 输出单价（每百万 Token） 思维链+回答…",
       "title": "阿里云百炼模型价格",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "通义千问"
     },
     "tag:ai-egg-monitor,2026:activity:cdee53bd42c2a7b2": {
@@ -3465,7 +3549,7 @@
       "source_type": "html",
       "summary": "…. Close () fmt . Println ( string ( body )) } Output {\"data\":[{\"id\":\"baidu/ernie-5.5-flash-preview:free\",\"canonical_slug\":\"baidu/ernie-5.5-flash-preview-20261110\",\"hugging_face_id\":\"baidu/ERNIE-5.5-Flash…",
       "title": "OpenRouter Models",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "OpenRouter"
     },
     "tag:ai-egg-monitor,2026:activity:d317df5d53054771": {
@@ -3585,7 +3669,7 @@
       "source_type": "html",
       "summary": "…为每位开发者用户节省年费 264 美元（ElevenLabs 年费，接近 1800 元人民币）！ MiniCPM‑V 4.6 开源即爆火！登顶 Hugging Face Trending Top 2，免费 API 开放 5月11日，面壁智能联合清华大学、OpenBMB一同发布并开源了MiniCPM-V 4.6，一经开源便点燃了全球开发者的热情！开源后迅速登顶Hugging Face的趋势榜单Top 2…",
       "title": "面壁智能",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "面壁智能"
     },
     "tag:ai-egg-monitor,2026:activity:da80b2ec8cb10702": {
@@ -3717,7 +3801,7 @@
       "source_type": "html",
       "summary": "…at model rates. Web search preview (other models) $25.00 / 1k calls + Search content tokens are free. Containers Hosted Shell and Code Interpreter 1 GB $0.03, 4 GB $0.12, 16 GB $0.48, 64 GB $1.92 per…",
       "title": "Pricing",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "OpenAI"
     },
     "tag:ai-egg-monitor,2026:activity:dfb6613a790df10d": {
@@ -3909,7 +3993,7 @@
       "source_type": "html",
       "summary": "…API 订阅产品，购买一个 Token 池，调用模型时，按实际请求的 Token 数从 Token 池中实时扣减，详情请参见 轻享套餐价格 。 相关文档 各模型详细定价信息请参见 模型价格 。 新人免费额度详情请参见 新人免费体验包 。 欠费影响与恢复机制详情请参见 欠费说明 。 ﻿ 上一篇 : 新人免费体验包 下一篇 : 模型价格 Copyright © 2013 -2026 Tencent Cl…",
       "title": "大模型服务平台 TokenHub 计费方式",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "腾讯混元"
     },
     "tag:ai-egg-monitor,2026:activity:e7db75e8d7dc1988": {
@@ -4089,7 +4173,7 @@
       "source_type": "rss",
       "summary": "",
       "title": "Adding segmentation and text",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Hugging Face"
     },
     "tag:ai-egg-monitor,2026:activity:f224192679ea5670": {
@@ -4245,7 +4329,7 @@
       "source_type": "html",
       "summary": "…Logo Kling Image 4.0 70% off Replicate glyph Explore Pricing Enterprise Docs Blog Sign in Try for free Menu Explore Pricing Enterprise Docs Blog Sign in Try for free Compare models in the Playground Pri…",
       "title": "Pricing",
-      "updated": "2026-12-22T03:38:00+08:00",
+      "updated": "2026-12-22T16:19:47+08:00",
       "vendor": "Replicate"
     },
     "tag:ai-egg-monitor,2026:activity:fb35d54454428b31": {
@@ -4402,5 +4486,5 @@
       "vendor": "DeepSeek"
     }
   ],
-  "last_run": "2026-12-22T03:38:00+08:00"
+  "last_run": "2026-12-22T16:19:47+08:00"
 }

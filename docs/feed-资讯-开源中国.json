@@ -12,6 +12,20 @@
   ],
   "items": [
     {
+      "id": "tag:ai-egg-monitor,2026:activity:2b7d924859ef68d5",
+      "url": "https://www.oschina.net/news/504445",
+      "title": "DeepSeek 将在网页和 App 端推出付费功能，但不是订阅制",
+      "content_html": "<p><strong>厂商</strong>：资讯·开源中国</p>\n<p><strong>标题</strong>：DeepSeek 将在网页和 App 端推出付费功能，但不是订阅制</p>\n<p><strong>福利摘要</strong>：12 月 21 日晚，《晚点 LatePost》放出独家消息：DeepSeek 即将在网页端和 App 端推出付费功能。报道里最值得关注的是它不打算做订阅制——网页和 App 默认免费，用户把免费额度用完之后自己打开付费开关，按量计费，单价参照现有的 API 价目表，付费用户后续还会有其他权益。 这是 DeepSeek 成立以来第一次向网页和 Ap...</p>\n<p><strong>需登录</strong>：否</p>\n<p><strong>来源类型</strong>：rss</p>\n<p><strong>命中关键词</strong>：免费额度</p>\n<p><strong>首次发现</strong>：2026-12-22T16:19:47+08:00</p>\n<p><strong>最后更新</strong>：2026-12-22T16:19:47+08:00</p>\n<p><strong>原始链接</strong>：<a href=\"https://www.oschina.net/news/504445\">https://www.oschina.net/news/504445</a></p>",
+      "summary": "12 月 21 日晚，《晚点 LatePost》放出独家消息：DeepSeek 即将在网页端和 App 端推出付费功能。报道里最值得关注的是它不打算做订阅制——网页和 App 默认免费，用户把免费额度用完之后自己打开付费开关，按量计费，单价参照现有的 API 价目表，付费用户后续还会有其他权益。 这是 DeepSeek 成立以来第一次向网页和 Ap...",
+      "date_published": "2026-12-22T16:19:47+08:00",
+      "date_modified": "2026-12-22T16:19:47+08:00",
+      "tags": [
+        "资讯·开源中国",
+        "rss",
+        "免费额度"
+      ]
+    },
+    {
       "id": "tag:ai-egg-monitor,2026:activity:26bf35d5cbf2e270",
       "url": "https://www.oschina.net/news/503675/google-gemini-4-neon",
       "title": "Gemini 4 Neon 发布：Google 在最强和最便宜之间，塞进了一个中间档",

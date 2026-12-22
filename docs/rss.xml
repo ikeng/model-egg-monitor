@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:38:26 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:20:06 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -46,14 +46,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:17fe1240de605060</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Mistral</category>
-    </item>
-    <item>
-      <title>OpenRouter FAQ</title>
-      <link>https://openrouter.ai/docs/faq</link>
-      <description>…you buy. Is there a fee for using my own provider keys (BYOK)? Yes. BYOK has a plan-dependent free allowance measured by list-price inference cost, not request count. Pay-as-you-go includes $25,000…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1d3f6027b51f1841</guid>
-      <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
-      <category>OpenRouter</category>
     </item>
     <item>
       <title>Compare AI Models: Pricing, Context &amp; Benchmarks</title>
@@ -160,6 +152,14 @@
       <category>Modal</category>
     </item>
     <item>
+      <title>模型价格</title>
+      <link>https://www.volcengine.com/docs/82379/1099320</link>
+      <description>…05 ​ P ≤ 2.61M：0.13 ​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ Doubao-Seedream-5.0-pro ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
+      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
+      <category>火山方舟·豆包</category>
+    </item>
+    <item>
       <title>Plans &amp; pricing</title>
       <link>https://www.anthropic.com/pricing</link>
       <description>Pricing Individual Team &amp; Enterprise API Free Try Claude $0 Free for everyone Try Claude Limited usage every 5 hours and every week * Chat on web…</description>
@@ -184,14 +184,6 @@
       <category>Windsurf</category>
     </item>
     <item>
-      <title>硅基流动 SiliconFlow</title>
-      <link>https://siliconflow.cn/</link>
-      <description>…型，加速 AI 生成速度，优化 GPU 算力使用效率，助力平台突破性能瓶颈，全面提升用户体验与运营效率。 教育 提供智能教学助手，支持多模型切换实现个性化学习路径规划，实时答疑解惑，全面提升教学效率与学生学习体验。 政务 凭借高吞吐量和低延迟特性，为智慧政务、公共安全、产业升级等场景提供高效能、低成本的生成式 AI 解决方案，并基于昇腾算力实现国产化部署突破。 智算中心 赋能算力资源调度与优化，推动…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:74b59133ae9afdfe</guid>
-      <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
-      <category>硅基流动 SiliconFlow</category>
-    </item>
-    <item>
       <title>Mistral Pricing</title>
       <link>https://mistral.ai/pricing</link>
       <description>…Luxembourg Malta Netherlands Poland Portugal Romania Slovakia Slovenia Spain Sweden United Kingdom Free Your personal AI agent for everyday tasks. Test out Vibe’s capabilities. Access on web and mobile.…</description>
@@ -202,7 +194,7 @@
     <item>
       <title>Try NVIDIA NIM APIs</title>
       <link>https://build.nvidia.com/explore/discover</link>
-      <description>…by the community, optimized and accelerated by NVIDIA&#39;s enterprise-ready inference runtime. NVIDIA Free Endpoint nemotron-3.5-super-vl-120b-a12b Nemotron 3.5 Super early-access reasoning model for agenti…</description>
+      <description>…Climate &amp; Weather Safety &amp; Moderation Industries Automotive Financial Services Healthcare Industrial Robotics Start Building with your DGX Spark Explore step-by-step playbooks, including setting up Ne…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:8a143abe5f3a9d8b</guid>
       <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
       <category>NVIDIA NIM</category>
@@ -222,6 +214,14 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:95b83aca5ff8baff</guid>
       <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
       <category>Cerebras</category>
+    </item>
+    <item>
+      <title>逾 74 万唐吉诃德客户信息泄漏</title>
+      <link>https://www.solidot.org/story?sid=86219</link>
+      <description>运营折扣店唐吉诃德等的日本泛太平洋国际控股公司（PPIH）宣布，超过 74.8万 条顾客信息外泄。原因是集团电子货币“majica”的服务器遭到非法访问。泄露的信息中，规模较大的是电话号码，约有 57 万条。…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:9b28fd24538270f5</guid>
+      <pubDate>Tue, 22 Dec 2026 03:38:00 +0800</pubDate>
+      <category>资讯·Solidot</category>
     </item>
     <item>
       <title>Introducing Together Storage Accelerator: fast, free data caching for your GPU cluster</title>
@@ -336,20 +336,84 @@
       <category>Replicate</category>
     </item>
     <item>
+      <title>OpenRouter FAQ: Credits, Pricing, Fees &amp; Free Model Limits</title>
+      <link>https://openrouter.ai/docs/faq</link>
+      <description>…Frequently Asked Questions Copy page Copy page Answers on OpenRouter credits, pricing and fees, free model rate limits, payment methods including crypto, refunds, data privacy and account deletion. Co…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:bae23a2106485b12</guid>
+      <pubDate>Tue, 22 Dec 2026 16:19:47 +0800</pubDate>
+      <category>OpenRouter</category>
+    </item>
+    <item>
+      <title>The platform for inference, training, and execution</title>
+      <link>https://www.baseten.co/pricing/</link>
+      <description>…at scale? Work with us on capacity, custom pricing, regions, and support for your workloads. Volume discounts Reserved and priority compute Capacity planning and custom terms Talk to us Pricing Model APIs Ded…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:7846d4373aeab992</guid>
+      <pubDate>Tue, 22 Dec 2026 16:19:47 +0800</pubDate>
+      <category>Baseten</category>
+    </item>
+    <item>
+      <title>5系报价跌破23万？！宝马降价降出热搜了</title>
+      <link>https://www.qbitai.com/2026/12/518770.html</link>
+      <description>宝马紧急回应</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1cc0eb707d978969</guid>
+      <pubDate>Tue, 22 Dec 2026 16:19:47 +0800</pubDate>
+      <category>资讯·量子位</category>
+    </item>
+    <item>
+      <title>启鸣达人联席CEO李牧青：AI能给出标准答案，却未必是好的教育交互丨GAIR 2026</title>
+      <link>https://www.leiphone.com/category/yanxishe/2gjWqMsPKRsOK7C4.html</link>
+      <description>…。 但在真实校园的落地里，他们发现了不少问题。调研显示，72% 的受访老师表示，AI 用到教学之中后，师生间的交流变少了。更隐蔽的问题藏在教学细节里，AI 看似高效地帮学生解出了题目，实际上两头都打了折扣。 “老师特意留给学生推导的关键步骤，被 AI 直接给出了完整答案，教学的本意就跑偏了。学生卡在哪一步、试过哪些方法、最后靠什么做出来的，这些能帮老师判断学情的关键信息，也全都没了。” 李牧青不禁思考…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5d6c2ae6475f02e0</guid>
+      <pubDate>Tue, 22 Dec 2026 16:19:47 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
+      <title>Claude 假期限时活动：额度翻倍、老用户重置卡 +1</title>
+      <link>https://www.ithome.com/1/045/706.htm</link>
+      <description>…餐，你将获得价值 10 美元 （IT之家注：现汇率约合 67.1 元人民币） 的用量抵用金。 Claude Code 还额外推出“假日来信”小礼品，Pro、Max、Ultra 或 Team 订阅用户可免费领取一套贴纸，相关服务由第三方公司 Brilliant 提供，截至 2027 年 1 月 3 日，数量有限，送完即止。</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:0007aa4f0d3f318c</guid>
+      <pubDate>Tue, 22 Dec 2026 16:19:47 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>DeepSeek 将在网页和 App 端推出付费功能，但不是订阅制</title>
+      <link>https://www.oschina.net/news/504445</link>
+      <description>12 月 21 日晚，《晚点 LatePost》放出独家消息：DeepSeek 即将在网页端和 App 端推出付费功能。报道里最值得关注的是它不打算做订阅制——网页和 App 默认免费，用户把免费额度用完之后自己打开付费开关，按量计费，单价参照现有的 API 价目表，付费用户后续还会有其他权益。 这是 DeepSeek 成立以来第一次向网页和 Ap...</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:2b7d924859ef68d5</guid>
+      <pubDate>Tue, 22 Dec 2026 16:19:47 +0800</pubDate>
+      <category>资讯·开源中国</category>
+    </item>
+    <item>
+      <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
+      <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
+      <description>…time with Sonnet 5.6 yet, but it&#39;s worth noting that Anthropic have rolled that model out as the free tier for their consumer-facing Claude product. I believe that means that Sonnet 5.6 now represents the f…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c0486cafdd309dbb</guid>
+      <pubDate>Tue, 22 Dec 2026 16:19:47 +0800</pubDate>
+      <category>资讯·Simon Willison</category>
+    </item>
+    <item>
+      <title>OpenRouter FAQ</title>
+      <link>https://openrouter.ai/docs/faq</link>
+      <description>…you buy. Is there a fee for using my own provider keys (BYOK)? Yes. BYOK has a plan-dependent free allowance measured by list-price inference cost, not request count. Pay-as-you-go includes $25,000…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1d3f6027b51f1841</guid>
+      <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
+      <category>OpenRouter</category>
+    </item>
+    <item>
+      <title>硅基流动 SiliconFlow</title>
+      <link>https://siliconflow.cn/</link>
+      <description>…型，加速 AI 生成速度，优化 GPU 算力使用效率，助力平台突破性能瓶颈，全面提升用户体验与运营效率。 教育 提供智能教学助手，支持多模型切换实现个性化学习路径规划，实时答疑解惑，全面提升教学效率与学生学习体验。 政务 凭借高吞吐量和低延迟特性，为智慧政务、公共安全、产业升级等场景提供高效能、低成本的生成式 AI 解决方案，并基于昇腾算力实现国产化部署突破。 智算中心 赋能算力资源调度与优化，推动…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:74b59133ae9afdfe</guid>
+      <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
+      <category>硅基流动 SiliconFlow</category>
+    </item>
+    <item>
       <title>Epic 喜加一：《我地麻》游戏免费领取</title>
       <link>https://www.ithome.com/1/045/416.htm</link>
       <description>IT之家 12 月 22 日消息，Epic 今日送出的游戏是《Demonic Mahjong（我在地府打麻将、我地麻）》， 限免截至 12 月 23 日 0:00 。 领取链接： 《我在地府打麻将》 IT之家附《我在地府打麻将》游戏简介： 《我地麻》是一款以麻将为灵感并结合了麻将基础玩法的卡牌构筑肉鸽游戏，在这个大家都疯狂沉迷打麻将的地府，上至阎罗、下至女鬼，个个都是搓麻高手，当然，这里的麻将与阳…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:dd78ef4bf42bf810</guid>
       <pubDate>Tue, 22 Dec 2026 03:38:00 +0800</pubDate>
       <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>逾 74 万唐吉诃德客户信息泄漏</title>
-      <link>https://www.solidot.org/story?sid=86219</link>
-      <description>运营折扣店唐吉诃德等的日本泛太平洋国际控股公司（PPIH）宣布，超过 74.8万 条顾客信息外泄。原因是集团电子货币“majica”的服务器遭到非法访问。泄露的信息中，规模较大的是电话号码，约有 57 万条。…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:9b28fd24538270f5</guid>
-      <pubDate>Tue, 22 Dec 2026 03:38:00 +0800</pubDate>
-      <category>资讯·Solidot</category>
     </item>
     <item>
       <title>打通比价 / 下单 / 履约全流程：美团推出全新“小美”App，同步上线“AI 钱包”功能</title>
@@ -382,14 +446,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:512c11289df26a36</guid>
       <pubDate>Sun, 20 Dec 2026 23:29:33 +0800</pubDate>
       <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>模型价格</title>
-      <link>https://www.volcengine.com/docs/82379/1099320</link>
-      <description>…05 ​ P ≤ 2.61M：0.13 ​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ Doubao-Seedream-5.0-pro ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
-      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
-      <category>火山方舟·豆包</category>
     </item>
     <item>
       <title>60万保时捷报价13万无人买！网友：这些豪车买得起养不起；新国标充电宝卖到四百多元，涨价60元到100元；曝黄仁勋承认与更多女性发生关系</title>
@@ -749,62 +805,6 @@
       <description>…多少人真正赢得了这场竞争。 就是这样一个如火如荼的品类，在自己的大本营中国市场，却呈现出截然不同的景象：头部上市公司增收不增利，部分企业国内业务陷入亏损，代理商连年亏损、关店离场。 对每一个玩家来说，降价、压货、堆配置，都是眼前的理性选择；但当所有人同时这么做，结果就是集体的非理性——价格越来越低，营销费用越来越高，渠道利润越来越薄，没有人挣钱，也没有人敢先停下来。 问题是，这种困境为什么偏偏发生在中…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:ae5edcfa6fc66732</guid>
       <pubDate>Sat, 05 Dec 2026 02:36:09 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>腾讯云：12 月 8 日 0 点对混元 3D 3.6&amp;Texture 积分档位调整，标准、高清、8K 超清三档计费</title>
-      <link>https://www.ithome.com/1/037/707.htm</link>
-      <description>…计费按用户所选档位执行，用量与档位一一对应。同时，腾讯云对各档位的积分档位做了动态的调整，标准与高清档位所需积分相应优化，整体更贴合实际用量。 本次调整仅涉及积分档位划分，不涉及积分单价，用户已享有的折扣与所购资源均按原规则继续生效，现有权益不受影响。 型 功能 版本（具体参数对应） 调整前扣减积分 调整后积分 ﻿ Hy3D 3.6 ﻿ 单图生几何（image_base64/image_url） ge…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a4e830786a1e49dd</guid>
-      <pubDate>Sun, 06 Dec 2026 17:44:08 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>关店潮之后：摸索三年，超市是否摸出一条新路？</title>
-      <link>https://www.tmtpost.com/8230211.html</link>
-      <description>三年出清，超市走出低谷。这不是行情回暖，而是盈利范式换轨——从场地租金生意转向商品价值生意。会员店、硬折扣、生鲜熟食、平台店各认一种活法；复苏是结构性而非普涨。商业地产招商，须从看面积转向看商品力。</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:dbcae6e9d1e292e0</guid>
-      <pubDate>Sun, 06 Dec 2026 17:44:08 +0800</pubDate>
-      <category>资讯·钛媒体</category>
-    </item>
-    <item>
-      <title>上映 17 天，大逃杀电影《饥饿游戏：收获日出》中国内地票房破 8000 万</title>
-      <link>https://www.ithome.com/1/037/710.htm</link>
-      <description>…家注意到，这部大逃杀电影时长达到 158 分钟 / 2 小时 38 分钟，为迄今“饥饿游戏”电影里最长的一部，影片于 11 月 20 日在中国内地上映。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:ff3c70846df4772e</guid>
-      <pubDate>Sun, 06 Dec 2026 17:44:08 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>好消息，AI 可以替你打客服电话了；坏消息，电话那头也是 AI</title>
-      <link>http://www.geekpark.net/news/374536</link>
-      <description>…相关条款和问题经过，企业客服也没有必要再花五分钟问一遍「请问您今天遇到了什么问题」。 只不过，眼下的现实还没有这么先进。 孙雨润观察到，不少企业的 AI 客服仍然停留在初步问答和信息收集阶段。真正涉及降价、退款、处理争议时，往往还需要转给真人或更高权限的部门。 「相当于 AI 客服只是 Tier 1。」 AI 已经可以替企业接电话，却未必有权替企业作决定。 所以，双方 Agent 未来的核心问题，可能…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:73a7ff76da7bc514</guid>
-      <pubDate>Thu, 26 Nov 2026 18:17:55 +0800</pubDate>
-      <category>资讯·极客公园</category>
-    </item>
-    <item>
-      <title>广汽充电网络布局已覆盖 31 省 242 城，自营充电桩 33049 根居车企第一</title>
-      <link>https://www.ithome.com/1/037/276.htm</link>
-      <description>…电免停 2 小时；江苏省南京华通科技园超充站配备 14 根枪。青海西宁、上海及浙江绍兴等地新增了目的地充电站。 其他区域新增站点包括河北张家口大境门景区超充站、山西长治欢乐太行谷超充站等。部分场站提供限时免费停车服务，海报底部提示部分内部场站不对外展示。 IT之家注：V2G（Vehicle-to-Grid）即车辆到电网技术，允许新能源汽车通过充电桩向电网反向输电，以支持电网调峰调频。目前广汽能源已布局 3…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:939f4d30b163940f</guid>
-      <pubDate>Sat, 05 Dec 2026 02:36:09 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>智谱辟谣 GLM</title>
-      <link>http://www.geekpark.net/news/374546</link>
-      <description>…加快 25% 11 月 27 日消息，OpenAI 已紧急修复 GPT-6.2 上线初期的一项计费错误——此前该问题导致大多数用户使用 GPT-6.2 Astra 和 Sol 时，消耗的套餐额度按折扣价进行了计算。 OpenAI Codex 与 ChatGPT 负责人 Thibault Sottiaux（Tibo）表示，修复后，用户完成相同工作量时将消耗更多额度：与上周相比，Astra 用户触及使…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:f6d34beaec90b605</guid>
-      <pubDate>Fri, 27 Nov 2026 18:23:47 +0800</pubDate>
-      <category>资讯·极客公园</category>
-    </item>
-    <item>
-      <title>李斌谈蔚来2027年增长：ES8一年多卖了17万辆之后，下一个增长点在哪？</title>
-      <link>https://www.leiphone.com/category/transportation/TDiKNwXL1iqY92W3.html</link>
-      <description>…和内部经营改革。他回顾称，公司在2025年第四季度实现盈利，2026年第一、第二季度经营利润转正。现场同时谈到了季度盈利和经营利润两个口径，李斌未给出2026年全年利润指引。 谈到行业竞争，李斌强调，降价可能在短期内提高销量，但经营收益未必同步增加。他以碳酸锂、铜和存储芯片为例：当需求集中涌向同一类零部件，采购量变大也可能遇到价格上涨。尤其是存储芯片，车企现在要和其他AI应用争夺供应。李斌举例称，ES…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:8c7f574186785731</guid>
-      <pubDate>Thu, 03 Dec 2026 07:40:56 +0800</pubDate>
       <category>资讯·雷锋网</category>
     </item>
   </channel>
