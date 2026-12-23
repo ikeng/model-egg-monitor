@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://ikeng.github.io/model-egg-monitor/atom-资讯-雷锋网.xml</id>
   <title>赛博鸡蛋 · 资讯·雷锋网</title>
-  <updated>2026-12-23T01:21:32+08:00</updated>
+  <updated>2026-12-23T16:10:10+08:00</updated>
   <subtitle>大模型厂商活动监控</subtitle>
   <link rel="self" href="https://ikeng.github.io/model-egg-monitor/atom-资讯-雷锋网.xml"/>
   <link rel="alternate" href="https://ikeng.github.io/model-egg-monitor/"/>
@@ -12,28 +12,9 @@
     <name>ai-egg-monitor</name>
   </author>
   <entry>
-    <id>tag:ai-egg-monitor,2026:activity:5d6c2ae6475f02e0</id>
-    <title>启鸣达人联席CEO李牧青：AI能给出标准答案，却未必是好的教育交互丨GAIR 2026</title>
-    <updated>2026-12-23T01:20:49+08:00</updated>
-    <published>2026-12-22T16:19:47+08:00</published>
-    <link rel="alternate" href="https://www.leiphone.com/category/yanxishe/2gjWqMsPKRsOK7C4.html"/>
-    <author><name>资讯·雷锋网</name></author>
-    <category term="资讯·雷锋网"/>
-    <summary type="text">…。 但在真实校园的落地里，他们发现了不少问题。调研显示，72% 的受访老师表示，AI 用到教学之中后，师生间的交流变少了。更隐蔽的问题藏在教学细节里，AI 看似高效地帮学生解出了题目，实际上两头都打了折扣。 “老师特意留给学生推导的关键步骤，被 AI 直接给出了完整答案，教学的本意就跑偏了。学生卡在哪一步、试过哪些方法、最后靠什么做出来的，这些能帮老师判断学情的关键信息，也全都没了。” 李牧青不禁思考…</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·雷锋网&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：启鸣达人联席CEO李牧青：AI能给出标准答案，却未必是好的教育交互丨GAIR 2026&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…。 但在真实校园的落地里，他们发现了不少问题。调研显示，72% 的受访老师表示，AI 用到教学之中后，师生间的交流变少了。更隐蔽的问题藏在教学细节里，AI 看似高效地帮学生解出了题目，实际上两头都打了折扣。 “老师特意留给学生推导的关键步骤，被 AI 直接给出了完整答案，教学的本意就跑偏了。学生卡在哪一步、试过哪些方法、最后靠什么做出来的，这些能帮老师判断学情的关键信息，也全都没了。” 李牧青不禁思考…&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：折扣&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-22T16:19:47+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-23T01:20:49+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.leiphone.com/category/yanxishe/2gjWqMsPKRsOK7C4.html&#34;&gt;https://www.leiphone.com/category/yanxishe/2gjWqMsPKRsOK7C4.html&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
     <id>tag:ai-egg-monitor,2026:activity:56e76aca9f5c377c</id>
     <title>离谱！买TCL电视送爱奇艺「终身会员」结果12年失效，客服称电视超出「安全使用期限」；DeepSeek将向普通用户收费；黄仁勋向全体员工致歉</title>
-    <updated>2026-12-23T01:20:49+08:00</updated>
+    <updated>2026-12-23T16:09:42+08:00</updated>
     <published>2026-12-23T01:20:49+08:00</published>
     <link rel="alternate" href="https://www.leiphone.com/category/zaobao/ngK1a9he9WQ7bCc5.html"/>
     <author><name>资讯·雷锋网</name></author>
@@ -46,8 +27,27 @@
 &lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：免费额度&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-23T01:20:49+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-23T01:20:49+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-23T16:09:42+08:00&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.leiphone.com/category/zaobao/ngK1a9he9WQ7bCc5.html&#34;&gt;https://www.leiphone.com/category/zaobao/ngK1a9he9WQ7bCc5.html&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai-egg-monitor,2026:activity:5d6c2ae6475f02e0</id>
+    <title>启鸣达人联席CEO李牧青：AI能给出标准答案，却未必是好的教育交互丨GAIR 2026</title>
+    <updated>2026-12-23T16:09:42+08:00</updated>
+    <published>2026-12-22T16:19:47+08:00</published>
+    <link rel="alternate" href="https://www.leiphone.com/category/yanxishe/2gjWqMsPKRsOK7C4.html"/>
+    <author><name>资讯·雷锋网</name></author>
+    <category term="资讯·雷锋网"/>
+    <summary type="text">…。 但在真实校园的落地里，他们发现了不少问题。调研显示，72% 的受访老师表示，AI 用到教学之中后，师生间的交流变少了。更隐蔽的问题藏在教学细节里，AI 看似高效地帮学生解出了题目，实际上两头都打了折扣。 “老师特意留给学生推导的关键步骤，被 AI 直接给出了完整答案，教学的本意就跑偏了。学生卡在哪一步、试过哪些方法、最后靠什么做出来的，这些能帮老师判断学情的关键信息，也全都没了。” 李牧青不禁思考…</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·雷锋网&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：启鸣达人联席CEO李牧青：AI能给出标准答案，却未必是好的教育交互丨GAIR 2026&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…。 但在真实校园的落地里，他们发现了不少问题。调研显示，72% 的受访老师表示，AI 用到教学之中后，师生间的交流变少了。更隐蔽的问题藏在教学细节里，AI 看似高效地帮学生解出了题目，实际上两头都打了折扣。 “老师特意留给学生推导的关键步骤，被 AI 直接给出了完整答案，教学的本意就跑偏了。学生卡在哪一步、试过哪些方法、最后靠什么做出来的，这些能帮老师判断学情的关键信息，也全都没了。” 李牧青不禁思考…&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：折扣&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-22T16:19:47+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-23T16:09:42+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.leiphone.com/category/yanxishe/2gjWqMsPKRsOK7C4.html&#34;&gt;https://www.leiphone.com/category/yanxishe/2gjWqMsPKRsOK7C4.html&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:ai-egg-monitor,2026:activity:d87c65eedc95a3f4</id>
