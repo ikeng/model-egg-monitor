@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:58:43 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:08:28 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -152,14 +152,6 @@
       <category>Cursor</category>
     </item>
     <item>
-      <title>离谱！买TCL电视送爱奇艺「终身会员」结果12年失效，客服称电视超出「安全使用期限」；DeepSeek将向普通用户收费；黄仁勋向全体员工致歉</title>
-      <link>https://www.leiphone.com/category/zaobao/ngK1a9he9WQ7bCc5.html</link>
-      <description>…12月21日消息，据媒体获悉，DeepSeek 即将在网页和 App 端推出付费功能。不同于主流 AI 助手普遍采用的订阅制，DeepSeek 选择了按量计费。 网页和 App 端默认免费。用户用完免费额度后，可自行开启付费功能，在免费和付费模式之间切换。收费标准参考 DeepSeek API 的价格。付费用户后续还可获得其他权益。 这将是 DeepSeek 成立以来，首次向网页和 App 端的普通用户…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:56e76aca9f5c377c</guid>
-      <pubDate>Wed, 23 Dec 2026 01:20:49 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
       <title>Pricing: Pay per second for GPUs and CPUs</title>
       <link>https://modal.com/pricing</link>
       <description>…Billed even when idle. Storage &amp; Networking Volumes $0.09 / GiB / mo *includes 1 TiB / mo free Egress $0.04 / GiB *see plan for included usage / mo Model APIs Model Prompt Cached prompt Completi…</description>
@@ -190,6 +182,14 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:6036ae7091e69ce3</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Ollama</category>
+    </item>
+    <item>
+      <title>雪中送炭！京东宣布向追觅注资，俞浩：感谢东哥；3C跨境大卖被曝裁员，涉及研发营销等多个部门；小红书被曝即将上线众筹功能丨雷峰早报</title>
+      <link>https://www.leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html</link>
+      <description>…” 另据报道，此次注资并非追觅方面直接接触京东集团，而是经中间人牵线，直接对接刘强东本人；这笔投资大约在半个月前就已敲定。至于具体投资金额，有知情人士称，大概约为20亿元。另有追觅人士透露，此前京东以折扣价回收了追觅在国内的库存，包括扫地机和洗地机在内的智能清洁家电。（第一财经、快科技） 国内资讯 3C跨境大卖被曝裁员，涉及营销研发等多个部门！刚入职校招生也收到通知 12月22日消息，近日，社交平台上…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:674a9370408659bd</guid>
+      <pubDate>Thu, 24 Dec 2026 00:58:16 +0800</pubDate>
+      <category>资讯·雷锋网</category>
     </item>
     <item>
       <title>Plans and Pricing | Devin</title>
@@ -262,14 +262,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a3169b683b57358b</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Cerebras</category>
-    </item>
-    <item>
-      <title>How teams across MIXI build software with Codex</title>
-      <link>https://openai.com/business/customer-stories/mixi-codex</link>
-      <description>…and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a34f3ccf4e5618db</guid>
-      <pubDate>Wed, 16 Dec 2026 05:03:33 +0800</pubDate>
-      <category>OpenAI</category>
     </item>
     <item>
       <title>Newsroom \ Anthropic</title>
@@ -368,20 +360,36 @@
       <category>Replicate</category>
     </item>
     <item>
-      <title>雪中送炭！京东宣布向追觅注资，俞浩：感谢东哥；3C跨境大卖被曝裁员，涉及研发营销等多个部门；小红书被曝即将上线众筹功能丨雷峰早报</title>
-      <link>https://www.leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html</link>
-      <description>…” 另据报道，此次注资并非追觅方面直接接触京东集团，而是经中间人牵线，直接对接刘强东本人；这笔投资大约在半个月前就已敲定。至于具体投资金额，有知情人士称，大概约为20亿元。另有追觅人士透露，此前京东以折扣价回收了追觅在国内的库存，包括扫地机和洗地机在内的智能清洁家电。（第一财经、快科技） 国内资讯 3C跨境大卖被曝裁员，涉及营销研发等多个部门！刚入职校招生也收到通知 12月22日消息，近日，社交平台上…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:674a9370408659bd</guid>
-      <pubDate>Thu, 24 Dec 2026 00:58:16 +0800</pubDate>
+      <title>某AI公司推「工作禁令」：员工只能干三件事，剩下必须交给AI；腾讯混元裁员40%？知情人士回应：此为谣言；曝京东拟20</title>
+      <link>https://www.leiphone.com/category/zaobao/7Xb7afKa0bzj7OOi.html</link>
+      <description>…债形式先给追觅提供一笔钱，帮助它争取恢复生产和备货的时间。目前，京东已经折价采购了一批追觅的库存商品，货款约 6 亿元。最新报道称，京东APP已上线“追觅爆款”促销活动，多款产品参加补贴，其中部分单品降价超千元。活动页面显示，追觅X50 Pro、S50均补贴1100元。（晚点 LatePost、第一财经） 腾讯混元裁员40%？知情人士：此前确有架构调整，网传裁员消息为谣言 12月23日晚间消息，近期社…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c72f72714e9f7544</guid>
+      <pubDate>Thu, 24 Dec 2026 16:07:47 +0800</pubDate>
       <category>资讯·雷锋网</category>
     </item>
     <item>
-      <title>Epic 喜加一：《Fortune Seller》游戏免费领取</title>
-      <link>https://www.ithome.com/1/046/605.htm</link>
-      <description>IT之家 12 月 24 日消息，Epic 今日送出的游戏是《Fortune Seller》， 限免截至 12 月 25 日 0:00 。 领取链接： 《Fortune Seller》 IT之家附《Fortune Seller》游戏简介： 以古物为筹码，售卖命运 欢迎来到 《Fortune Seller》，这款风格诡谲黑暗的 Roguelike 游戏，讲述经营古董小店的故事。在这里每一笔交易都可能…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:aa45570918296ecc</guid>
-      <pubDate>Thu, 24 Dec 2026 00:58:16 +0800</pubDate>
+      <title>腾讯 WorkBuddy 接入混元 Hy4.1 flash 模型，限时免费</title>
+      <link>https://www.ithome.com/1/046/823.htm</link>
+      <description>IT之家 12 月 24 日消息，腾讯混元今日发布新一代 flash 模型 Hy4.1 flash，Workbuddy 已首发接入， 限时免费至 2027 年 1 月 31 日 。 IT之家从腾讯 Workbuddy 公众号获悉，Hy4.1 flash 进一步扩大了后训练规模，在日常工作、前端、Computer Use（电脑操作）上相比 H…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:222272701b70154b</guid>
+      <pubDate>Thu, 24 Dec 2026 16:07:47 +0800</pubDate>
       <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>OPPO 用户可在支付宝开通 NFC 交通卡，北京、厦门、郑州首批支持</title>
+      <link>https://www.ithome.com/1/046/820.htm</link>
+      <description>…出行”，选择“公交地铁”，切换至“NFC 交通卡”即可快速开通。 OPPO 还披露了此次上线的三地支付宝 NFC 交通卡优惠情况。 北京：OPPO 免预充，可享 35 元信用额度、蚂蚁森林能量，京津冀折扣同享 厦门：OPPO 随用随充，公交 8 折 / 5 折，地铁、BRT9 折 / 5 折 郑州：OPPO 随用随充，全国可用，公交 8 折，地铁 95 折</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c2332fb1ab517883</guid>
+      <pubDate>Thu, 24 Dec 2026 16:07:47 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>离谱！买TCL电视送爱奇艺「终身会员」结果12年失效，客服称电视超出「安全使用期限」；DeepSeek将向普通用户收费；黄仁勋向全体员工致歉</title>
+      <link>https://www.leiphone.com/category/zaobao/ngK1a9he9WQ7bCc5.html</link>
+      <description>…12月21日消息，据媒体获悉，DeepSeek 即将在网页和 App 端推出付费功能。不同于主流 AI 助手普遍采用的订阅制，DeepSeek 选择了按量计费。 网页和 App 端默认免费。用户用完免费额度后，可自行开启付费功能，在免费和付费模式之间切换。收费标准参考 DeepSeek API 的价格。付费用户后续还可获得其他权益。 这将是 DeepSeek 成立以来，首次向网页和 App 端的普通用户…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:56e76aca9f5c377c</guid>
+      <pubDate>Wed, 23 Dec 2026 01:20:49 +0800</pubDate>
+      <category>资讯·雷锋网</category>
     </item>
     <item>
       <title>漫威《复仇者联盟 5》总票房超 8.78 亿，进入 2026 年度票房榜前十</title>
@@ -396,6 +404,22 @@
       <link>https://www.ithome.com/1/046/580.htm</link>
       <description>…作等。 还有洛天依联动语音包、联动外观等，IT之家附外观图如下： 12 月 25 日版本更新后至 2 月 26 日，权御天下主题时装【权御天下】将限时上架商城， 直售价 280 纹玉（可使用限定纹玉、代金券、半价券） 。 12 月 25 日版本更新后至 2 月 26 日，时装【权御天下】专属天赏发型【溯华风】也将限时上线神石鉴华商城，玩家可使用 1 枚天赏石进行兑换。获取天赏发型后，还将同步解锁稀有发色…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:8ff1b41c67429e1f</guid>
+      <pubDate>Thu, 24 Dec 2026 00:58:16 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>How teams across MIXI build software with Codex</title>
+      <link>https://openai.com/business/customer-stories/mixi-codex</link>
+      <description>…and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:a34f3ccf4e5618db</guid>
+      <pubDate>Wed, 16 Dec 2026 05:03:33 +0800</pubDate>
+      <category>OpenAI</category>
+    </item>
+    <item>
+      <title>Epic 喜加一：《Fortune Seller》游戏免费领取</title>
+      <link>https://www.ithome.com/1/046/605.htm</link>
+      <description>IT之家 12 月 24 日消息，Epic 今日送出的游戏是《Fortune Seller》， 限免截至 12 月 25 日 0:00 。 领取链接： 《Fortune Seller》 IT之家附《Fortune Seller》游戏简介： 以古物为筹码，售卖命运 欢迎来到 《Fortune Seller》，这款风格诡谲黑暗的 Roguelike 游戏，讲述经营古董小店的故事。在这里每一笔交易都可能…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:aa45570918296ecc</guid>
       <pubDate>Thu, 24 Dec 2026 00:58:16 +0800</pubDate>
       <category>资讯·IT之家</category>
     </item>
@@ -782,30 +806,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:d1664a96d67fa9e4</guid>
       <pubDate>Fri, 11 Dec 2026 00:14:07 +0800</pubDate>
       <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>美国拟切断中国企业获取美国境内AI算力的渠道；DeepSeek拟春节前提交IPO申请，估值或达1.67万亿元；百度集团将分红1.5亿美元丨雷峰早报</title>
-      <link>https://www.leiphone.com/category/zaobao/NeeT49BTw9rrasEc.html</link>
-      <description>…曝DeepSeek拟春节前提交IPO申请，最新估值或达1.67万亿元 3.法拉第未来面临退市压力：贾跃亭主动降薪只拿最低工资 4.百度宣布首次现金分红，派息总额约1.5亿美元 5.华为星芒上市不到1月降价千元，官方回应 6.月之暗面 Kimi 近期将发布旗下首款 Flash 模型，能用国产芯片推理 7.玛莎拉蒂官宣：与江淮、引望、鸿蒙智行达成合作 8.马斯克一周四次为梁杰财发声 今日头条 美国拟切断中…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:de210ecbde33ff77</guid>
-      <pubDate>Sat, 12 Dec 2026 01:27:50 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
-      <title>定价概览</title>
-      <link>https://platform.minimaxi.com/document/price</link>
-      <description>…设为 priority 即可启用。该层级按标准价格的 1.5 倍计费。 视频 立即充值 H3 系列旗舰模型 模型 输出分辨率 输出视频 每秒 输入视频 每秒 输入图片 每张 超出免费额度后 MiniMax-H3 画质优先，适合高品质视频创作 2K ¥0.80 ¥0.20 768P ¥0.50 ¥0.20 MiniMax-H3-Highspeed 兼顾质量与速度，适合日常内容创作…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:efff6cc6ac0e23bf</guid>
-      <pubDate>Wed, 14 Oct 2026 22:49:18 +0800</pubDate>
-      <category>MiniMax</category>
-    </item>
-    <item>
-      <title>千问创作上线HappyWan，首次生成限时免费</title>
-      <link>https://www.qbitai.com/2026/12/516091.html</link>
-      <description>千问创作首发上线阿里新一代视频生成大模型HappyWan</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:440db3eb892d45bf</guid>
-      <pubDate>Wed, 09 Dec 2026 22:02:24 +0800</pubDate>
-      <category>资讯·量子位</category>
     </item>
   </channel>
 </rss>
