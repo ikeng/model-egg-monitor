@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:08:28 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:58:13 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -184,14 +184,6 @@
       <category>Ollama</category>
     </item>
     <item>
-      <title>雪中送炭！京东宣布向追觅注资，俞浩：感谢东哥；3C跨境大卖被曝裁员，涉及研发营销等多个部门；小红书被曝即将上线众筹功能丨雷峰早报</title>
-      <link>https://www.leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html</link>
-      <description>…” 另据报道，此次注资并非追觅方面直接接触京东集团，而是经中间人牵线，直接对接刘强东本人；这笔投资大约在半个月前就已敲定。至于具体投资金额，有知情人士称，大概约为20亿元。另有追觅人士透露，此前京东以折扣价回收了追觅在国内的库存，包括扫地机和洗地机在内的智能清洁家电。（第一财经、快科技） 国内资讯 3C跨境大卖被曝裁员，涉及营销研发等多个部门！刚入职校招生也收到通知 12月22日消息，近日，社交平台上…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:674a9370408659bd</guid>
-      <pubDate>Thu, 24 Dec 2026 00:58:16 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
       <title>Plans and Pricing | Devin</title>
       <link>https://windsurf.com/pricing</link>
       <description>…Teams Access to Devin Bots Share and collaborate with multiplayer sessions 2 concurrent sessions in Free mode per user SAML/OIDC SSO Cost controls with 3 usage tiers Centralized billing Slack channel supp…</description>
@@ -360,14 +352,6 @@
       <category>Replicate</category>
     </item>
     <item>
-      <title>某AI公司推「工作禁令」：员工只能干三件事，剩下必须交给AI；腾讯混元裁员40%？知情人士回应：此为谣言；曝京东拟20</title>
-      <link>https://www.leiphone.com/category/zaobao/7Xb7afKa0bzj7OOi.html</link>
-      <description>…债形式先给追觅提供一笔钱，帮助它争取恢复生产和备货的时间。目前，京东已经折价采购了一批追觅的库存商品，货款约 6 亿元。最新报道称，京东APP已上线“追觅爆款”促销活动，多款产品参加补贴，其中部分单品降价超千元。活动页面显示，追觅X50 Pro、S50均补贴1100元。（晚点 LatePost、第一财经） 腾讯混元裁员40%？知情人士：此前确有架构调整，网传裁员消息为谣言 12月23日晚间消息，近期社…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c72f72714e9f7544</guid>
-      <pubDate>Thu, 24 Dec 2026 16:07:47 +0800</pubDate>
-      <category>资讯·雷锋网</category>
-    </item>
-    <item>
       <title>腾讯 WorkBuddy 接入混元 Hy4.1 flash 模型，限时免费</title>
       <link>https://www.ithome.com/1/046/823.htm</link>
       <description>IT之家 12 月 24 日消息，腾讯混元今日发布新一代 flash 模型 Hy4.1 flash，Workbuddy 已首发接入， 限时免费至 2027 年 1 月 31 日 。 IT之家从腾讯 Workbuddy 公众号获悉，Hy4.1 flash 进一步扩大了后训练规模，在日常工作、前端、Computer Use（电脑操作）上相比 H…</description>
@@ -376,12 +360,28 @@
       <category>资讯·IT之家</category>
     </item>
     <item>
+      <title>雪中送炭！京东宣布向追觅注资，俞浩：感谢东哥；3C跨境大卖被曝裁员，涉及研发营销等多个部门；小红书被曝即将上线众筹功能丨雷峰早报</title>
+      <link>https://www.leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html</link>
+      <description>…” 另据报道，此次注资并非追觅方面直接接触京东集团，而是经中间人牵线，直接对接刘强东本人；这笔投资大约在半个月前就已敲定。至于具体投资金额，有知情人士称，大概约为20亿元。另有追觅人士透露，此前京东以折扣价回收了追觅在国内的库存，包括扫地机和洗地机在内的智能清洁家电。（第一财经、快科技） 国内资讯 3C跨境大卖被曝裁员，涉及营销研发等多个部门！刚入职校招生也收到通知 12月22日消息，近日，社交平台上…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:674a9370408659bd</guid>
+      <pubDate>Thu, 24 Dec 2026 00:58:16 +0800</pubDate>
+      <category>资讯·雷锋网</category>
+    </item>
+    <item>
       <title>OPPO 用户可在支付宝开通 NFC 交通卡，北京、厦门、郑州首批支持</title>
       <link>https://www.ithome.com/1/046/820.htm</link>
       <description>…出行”，选择“公交地铁”，切换至“NFC 交通卡”即可快速开通。 OPPO 还披露了此次上线的三地支付宝 NFC 交通卡优惠情况。 北京：OPPO 免预充，可享 35 元信用额度、蚂蚁森林能量，京津冀折扣同享 厦门：OPPO 随用随充，公交 8 折 / 5 折，地铁、BRT9 折 / 5 折 郑州：OPPO 随用随充，全国可用，公交 8 折，地铁 95 折</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c2332fb1ab517883</guid>
       <pubDate>Thu, 24 Dec 2026 16:07:47 +0800</pubDate>
       <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>某AI公司推「工作禁令」：员工只能干三件事，剩下必须交给AI；腾讯混元裁员40%？知情人士回应：此为谣言；曝京东拟20</title>
+      <link>https://www.leiphone.com/category/zaobao/7Xb7afKa0bzj7OOi.html</link>
+      <description>…债形式先给追觅提供一笔钱，帮助它争取恢复生产和备货的时间。目前，京东已经折价采购了一批追觅的库存商品，货款约 6 亿元。最新报道称，京东APP已上线“追觅爆款”促销活动，多款产品参加补贴，其中部分单品降价超千元。活动页面显示，追觅X50 Pro、S50均补贴1100元。（晚点 LatePost、第一财经） 腾讯混元裁员40%？知情人士：此前确有架构调整，网传裁员消息为谣言 12月23日晚间消息，近期社…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c72f72714e9f7544</guid>
+      <pubDate>Thu, 24 Dec 2026 16:07:47 +0800</pubDate>
+      <category>资讯·雷锋网</category>
     </item>
     <item>
       <title>离谱！买TCL电视送爱奇艺「终身会员」结果12年失效，客服称电视超出「安全使用期限」；DeepSeek将向普通用户收费；黄仁勋向全体员工致歉</title>
