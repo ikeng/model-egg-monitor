@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 16:26:07 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:58:47 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -350,6 +350,14 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:fa59899fb80cc144</guid>
       <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
       <category>Replicate</category>
+    </item>
+    <item>
+      <title>Epic 喜加一：249 元大作《死亡循环》游戏免费领取</title>
+      <link>https://www.ithome.com/1/047/763.htm</link>
+      <description>IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。 领取链接： 《DEATHLOOP》 IT之家附《死亡循环》游戏简介： 对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信息并寻找新的武器和能力。不惜一切代价打破循…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:8e5d6221a604fd2e</guid>
+      <pubDate>Sat, 26 Dec 2026 00:58:28 +0800</pubDate>
+      <category>资讯·IT之家</category>
     </item>
     <item>
       <title>腾讯 WorkBuddy 接入混元 Hy4.1 flash 模型，限时免费</title>
@@ -798,14 +806,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e235f01a0de1a056</guid>
       <pubDate>Sun, 13 Dec 2026 00:20:37 +0800</pubDate>
       <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>今年市场已投放超 1100 款新车，1800 万辆大盘将成新常态？</title>
-      <link>https://www.leiphone.com/category/transportation/PGoNCK1ZgxQWAMLp.html</link>
-      <description>…今年前11个月，全国乘用车市场累计零售1667.1万辆，同比下降22%。新车密集上市，消费者却没有以同样的速度走进展厅。对车企而言，产品供给的增加，正在面对需求收缩的考验。 收入预期影响大额消费，持续降价和快速换代又让部分用户持币观望。但在蔚来创始人、董事长、CEO李斌看来，还有一个容易被忽略的原因：市场有大量产品供给，却仍然缺少满足特定人群需求的品牌供给。 在蔚来第三季度财报发布后的一场沟通会上，他…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:d1664a96d67fa9e4</guid>
-      <pubDate>Fri, 11 Dec 2026 00:14:07 +0800</pubDate>
-      <category>资讯·雷锋网</category>
     </item>
   </channel>
 </rss>
