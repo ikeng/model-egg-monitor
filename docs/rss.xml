@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 17:10:11 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:31:34 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -350,6 +350,14 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:fa59899fb80cc144</guid>
       <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
       <category>Replicate</category>
+    </item>
+    <item>
+      <title>Epic 喜加一：原价 198 元《异形：隔离》游戏免费领取</title>
+      <link>https://www.ithome.com/1/048/811.htm</link>
+      <description>IT之家 12 月 29 日消息，Epic 今日送出的游戏是《异形：隔离（Alien: Isolation）》，原价 198 元，游戏不支持中文，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 30 日公布。 领取链接： 《Alien: Isolation》 IT之家附《Alien: Isolation》游戏简介： 在《Alien: Isolation》这款以持续恐惧和致命危险气…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:f59563488e7e5881</guid>
+      <pubDate>Tue, 29 Dec 2026 04:31:11 +0800</pubDate>
+      <category>资讯·IT之家</category>
     </item>
     <item>
       <title>Epic 喜加一：《纪念碑谷 3》游戏免费领取</title>
@@ -798,14 +806,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e1dcc79450fde770</guid>
       <pubDate>Fri, 04 Dec 2026 10:45:03 +0800</pubDate>
       <category>OpenAI</category>
-    </item>
-    <item>
-      <title>SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道</title>
-      <link>http://www.geekpark.net/news/375031</link>
-      <description>…通过模型蒸馏推出 V14 Lite 版本适配旧硬件，但 HW3 仍难以运行完整的 FSD V15，也无法满足无监督驾驶的硬件需求。 对于已花费约 6.4 万元购买 FSD 的老车主，马斯克认可通过购车折扣或权益迁移提供补偿的思路，但具体方案和退款政策尚未公布。这意味着部分老车主可能需要更换新车，才能体验完整的新一代 FSD 功能。（来源：TechWeb） 一加推出 OnePlus Pad Go 2r…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e24afadbe9465645</guid>
-      <pubDate>Tue, 08 Dec 2026 20:41:07 +0800</pubDate>
-      <category>资讯·极客公园</category>
     </item>
   </channel>
 </rss>
