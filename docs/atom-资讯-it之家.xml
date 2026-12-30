@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://ikeng.github.io/model-egg-monitor/atom-资讯-it之家.xml</id>
   <title>赛博鸡蛋 · 资讯·IT之家</title>
-  <updated>2026-12-30T01:39:21+08:00</updated>
+  <updated>2026-12-30T16:54:02+08:00</updated>
   <subtitle>大模型厂商活动监控</subtitle>
   <link rel="self" href="https://ikeng.github.io/model-egg-monitor/atom-资讯-it之家.xml"/>
   <link rel="alternate" href="https://ikeng.github.io/model-egg-monitor/"/>
@@ -12,80 +12,42 @@
     <name>ai-egg-monitor</name>
   </author>
   <entry>
-    <id>tag:ai-egg-monitor,2026:activity:775676e9cd0c4476</id>
-    <title>Epic 喜加一：《岛屿生存者》游戏免费领取，限时 24 小时</title>
-    <updated>2026-12-30T01:39:01+08:00</updated>
-    <published>2026-12-30T01:39:01+08:00</published>
-    <link rel="alternate" href="https://www.ithome.com/1/049/438.htm"/>
+    <id>tag:ai-egg-monitor,2026:activity:8ddec8d471751316</id>
+    <title>消息称字节 Seedance 3.0 规模在视频生成模型中“前所未见”，并强化 Agent 能力</title>
+    <updated>2026-12-30T16:53:45+08:00</updated>
+    <published>2026-12-30T16:53:45+08:00</published>
+    <link rel="alternate" href="https://www.ithome.com/1/049/808.htm"/>
     <author><name>资讯·IT之家</name></author>
     <category term="资讯·IT之家"/>
-    <summary type="text">IT之家 12 月 30 日消息，Epic 今日送出的游戏是《岛屿生存者》（The Survivalists），支持中文。 一旦领取永久入库，限时 24 小时 。下一款免费游戏将于 12 月 31 日公布。 领取链接：《 岛屿生存者 》 据介绍，《岛屿生存者》以《脱逃者》的世界为舞台，是一款蕴藏各种冒险的求生沙盒游戏，玩家可与多达三名朋友一起在险恶绝境中进行探索、建造、制作物品，甚或是训练猴子。 …</summary>
+    <summary type="text">…入（ARR）在下半年一度接近 45 亿美元 （IT之家注：现汇率约合 300.7 亿元人民币） ，约为 6 月的两倍多，但目前已回落。 上半年，AI 漫剧制作公司即使签千万元的年度采购合同，也很难拿到折扣。到了八九月，火山销售开始主动谈 Seedance 2.0 的折扣。现在，一些无法用完年框约定额度的客户可以私下转售，自行寻找买家、讨论折扣，火山不提供官方折扣。 火山引擎相关负责人则表示，上述 Se…</summary>
     <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：Epic 喜加一：《岛屿生存者》游戏免费领取，限时 24 小时&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：IT之家 12 月 30 日消息，Epic 今日送出的游戏是《岛屿生存者》（The Survivalists），支持中文。 一旦领取永久入库，限时 24 小时 。下一款免费游戏将于 12 月 31 日公布。 领取链接：《 岛屿生存者 》 据介绍，《岛屿生存者》以《脱逃者》的世界为舞台，是一款蕴藏各种冒险的求生沙盒游戏，玩家可与多达三名朋友一起在险恶绝境中进行探索、建造、制作物品，甚或是训练猴子。 …&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：免费领取&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-30T01:39:01+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-30T01:39:01+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/049/438.htm&#34;&gt;https://www.ithome.com/1/049/438.htm&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:ai-egg-monitor,2026:activity:c6a6f081c324a587</id>
-    <title>漫威《复仇者联盟 5：毁灭之日》密钥延期，延长上映至 2027 年 2 月 15 日</title>
-    <updated>2026-12-30T01:39:01+08:00</updated>
-    <published>2026-12-30T01:39:01+08:00</published>
-    <link rel="alternate" href="https://www.ithome.com/1/049/431.htm"/>
-    <author><name>资讯·IT之家</name></author>
-    <category term="资讯·IT之家"/>
-    <summary type="text">…、佩德罗・帕斯卡、凡妮莎・柯比、汤姆・希德勒斯顿、安东尼・麦凯、塞巴斯蒂安・斯坦等人主演，北美上映日期（2026 年 12 月 18 日）晚于中国大陆。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：漫威《复仇者联盟 5：毁灭之日》密钥延期，延长上映至 2027 年 2 月 15 日&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…、佩德罗・帕斯卡、凡妮莎・柯比、汤姆・希德勒斯顿、安东尼・麦凯、塞巴斯蒂安・斯坦等人主演，北美上映日期（2026 年 12 月 18 日）晚于中国大陆。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：消息称字节 Seedance 3.0 规模在视频生成模型中“前所未见”，并强化 Agent 能力&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…入（ARR）在下半年一度接近 45 亿美元 （IT之家注：现汇率约合 300.7 亿元人民币） ，约为 6 月的两倍多，但目前已回落。 上半年，AI 漫剧制作公司即使签千万元的年度采购合同，也很难拿到折扣。到了八九月，火山销售开始主动谈 Seedance 2.0 的折扣。现在，一些无法用完年框约定额度的客户可以私下转售，自行寻找买家、讨论折扣，火山不提供官方折扣。 火山引擎相关负责人则表示，上述 Se…&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：折扣&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-30T01:39:01+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-30T01:39:01+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/049/431.htm&#34;&gt;https://www.ithome.com/1/049/431.htm&lt;/a&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-30T16:53:45+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-30T16:53:45+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/049/808.htm&#34;&gt;https://www.ithome.com/1/049/808.htm&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>tag:ai-egg-monitor,2026:activity:b80429814b88640c</id>
-    <title>Steam 新一周游戏销量榜公布：《流放之路 2》连冠全球，《双人成行》登顶国区</title>
-    <updated>2026-12-30T01:39:01+08:00</updated>
-    <published>2026-12-30T01:39:01+08:00</published>
-    <link rel="alternate" href="https://www.ithome.com/1/049/425.htm"/>
+    <id>tag:ai-egg-monitor,2026:activity:692696d6717d94bc</id>
+    <title>2027 年元旦档新片预售票房破亿</title>
+    <updated>2026-12-30T16:53:45+08:00</updated>
+    <published>2026-12-30T16:53:45+08:00</published>
+    <link rel="alternate" href="https://www.ithome.com/1/049/746.htm"/>
     <author><name>资讯·IT之家</name></author>
     <category term="资讯·IT之家"/>
-    <summary type="text">…，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 12 月 22 日 - 2026 年 12 月 29 日，无免费游戏），《流放之路 2》蝉联全球付费游戏榜首，国区榜单则由 -80% 折扣的《双人成行》登顶，《逃离塔科夫》本期在双榜均大幅攀升。 全球榜单： 《流放之路 2》 《EA SPORTS FC™ 27》 《艾尔登法环》 《使命召唤 ®：现代战争 ® 4》 《赛博朋克 2077》…</summary>
+    <summary type="text">…片涵盖喜剧、动作、爱情、历史、动画等多种题材类型，包括《无名之辈：意义非凡》《活久久》《见春天》《王俊凯“当・潮汐漫溢”演唱会》《林冲：风雪山神庙》等。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</summary>
     <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：Steam 新一周游戏销量榜公布：《流放之路 2》连冠全球，《双人成行》登顶国区&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 12 月 22 日 - 2026 年 12 月 29 日，无免费游戏），《流放之路 2》蝉联全球付费游戏榜首，国区榜单则由 -80% 折扣的《双人成行》登顶，《逃离塔科夫》本期在双榜均大幅攀升。 全球榜单： 《流放之路 2》 《EA SPORTS FC™ 27》 《艾尔登法环》 《使命召唤 ®：现代战争 ® 4》 《赛博朋克 2077》…&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：2027 年元旦档新片预售票房破亿&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…片涵盖喜剧、动作、爱情、历史、动画等多种题材类型，包括《无名之辈：意义非凡》《活久久》《见春天》《王俊凯“当・潮汐漫溢”演唱会》《林冲：风雪山神庙》等。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：折扣&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-30T01:39:01+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-30T01:39:01+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/049/425.htm&#34;&gt;https://www.ithome.com/1/049/425.htm&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:ai-egg-monitor,2026:activity:acecc348f249178b</id>
-    <title>Epic 喜加一：休闲动作游戏《Two Skateboards Driving Simulator》免费领</title>
-    <updated>2026-12-30T01:39:01+08:00</updated>
-    <published>2026-12-30T01:39:01+08:00</published>
-    <link rel="alternate" href="https://www.ithome.com/1/049/422.htm"/>
-    <author><name>资讯·IT之家</name></author>
-    <category term="资讯·IT之家"/>
-    <summary type="text">IT之家 12 月 29 日消息，由 Atomic Fabrik 开发并发行的休闲动作游戏《Two Skateboards Driving Simulator》现已在 Epic 游戏商城开放免费领取。 需要注意的是，本次限免并非 Epic 官方活动，而是由开发团队自行发起的特别促销，限免将于北京时间 2027 年 1 月 11 日上午 7 点结束，IT之家附游戏商品页（ https://stor…</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：Epic 喜加一：休闲动作游戏《Two Skateboards Driving Simulator》免费领&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：IT之家 12 月 29 日消息，由 Atomic Fabrik 开发并发行的休闲动作游戏《Two Skateboards Driving Simulator》现已在 Epic 游戏商城开放免费领取。 需要注意的是，本次限免并非 Epic 官方活动，而是由开发团队自行发起的特别促销，限免将于北京时间 2027 年 1 月 11 日上午 7 点结束，IT之家附游戏商品页（ https://stor…&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：免费领取&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-30T01:39:01+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-30T01:39:01+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/049/422.htm&#34;&gt;https://www.ithome.com/1/049/422.htm&lt;/a&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-30T16:53:45+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-30T16:53:45+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/049/746.htm&#34;&gt;https://www.ithome.com/1/049/746.htm&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:ai-egg-monitor,2026:activity:24ffb5ef67a86319</id>
@@ -107,6 +69,25 @@
 &lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/049/420.htm&#34;&gt;https://www.ithome.com/1/049/420.htm&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:ai-egg-monitor,2026:activity:775676e9cd0c4476</id>
+    <title>Epic 喜加一：《岛屿生存者》游戏免费领取，限时 24 小时</title>
+    <updated>2026-12-30T01:39:01+08:00</updated>
+    <published>2026-12-30T01:39:01+08:00</published>
+    <link rel="alternate" href="https://www.ithome.com/1/049/438.htm"/>
+    <author><name>资讯·IT之家</name></author>
+    <category term="资讯·IT之家"/>
+    <summary type="text">IT之家 12 月 30 日消息，Epic 今日送出的游戏是《岛屿生存者》（The Survivalists），支持中文。 一旦领取永久入库，限时 24 小时 。下一款免费游戏将于 12 月 31 日公布。 领取链接：《 岛屿生存者 》 据介绍，《岛屿生存者》以《脱逃者》的世界为舞台，是一款蕴藏各种冒险的求生沙盒游戏，玩家可与多达三名朋友一起在险恶绝境中进行探索、建造、制作物品，甚或是训练猴子。 …</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：Epic 喜加一：《岛屿生存者》游戏免费领取，限时 24 小时&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：IT之家 12 月 30 日消息，Epic 今日送出的游戏是《岛屿生存者》（The Survivalists），支持中文。 一旦领取永久入库，限时 24 小时 。下一款免费游戏将于 12 月 31 日公布。 领取链接：《 岛屿生存者 》 据介绍，《岛屿生存者》以《脱逃者》的世界为舞台，是一款蕴藏各种冒险的求生沙盒游戏，玩家可与多达三名朋友一起在险恶绝境中进行探索、建造、制作物品，甚或是训练猴子。 …&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：免费领取&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-30T01:39:01+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-30T01:39:01+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/049/438.htm&#34;&gt;https://www.ithome.com/1/049/438.htm&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:ai-egg-monitor,2026:activity:7c6d3f7f06d14b1f</id>
     <title>Epic 喜加一：原价 9 元恐怖游戏《Together After Dark》再度免费领</title>
     <updated>2026-12-30T01:39:01+08:00</updated>
@@ -124,6 +105,63 @@
 &lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-30T01:39:01+08:00&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-30T01:39:01+08:00&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/049/418.htm&#34;&gt;https://www.ithome.com/1/049/418.htm&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai-egg-monitor,2026:activity:acecc348f249178b</id>
+    <title>Epic 喜加一：休闲动作游戏《Two Skateboards Driving Simulator》免费领</title>
+    <updated>2026-12-30T01:39:01+08:00</updated>
+    <published>2026-12-30T01:39:01+08:00</published>
+    <link rel="alternate" href="https://www.ithome.com/1/049/422.htm"/>
+    <author><name>资讯·IT之家</name></author>
+    <category term="资讯·IT之家"/>
+    <summary type="text">IT之家 12 月 29 日消息，由 Atomic Fabrik 开发并发行的休闲动作游戏《Two Skateboards Driving Simulator》现已在 Epic 游戏商城开放免费领取。 需要注意的是，本次限免并非 Epic 官方活动，而是由开发团队自行发起的特别促销，限免将于北京时间 2027 年 1 月 11 日上午 7 点结束，IT之家附游戏商品页（ https://stor…</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：Epic 喜加一：休闲动作游戏《Two Skateboards Driving Simulator》免费领&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：IT之家 12 月 29 日消息，由 Atomic Fabrik 开发并发行的休闲动作游戏《Two Skateboards Driving Simulator》现已在 Epic 游戏商城开放免费领取。 需要注意的是，本次限免并非 Epic 官方活动，而是由开发团队自行发起的特别促销，限免将于北京时间 2027 年 1 月 11 日上午 7 点结束，IT之家附游戏商品页（ https://stor…&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：免费领取&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-30T01:39:01+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-30T01:39:01+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/049/422.htm&#34;&gt;https://www.ithome.com/1/049/422.htm&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai-egg-monitor,2026:activity:b80429814b88640c</id>
+    <title>Steam 新一周游戏销量榜公布：《流放之路 2》连冠全球，《双人成行》登顶国区</title>
+    <updated>2026-12-30T01:39:01+08:00</updated>
+    <published>2026-12-30T01:39:01+08:00</published>
+    <link rel="alternate" href="https://www.ithome.com/1/049/425.htm"/>
+    <author><name>资讯·IT之家</name></author>
+    <category term="资讯·IT之家"/>
+    <summary type="text">…，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 12 月 22 日 - 2026 年 12 月 29 日，无免费游戏），《流放之路 2》蝉联全球付费游戏榜首，国区榜单则由 -80% 折扣的《双人成行》登顶，《逃离塔科夫》本期在双榜均大幅攀升。 全球榜单： 《流放之路 2》 《EA SPORTS FC™ 27》 《艾尔登法环》 《使命召唤 ®：现代战争 ® 4》 《赛博朋克 2077》…</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：Steam 新一周游戏销量榜公布：《流放之路 2》连冠全球，《双人成行》登顶国区&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 12 月 22 日 - 2026 年 12 月 29 日，无免费游戏），《流放之路 2》蝉联全球付费游戏榜首，国区榜单则由 -80% 折扣的《双人成行》登顶，《逃离塔科夫》本期在双榜均大幅攀升。 全球榜单： 《流放之路 2》 《EA SPORTS FC™ 27》 《艾尔登法环》 《使命召唤 ®：现代战争 ® 4》 《赛博朋克 2077》…&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：折扣&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-30T01:39:01+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-30T01:39:01+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/049/425.htm&#34;&gt;https://www.ithome.com/1/049/425.htm&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai-egg-monitor,2026:activity:c6a6f081c324a587</id>
+    <title>漫威《复仇者联盟 5：毁灭之日》密钥延期，延长上映至 2027 年 2 月 15 日</title>
+    <updated>2026-12-30T01:39:01+08:00</updated>
+    <published>2026-12-30T01:39:01+08:00</published>
+    <link rel="alternate" href="https://www.ithome.com/1/049/431.htm"/>
+    <author><name>资讯·IT之家</name></author>
+    <category term="资讯·IT之家"/>
+    <summary type="text">…、佩德罗・帕斯卡、凡妮莎・柯比、汤姆・希德勒斯顿、安东尼・麦凯、塞巴斯蒂安・斯坦等人主演，北美上映日期（2026 年 12 月 18 日）晚于中国大陆。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：漫威《复仇者联盟 5：毁灭之日》密钥延期，延长上映至 2027 年 2 月 15 日&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…、佩德罗・帕斯卡、凡妮莎・柯比、汤姆・希德勒斯顿、安东尼・麦凯、塞巴斯蒂安・斯坦等人主演，北美上映日期（2026 年 12 月 18 日）晚于中国大陆。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：折扣&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-30T01:39:01+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-30T01:39:01+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/049/431.htm&#34;&gt;https://www.ithome.com/1/049/431.htm&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:ai-egg-monitor,2026:activity:9273c2751c78dfc7</id>
@@ -1872,43 +1910,5 @@
 &lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-11-07T01:04:42+08:00&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-11-07T01:04:42+08:00&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/023/559.htm&#34;&gt;https://www.ithome.com/1/023/559.htm&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:ai-egg-monitor,2026:activity:5dd81f66fecbd730</id>
-    <title>电影《愤怒的小鸟 3》确认引进中国内地，上映时间未定</title>
-    <updated>2026-11-06T16:49:47+08:00</updated>
-    <published>2026-11-06T16:49:47+08:00</published>
-    <link rel="alternate" href="https://www.ithome.com/1/023/372.htm"/>
-    <author><name>资讯·IT之家</name></author>
-    <category term="资讯·IT之家"/>
-    <summary type="text">…还包括艾玛 · 迈尔斯（《星期三》）、沃克 · 斯科贝尔（《波西 · 杰克逊与奥林匹亚众神》）、柯柯 · 帕尔莫、莉莉 · 詹姆斯、蒂姆 · 罗宾逊等。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：电影《愤怒的小鸟 3》确认引进中国内地，上映时间未定&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…还包括艾玛 · 迈尔斯（《星期三》）、沃克 · 斯科贝尔（《波西 · 杰克逊与奥林匹亚众神》）、柯柯 · 帕尔莫、莉莉 · 詹姆斯、蒂姆 · 罗宾逊等。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：折扣&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-11-06T16:49:47+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-11-06T16:49:47+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/023/372.htm&#34;&gt;https://www.ithome.com/1/023/372.htm&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:ai-egg-monitor,2026:activity:19ea1e61092963d1</id>
-    <title>Epic 喜加一：《浮游世界》游戏免费领取</title>
-    <updated>2026-11-06T01:48:20+08:00</updated>
-    <published>2026-11-06T01:48:20+08:00</published>
-    <link rel="alternate" href="https://www.ithome.com/1/023/023.htm"/>
-    <author><name>资讯·IT之家</name></author>
-    <category term="资讯·IT之家"/>
-    <summary type="text">IT之家 11 月 6 日消息，Epic 本周送出的游戏是《浮游世界》，下周送出的游戏是《斗阵骑士 Knightica》。 领取链接： 《浮游世界》 IT之家附《浮游世界》游戏简介： 这是一款漂浮垃圾城生存游戏！从海洋表面尽可能搜集珍贵的垃圾，发展你的城市，同时努力在这个色彩斑斓的后末日世界中生存下去。 本作最初发售于 2025 年 12 月 5 日， Steam 售价 80 元 。游戏兼容 XB…</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：Epic 喜加一：《浮游世界》游戏免费领取&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：IT之家 11 月 6 日消息，Epic 本周送出的游戏是《浮游世界》，下周送出的游戏是《斗阵骑士 Knightica》。 领取链接： 《浮游世界》 IT之家附《浮游世界》游戏简介： 这是一款漂浮垃圾城生存游戏！从海洋表面尽可能搜集珍贵的垃圾，发展你的城市，同时努力在这个色彩斑斓的后末日世界中生存下去。 本作最初发售于 2025 年 12 月 5 日， Steam 售价 80 元 。游戏兼容 XB…&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：免费领取&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-11-06T01:48:20+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-11-06T01:48:20+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/023/023.htm&#34;&gt;https://www.ithome.com/1/023/023.htm&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

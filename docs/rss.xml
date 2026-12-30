@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:39:21 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:54:02 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -352,6 +352,54 @@
       <category>Replicate</category>
     </item>
     <item>
+      <title>消息称字节 Seedance 3.0 规模在视频生成模型中“前所未见”，并强化 Agent 能力</title>
+      <link>https://www.ithome.com/1/049/808.htm</link>
+      <description>…入（ARR）在下半年一度接近 45 亿美元 （IT之家注：现汇率约合 300.7 亿元人民币） ，约为 6 月的两倍多，但目前已回落。 上半年，AI 漫剧制作公司即使签千万元的年度采购合同，也很难拿到折扣。到了八九月，火山销售开始主动谈 Seedance 2.0 的折扣。现在，一些无法用完年框约定额度的客户可以私下转售，自行寻找买家、讨论折扣，火山不提供官方折扣。 火山引擎相关负责人则表示，上述 Se…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:8ddec8d471751316</guid>
+      <pubDate>Wed, 30 Dec 2026 16:53:45 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>2027 年元旦档新片预售票房破亿</title>
+      <link>https://www.ithome.com/1/049/746.htm</link>
+      <description>…片涵盖喜剧、动作、爱情、历史、动画等多种题材类型，包括《无名之辈：意义非凡》《活久久》《见春天》《王俊凯“当・潮汐漫溢”演唱会》《林冲：风雪山神庙》等。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:692696d6717d94bc</guid>
+      <pubDate>Wed, 30 Dec 2026 16:53:45 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
+      <title>Google 遭攻击，Carbon 等模型数据被盗；传 SpaceX 要布局「月链」卫星；腾讯推个人 AI 助手「小元」</title>
+      <link>http://www.geekpark.net/news/376122</link>
+      <description>…个人 AI 助手「小元」已于 12 月 25 日上架苹果 App Store，支持 iPhone、iPad 免费下载。安卓版本于 12 月 29 日上架小米、华为、vivo 等各大应用商店，但目前仍需邀请码才能进入。 与腾讯元宝不同，「小元」定位为能够处理实际任务的 AI 个人助手，除聊天、提供建议外，还可帮助用户处理衣食住行中的各类事务。 餐饮和购物方面，小元支持查找餐厅、预订座位、点外卖，也可筛选商…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:ce5dab6a94c47918</guid>
+      <pubDate>Wed, 30 Dec 2026 16:53:45 +0800</pubDate>
+      <category>资讯·极客公园</category>
+    </item>
+    <item>
+      <title>企业级 Agent 为什么正在批量死亡？</title>
+      <link>http://www.geekpark.net/news/376088</link>
+      <description>…场景。 然后基于场景目标，引擎会自动从运行日志中定位反复出现的失败模式，并完成问题归因：是提示词边界模糊导致工具调用错误，还是 Skill 覆盖范围不足导致特定场景无法命中。例如客服场景下，若「退款后优惠券退回」类问题反复出现回答偏差，引擎会将其归因至对应 Skill 的触发条件描述不完整。 之后是优化方案的生成与验证。引擎会构建一棵优化候选树，在提示词措辞、Skill 描述、记忆策略等多个维度生成不同…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:42020a83dd0189e3</guid>
+      <pubDate>Wed, 30 Dec 2026 16:53:45 +0800</pubDate>
+      <category>资讯·极客公园</category>
+    </item>
+    <item>
+      <title>DeepSeek 或将首次向普通用户收费；首款「纯血豆包车型」开卖，预售 25 万元起；Meta 推 Muse Network，家人同事智能体互通｜极客早知道</title>
+      <link>http://www.geekpark.net/news/375738</link>
+      <description>…12 月 21 日消息，DeepSeek 即将在网页和 App 端推出付费功能。不同于主流 AI 助手普遍采用的订阅制， DeepSeek 选择了按量计费 。 网页和 App 端默认免费 。用户用完免费额度后，可自行开启付费功能，在免费和付费模式之间切换。收费标准参考 DeepSeek API 的价格。付费用户后续还可获得其他权益。 这将是 DeepSeek 成立以来， 首次向网页和 App 端的普通用…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:063aee4b47ccbf29</guid>
+      <pubDate>Wed, 30 Dec 2026 16:53:45 +0800</pubDate>
+      <category>资讯·极客公园</category>
+    </item>
+    <item>
+      <title>Steam 喜加一：多人派对游戏《果冻碰碰乐》下架前免费领</title>
+      <link>https://www.ithome.com/1/049/420.htm</link>
+      <description>…12 月 29 日消息，开发团队 JellyPangPang 宣布旗下多人派对游戏《果冻碰碰乐（Pop! JellyPangPang）》将从 2027 年 1 月 5 日起下架，玩家可以在游戏下架前免费领取，IT之家附 Steam 商品页（ https://store.steampowered.com/app/5396440/%E6%9E%9C%E5%86%BB%E7%A2%B0%E7%A2%B0%E4…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:24ffb5ef67a86319</guid>
+      <pubDate>Wed, 30 Dec 2026 01:39:01 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
       <title>Epic 喜加一：《岛屿生存者》游戏免费领取，限时 24 小时</title>
       <link>https://www.ithome.com/1/049/438.htm</link>
       <description>IT之家 12 月 30 日消息，Epic 今日送出的游戏是《岛屿生存者》（The Survivalists），支持中文。 一旦领取永久入库，限时 24 小时 。下一款免费游戏将于 12 月 31 日公布。 领取链接：《 岛屿生存者 》 据介绍，《岛屿生存者》以《脱逃者》的世界为舞台，是一款蕴藏各种冒险的求生沙盒游戏，玩家可与多达三名朋友一起在险恶绝境中进行探索、建造、制作物品，甚或是训练猴子。 …</description>
@@ -360,18 +408,10 @@
       <category>资讯·IT之家</category>
     </item>
     <item>
-      <title>漫威《复仇者联盟 5：毁灭之日》密钥延期，延长上映至 2027 年 2 月 15 日</title>
-      <link>https://www.ithome.com/1/049/431.htm</link>
-      <description>…、佩德罗・帕斯卡、凡妮莎・柯比、汤姆・希德勒斯顿、安东尼・麦凯、塞巴斯蒂安・斯坦等人主演，北美上映日期（2026 年 12 月 18 日）晚于中国大陆。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c6a6f081c324a587</guid>
-      <pubDate>Wed, 30 Dec 2026 01:39:01 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>Steam 新一周游戏销量榜公布：《流放之路 2》连冠全球，《双人成行》登顶国区</title>
-      <link>https://www.ithome.com/1/049/425.htm</link>
-      <description>…，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 12 月 22 日 - 2026 年 12 月 29 日，无免费游戏），《流放之路 2》蝉联全球付费游戏榜首，国区榜单则由 -80% 折扣的《双人成行》登顶，《逃离塔科夫》本期在双榜均大幅攀升。 全球榜单： 《流放之路 2》 《EA SPORTS FC™ 27》 《艾尔登法环》 《使命召唤 ®：现代战争 ® 4》 《赛博朋克 2077》…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:b80429814b88640c</guid>
+      <title>Epic 喜加一：原价 9 元恐怖游戏《Together After Dark》再度免费领</title>
+      <link>https://www.ithome.com/1/049/418.htm</link>
+      <description>IT之家 12 月 29 日消息，开发商 ALMNHALI 旗下心理恐怖游戏《Together After Dark》在 Epic 游戏商城再度开启限时免费“喜加一”领取活动，活动将持续至北京时间明年 1 月 2 日，游戏在国区定价为 9 元，IT之家附游戏商品页（ https://store.epicgames.com/p/together-after…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:7c6d3f7f06d14b1f</guid>
       <pubDate>Wed, 30 Dec 2026 01:39:01 +0800</pubDate>
       <category>资讯·IT之家</category>
     </item>
@@ -384,18 +424,18 @@
       <category>资讯·IT之家</category>
     </item>
     <item>
-      <title>Steam 喜加一：多人派对游戏《果冻碰碰乐》下架前免费领</title>
-      <link>https://www.ithome.com/1/049/420.htm</link>
-      <description>…12 月 29 日消息，开发团队 JellyPangPang 宣布旗下多人派对游戏《果冻碰碰乐（Pop! JellyPangPang）》将从 2027 年 1 月 5 日起下架，玩家可以在游戏下架前免费领取，IT之家附 Steam 商品页（ https://store.steampowered.com/app/5396440/%E6%9E%9C%E5%86%BB%E7%A2%B0%E7%A2%B0%E4…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:24ffb5ef67a86319</guid>
+      <title>Steam 新一周游戏销量榜公布：《流放之路 2》连冠全球，《双人成行》登顶国区</title>
+      <link>https://www.ithome.com/1/049/425.htm</link>
+      <description>…，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 12 月 22 日 - 2026 年 12 月 29 日，无免费游戏），《流放之路 2》蝉联全球付费游戏榜首，国区榜单则由 -80% 折扣的《双人成行》登顶，《逃离塔科夫》本期在双榜均大幅攀升。 全球榜单： 《流放之路 2》 《EA SPORTS FC™ 27》 《艾尔登法环》 《使命召唤 ®：现代战争 ® 4》 《赛博朋克 2077》…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:b80429814b88640c</guid>
       <pubDate>Wed, 30 Dec 2026 01:39:01 +0800</pubDate>
       <category>资讯·IT之家</category>
     </item>
     <item>
-      <title>Epic 喜加一：原价 9 元恐怖游戏《Together After Dark》再度免费领</title>
-      <link>https://www.ithome.com/1/049/418.htm</link>
-      <description>IT之家 12 月 29 日消息，开发商 ALMNHALI 旗下心理恐怖游戏《Together After Dark》在 Epic 游戏商城再度开启限时免费“喜加一”领取活动，活动将持续至北京时间明年 1 月 2 日，游戏在国区定价为 9 元，IT之家附游戏商品页（ https://store.epicgames.com/p/together-after…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:7c6d3f7f06d14b1f</guid>
+      <title>漫威《复仇者联盟 5：毁灭之日》密钥延期，延长上映至 2027 年 2 月 15 日</title>
+      <link>https://www.ithome.com/1/049/431.htm</link>
+      <description>…、佩德罗・帕斯卡、凡妮莎・柯比、汤姆・希德勒斯顿、安东尼・麦凯、塞巴斯蒂安・斯坦等人主演，北美上映日期（2026 年 12 月 18 日）晚于中国大陆。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c6a6f081c324a587</guid>
       <pubDate>Wed, 30 Dec 2026 01:39:01 +0800</pubDate>
       <category>资讯·IT之家</category>
     </item>
@@ -766,46 +806,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1dd0a431035a77ad</guid>
       <pubDate>Thu, 17 Dec 2026 15:57:51 +0800</pubDate>
       <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>豆包手机“撤退”，华为星芒降价：AI手机正在打一场反向战争？</title>
-      <link>https://www.tmtpost.com/8242037.html</link>
-      <description>今天看似退一步，实则是在找一条能走远的路。</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:c517e37901542df2</guid>
-      <pubDate>Wed, 16 Dec 2026 21:03:19 +0800</pubDate>
-      <category>资讯·钛媒体</category>
-    </item>
-    <item>
-      <title>漫威新片《复仇者联盟 5：毁灭之日》豆瓣开分 6.3，暂列系列最低</title>
-      <link>https://www.ithome.com/1/043/091.htm</link>
-      <description>…德罗・帕斯卡、凡妮莎・柯比、汤姆・希德勒斯顿、安东尼・麦凯、塞巴斯蒂安・斯坦等人主演，将于 2026 年 12 月 18 日北美上映，中国大陆更早一些。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:d0edbf85e60a9f38</guid>
-      <pubDate>Wed, 16 Dec 2026 21:03:19 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>腾讯混元大模型 混元生文计费概述</title>
-      <link>https://cloud.tencent.com/document/product/1729/97731</link>
-      <description>…讯混元大模型 &gt; 购买指南 &gt; 混元生文计费概述 最近更新时间： 2026-06-26 10:56:00 微信扫一扫 QQ 新浪微博 复制链接 链接复制成功 我的收藏 本页目录： 计费方式 开通方式 免费额度 混元生文价格说明 token 后付费 计费与结算方式 费用计算示例 后付费 注意： 为进一步提升大模型服务体验，腾讯混元大模型相关功能将逐步迁移至 TokenHub 。迁移后，原平台将不再新增模…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1918e08679b03d3d</guid>
-      <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
-      <category>腾讯混元</category>
-    </item>
-    <item>
-      <title>漫威电影《复仇者联盟 5》今日上映：预售破 3 亿，口碑两极分化</title>
-      <link>https://www.ithome.com/1/042/514.htm</link>
-      <description>…MCU 现在需要的那种雄心勃勃的赌注”。 面对首波影评的争议，回归执导的罗素兄弟表示争议“全在预料之内”，并明确不会因为舆论改动《秘密战争》的剧本方向。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:7273c4372eb58827</guid>
-      <pubDate>Wed, 16 Dec 2026 05:03:33 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>API限时免费！模思智能升级全双工实时交互系统MOSS-Live 1.1</title>
-      <link>https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html</link>
-      <description>…，实时传入音视频并接收语音和文本。开发者还可管理对话记录，为长时间在线的设备配置待机和唤醒条件。 在 API 定价策略上，模思智能宣布， 12 月 14 日至 20 日，开发者可免费调用 MOSS-Live 1.1 API 。 此外，模思智能 MOSS 还计划推出面向开发者的月度 Token Plan ，进一步降低开发者的长期使用成本。（雷峰网） MOSS-Live 官网体验入口：…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:bb306ab9fc3419b6</guid>
-      <pubDate>Wed, 16 Dec 2026 05:03:33 +0800</pubDate>
-      <category>资讯·雷锋网</category>
     </item>
   </channel>
 </rss>
