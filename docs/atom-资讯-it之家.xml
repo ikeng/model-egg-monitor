@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://ikeng.github.io/model-egg-monitor/atom-资讯-it之家.xml</id>
   <title>赛博鸡蛋 · 资讯·IT之家</title>
-  <updated>2026-12-31T01:26:09+08:00</updated>
+  <updated>2026-12-31T16:51:52+08:00</updated>
   <subtitle>大模型厂商活动监控</subtitle>
   <link rel="self" href="https://ikeng.github.io/model-egg-monitor/atom-资讯-it之家.xml"/>
   <link rel="alternate" href="https://ikeng.github.io/model-egg-monitor/"/>
@@ -11,25 +11,6 @@
   <author>
     <name>ai-egg-monitor</name>
   </author>
-  <entry>
-    <id>tag:ai-egg-monitor,2026:activity:4c5ee9115c33a57a</id>
-    <title>腾讯宣布游戏《矩阵：零日危机》2027 年 3 月 2 日在中国大陆停运</title>
-    <updated>2026-12-31T01:25:13+08:00</updated>
-    <published>2026-12-31T01:25:13+08:00</published>
-    <link rel="alternate" href="https://www.ithome.com/1/050/056.htm"/>
-    <author><name>资讯·IT之家</name></author>
-    <category term="资讯·IT之家"/>
-    <summary type="text">…，即小数点进位 +1；例如，用户账户余额为 60000，则他可以领取的礼包为 2 个（1.2 升级为 2）价值 500 元的礼包。 备注：游戏内的代币指的是通过付费途径获得，未消耗的代币。不包含游戏内免费领取的代币。 相关阅读： 《 腾讯游戏〈矩阵：零日危机〉开启全球预约，全新实机视频发布 》 《 肉鸽刷宝射击 PVE 新游〈矩阵：零日危机〉2025 年 7 月 30 日正式上线 》</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：腾讯宣布游戏《矩阵：零日危机》2027 年 3 月 2 日在中国大陆停运&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…，即小数点进位 +1；例如，用户账户余额为 60000，则他可以领取的礼包为 2 个（1.2 升级为 2）价值 500 元的礼包。 备注：游戏内的代币指的是通过付费途径获得，未消耗的代币。不包含游戏内免费领取的代币。 相关阅读： 《 腾讯游戏〈矩阵：零日危机〉开启全球预约，全新实机视频发布 》 《 肉鸽刷宝射击 PVE 新游〈矩阵：零日危机〉2025 年 7 月 30 日正式上线 》&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：免费领取&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-31T01:25:13+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-31T01:25:13+08:00&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/050/056.htm&#34;&gt;https://www.ithome.com/1/050/056.htm&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
   <entry>
     <id>tag:ai-egg-monitor,2026:activity:1f7d8d9f50ffe871</id>
     <title>京东外卖坚决拥护《外卖平台补贴行为规范十条》：抵制“内卷式”竞争，保障商户与骑手权益</title>
@@ -48,6 +29,25 @@
 &lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-31T01:25:13+08:00&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-31T01:25:13+08:00&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/050/023.htm&#34;&gt;https://www.ithome.com/1/050/023.htm&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:ai-egg-monitor,2026:activity:4c5ee9115c33a57a</id>
+    <title>腾讯宣布游戏《矩阵：零日危机》2027 年 3 月 2 日在中国大陆停运</title>
+    <updated>2026-12-31T01:25:13+08:00</updated>
+    <published>2026-12-31T01:25:13+08:00</published>
+    <link rel="alternate" href="https://www.ithome.com/1/050/056.htm"/>
+    <author><name>资讯·IT之家</name></author>
+    <category term="资讯·IT之家"/>
+    <summary type="text">…，即小数点进位 +1；例如，用户账户余额为 60000，则他可以领取的礼包为 2 个（1.2 升级为 2）价值 500 元的礼包。 备注：游戏内的代币指的是通过付费途径获得，未消耗的代币。不包含游戏内免费领取的代币。 相关阅读： 《 腾讯游戏〈矩阵：零日危机〉开启全球预约，全新实机视频发布 》 《 肉鸽刷宝射击 PVE 新游〈矩阵：零日危机〉2025 年 7 月 30 日正式上线 》</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;厂商&lt;/strong&gt;：资讯·IT之家&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;标题&lt;/strong&gt;：腾讯宣布游戏《矩阵：零日危机》2027 年 3 月 2 日在中国大陆停运&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;福利摘要&lt;/strong&gt;：…，即小数点进位 +1；例如，用户账户余额为 60000，则他可以领取的礼包为 2 个（1.2 升级为 2）价值 500 元的礼包。 备注：游戏内的代币指的是通过付费途径获得，未消耗的代币。不包含游戏内免费领取的代币。 相关阅读： 《 腾讯游戏〈矩阵：零日危机〉开启全球预约，全新实机视频发布 》 《 肉鸽刷宝射击 PVE 新游〈矩阵：零日危机〉2025 年 7 月 30 日正式上线 》&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;需登录&lt;/strong&gt;：否&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;来源类型&lt;/strong&gt;：rss&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;命中关键词&lt;/strong&gt;：免费领取&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;首次发现&lt;/strong&gt;：2026-12-31T01:25:13+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;最后更新&lt;/strong&gt;：2026-12-31T01:25:13+08:00&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;原始链接&lt;/strong&gt;：&lt;a href=&#34;https://www.ithome.com/1/050/056.htm&#34;&gt;https://www.ithome.com/1/050/056.htm&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:ai-egg-monitor,2026:activity:692696d6717d94bc</id>

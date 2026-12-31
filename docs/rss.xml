@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:26:09 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:51:52 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -192,6 +192,14 @@
       <category>Ollama</category>
     </item>
     <item>
+      <title>From first sign</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/</link>
+      <description>…See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and the self-paced workshop.</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:711c7ae90d9eb258</guid>
+      <pubDate>Thu, 31 Dec 2026 01:25:13 +0800</pubDate>
+      <category>AWS Bedrock</category>
+    </item>
+    <item>
       <title>Plans and Pricing | Devin</title>
       <link>https://windsurf.com/pricing</link>
       <description>…Teams Access to Devin Bots Share and collaborate with multiplayer sessions 2 concurrent sessions in Free mode per user SAML/OIDC SSO Cost controls with 3 usage tiers Centralized billing Slack channel supp…</description>
@@ -368,26 +376,18 @@
       <category>Replicate</category>
     </item>
     <item>
-      <title>From first sign</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/</link>
-      <description>…See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and the self-paced workshop.</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:711c7ae90d9eb258</guid>
+      <title>京东外卖坚决拥护《外卖平台补贴行为规范十条》：抵制“内卷式”竞争，保障商户与骑手权益</title>
+      <link>https://www.ithome.com/1/050/023.htm</link>
+      <description>…得强制商家骑手承担补贴成本，市场监管总局发布外卖平台补贴行为规范十条 》 《 维护商家自主经营权，京沪市场监管部门联合约谈美团外卖、淘宝闪购、京东外卖 》 IT 之家小伙伴记得用 最会买点外卖 ，享受折扣价的同时还可以获得返利，单单都能省钱！</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1f7d8d9f50ffe871</guid>
       <pubDate>Thu, 31 Dec 2026 01:25:13 +0800</pubDate>
-      <category>AWS Bedrock</category>
+      <category>资讯·IT之家</category>
     </item>
     <item>
       <title>腾讯宣布游戏《矩阵：零日危机》2027 年 3 月 2 日在中国大陆停运</title>
       <link>https://www.ithome.com/1/050/056.htm</link>
       <description>…，即小数点进位 +1；例如，用户账户余额为 60000，则他可以领取的礼包为 2 个（1.2 升级为 2）价值 500 元的礼包。 备注：游戏内的代币指的是通过付费途径获得，未消耗的代币。不包含游戏内免费领取的代币。 相关阅读： 《 腾讯游戏〈矩阵：零日危机〉开启全球预约，全新实机视频发布 》 《 肉鸽刷宝射击 PVE 新游〈矩阵：零日危机〉2025 年 7 月 30 日正式上线 》</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:4c5ee9115c33a57a</guid>
-      <pubDate>Thu, 31 Dec 2026 01:25:13 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>京东外卖坚决拥护《外卖平台补贴行为规范十条》：抵制“内卷式”竞争，保障商户与骑手权益</title>
-      <link>https://www.ithome.com/1/050/023.htm</link>
-      <description>…得强制商家骑手承担补贴成本，市场监管总局发布外卖平台补贴行为规范十条 》 《 维护商家自主经营权，京沪市场监管部门联合约谈美团外卖、淘宝闪购、京东外卖 》 IT 之家小伙伴记得用 最会买点外卖 ，享受折扣价的同时还可以获得返利，单单都能省钱！</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:1f7d8d9f50ffe871</guid>
       <pubDate>Thu, 31 Dec 2026 01:25:13 +0800</pubDate>
       <category>资讯·IT之家</category>
     </item>
