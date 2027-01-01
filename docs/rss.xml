@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 01:39:52 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:08:33 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -166,6 +166,14 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:573469f2620924c1</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Modal</category>
+    </item>
+    <item>
+      <title>模型价格</title>
+      <link>https://www.volcengine.com/docs/82379/1099320</link>
+      <description>…05 ​ P ≤ 2.61M：0.13 ​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ Doubao-Seedream-5.0-pro ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
+      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
+      <category>火山方舟·豆包</category>
     </item>
     <item>
       <title>Plans &amp; pricing</title>
@@ -368,20 +376,20 @@
       <category>Replicate</category>
     </item>
     <item>
+      <title>2027 元旦当日票房突破 1 亿，《沙丘 3》《复联 5》电影领跑</title>
+      <link>https://www.ithome.com/1/050/767.htm</link>
+      <description>…后续微博中指出， 2027 年元旦档新片总票房（含点映及预售）突破 3 亿 ，影片《无名之辈：意义非凡》领跑元旦档新片票房榜。IT之家附上相关截图如下： IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:e55af01d356317e1</guid>
+      <pubDate>Fri, 01 Jan 2027 17:07:50 +0800</pubDate>
+      <category>资讯·IT之家</category>
+    </item>
+    <item>
       <title>科幻电影《沙丘 3》豆瓣开分 7.4 为系列最低：IMDb 当前 7.7 分，全球票房超 3.5 亿美元</title>
       <link>https://www.ithome.com/1/050/661.htm</link>
       <description>…：现汇率约合 23.8 亿元人民币） 。 作为参照，系列前两部全球票房分别为 4.23 亿美元和 7.31 亿美元，第三部目前的开局节奏明显慢于第二部。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:09774b8149206066</guid>
       <pubDate>Fri, 01 Jan 2027 01:39:16 +0800</pubDate>
       <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>模型价格</title>
-      <link>https://www.volcengine.com/docs/82379/1099320</link>
-      <description>…05 ​ P ≤ 2.61M：0.13 ​ 2.61M &lt; P ≤ 4.63M：0.23 ​ 4.63M &lt; P ≤ 8.30M：0.52 ​ Doubao-Seedream-5.0-pro ​ 首张免费 ​ 第 2 张起：0.02 ​ 单图生成场景： ​ P ≤ 2.61M：0.30 ​ P &gt; 2.61M：0.60 ​ 图层拆分场景： ​ P ≤ 2.61M：0.15 ​ P &gt; 2.61M：0.…</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:5a3bf1dbeef1091c</guid>
-      <pubDate>Mon, 23 Nov 2026 18:06:12 +0800</pubDate>
-      <category>火山方舟·豆包</category>
     </item>
     <item>
       <title>京东外卖坚决拥护《外卖平台补贴行为规范十条》：抵制“内卷式”竞争，保障商户与骑手权益</title>
@@ -797,14 +805,6 @@
       <description>…术贯穿银行基础设施的各个环节，因此软件和硬件都要随之调整。 摩根大通研究量子计算、为应对量子计算做准备已有数年。CFO 杰里米 · 巴纳姆上周在高盛金融服务大会上强调，摩根大通在网络安全防范方面绝不打折扣。 在他看来，即便没有量子计算机，一些强度较低的加密算法也可能被破解，AI 的进步又让人们对加密技术的安全性产生了新的疑问。 转向后量子密码技术难免会占用部分原本可以投入新产品和服务研发的资源，但摩根…</description>
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:ddbf313dee2e3d34</guid>
       <pubDate>Fri, 18 Dec 2026 15:37:08 +0800</pubDate>
-      <category>资讯·IT之家</category>
-    </item>
-    <item>
-      <title>豆瓣评分跌破 6.0 后，漫威《复仇者联盟 5》最新预测票房降至 12.29 亿</title>
-      <link>https://www.ithome.com/1/043/777.htm</link>
-      <description>…5》最新预测票房已降至 12.29 亿 。 作为参考，在 12 月 15 日《复仇者联盟 5》上映前夕， 灯塔专业版预测本片票房将达 24.08 亿 。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:3893558bebaab5b5</guid>
-      <pubDate>Fri, 18 Dec 2026 00:12:10 +0800</pubDate>
       <category>资讯·IT之家</category>
     </item>
   </channel>
