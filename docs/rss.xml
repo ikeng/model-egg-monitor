@@ -5,7 +5,7 @@
     <link>https://ikeng.github.io/model-egg-monitor/</link>
     <description>每日两次监控大模型厂商活动，提供 Atom / JSON Feed 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 16:43:30 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 03 Jan 2027 00:44:34 +0800</lastBuildDate>
     <generator>ai-egg-monitor</generator>
     <item>
       <title>大模型 API 价格方案</title>
@@ -22,6 +22,14 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:087dcc668c4c8c76</guid>
       <pubDate>Thu, 08 Oct 2026 18:27:38 +0800</pubDate>
       <category>Together AI</category>
+    </item>
+    <item>
+      <title>苹果 iPhone 18 标准版曝光；华强北二手 DDR4 内存价格跳水；马斯克称 Grok 5 正在高速进化｜极客早知道</title>
+      <link>http://www.geekpark.net/news/376246</link>
+      <description>…已接近腰斩。 全新内存同样出现价格松动，金士顿 16GB DDR4 内存价格在两周内下跌近 30%，1TB 固态硬盘价格跌幅也超过 20%。 不过，二手内存价格大幅下跌，并不意味着整个内存市场已经迎来降价拐点。目前部分产品价格仍是去年低点的数倍，而存储芯片原厂也在继续向服务器内存及 HBM 高带宽内存倾斜产能。（来源：cnBeta）</description>
+      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:08f0feedefe905d4</guid>
+      <pubDate>Sat, 02 Jan 2027 16:43:08 +0800</pubDate>
+      <category>资讯·极客公园</category>
     </item>
     <item>
       <title>Plans for GitHub Copilot</title>
@@ -366,14 +374,6 @@
       <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:fa59899fb80cc144</guid>
       <pubDate>Thu, 08 Oct 2026 18:11:17 +0800</pubDate>
       <category>Replicate</category>
-    </item>
-    <item>
-      <title>苹果 iPhone 18 标准版曝光；华强北二手 DDR4 内存价格跳水；马斯克称 Grok 5 正在高速进化｜极客早知道</title>
-      <link>http://www.geekpark.net/news/376246</link>
-      <description>…已接近腰斩。 全新内存同样出现价格松动，金士顿 16GB DDR4 内存价格在两周内下跌近 30%，1TB 固态硬盘价格跌幅也超过 20%。 不过，二手内存价格大幅下跌，并不意味着整个内存市场已经迎来降价拐点。目前部分产品价格仍是去年低点的数倍，而存储芯片原厂也在继续向服务器内存及 HBM 高带宽内存倾斜产能。（来源：cnBeta）</description>
-      <guid isPermaLink="false">tag:ai-egg-monitor,2026:activity:08f0feedefe905d4</guid>
-      <pubDate>Sat, 02 Jan 2027 16:43:08 +0800</pubDate>
-      <category>资讯·极客公园</category>
     </item>
     <item>
       <title>中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek</title>
